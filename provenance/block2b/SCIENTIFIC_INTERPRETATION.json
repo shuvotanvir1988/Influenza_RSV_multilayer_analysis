@@ -1,0 +1,27 @@
+{
+  "original_architecture_genes": 170,
+  "primary_IFN_reference_genes": 220,
+  "reference_exclusion_genes": 224,
+  "outside_reference_genes": 123,
+  "robust_direct_pathogen_candidates": 12,
+  "strict_priority_candidates": 10,
+  "strict_outside_reference_candidates": [
+    "TIMD4"
+  ],
+  "sample_exclusion_models": 241,
+  "conditional_replication_GPL10558": "LIMITED",
+  "composition_adjusted_GPL10558_FDR05": 0,
+  "original_architecture_modified": false,
+  "biological_IFN_independence_authorized": false,
+  "causal_interpretation_authorized": false,
+  "independent_validation_authorized": false,
+  "limitations": [
+    "Expression-derived IFN scores",
+    "Expression-derived composition proxies",
+    "Separate rather than exhaustive joint sensitivities",
+    "Fixed-score sample exclusion",
+    "Historical mapping limitations for CCR2 and LOC650518",
+    "Limited conditional replication on GPL10558",
+    "Absence from IFN224 does not imply IFN independence"
+  ]
+}

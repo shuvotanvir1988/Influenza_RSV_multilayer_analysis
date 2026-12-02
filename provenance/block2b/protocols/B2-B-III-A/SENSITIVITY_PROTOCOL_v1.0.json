@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "task": "B2-B-III-A",
+  "frozen_utc": "2026-12-02T01:11:57.204370+00:00",
+  "primary_model": "IFN220",
+  "sensitivity_models": [
+    "IFN_alpha96",
+    "IFN_gamma196",
+    "IFN_PLATFORM_SPECIFIC"
+  ],
+  "platform_specific_reference_sizes": {
+    "GPL6884": 223,
+    "GPL10558": 221
+  },
+  "original_design_preserved": true,
+  "original_contrasts_preserved": true,
+  "eBayes_trend": false,
+  "eBayes_robust": false,
+  "additional_filtering": false,
+  "multiple_testing": "BH within each model and contrast",
+  "FDR_threshold": 0.05,
+  "expected_models": 6,
+  "expected_contrasts": 12,
+  "expected_gene_contrast_records": 323238,
+  "retention_definition": "FDR<0.05 in original and sensitivity models with unchanged nonzero effect direction",
+  "self_inclusion_sensitivity_pending": true,
+  "sample_influence_sensitivity_pending": true,
+  "causal_interpretation_authorized": false
+}

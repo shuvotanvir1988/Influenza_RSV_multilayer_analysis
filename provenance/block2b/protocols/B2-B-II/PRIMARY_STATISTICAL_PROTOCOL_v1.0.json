@@ -1,0 +1,92 @@
+{
+  "version": "1.0",
+  "status": "PRIMARY_PROTOCOL_FROZEN",
+  "primary_IFN_reference_genes": 220,
+  "reference_exclusion_genes": 224,
+  "frozen_architecture_genes": 170,
+  "outside_IFN224_genes": 123,
+  "platforms": {
+    "GPL6884": {
+      "samples": 205,
+      "contrasts": [
+        "Influenza_A_acute_vs_Healthy_control",
+        "RSV_acute_vs_Healthy_control",
+        "Influenza_A_acute_vs_RSV_acute"
+      ]
+    },
+    "GPL10558": {
+      "samples": 36,
+      "contrasts": [
+        "RSV_acute_vs_Healthy_control"
+      ]
+    }
+  },
+  "primary_model": "Original platform-specific model plus IFN220",
+  "original_model_settings_preserved": true,
+  "original_model_replay_required": true,
+  "multiple_testing": {
+    "method": "BH",
+    "FDR_threshold": 0.05,
+    "family": "All eligible genes within each platform-specific contrast"
+  },
+  "comparison_metrics": [
+    "original_logFC",
+    "conditional_logFC",
+    "signed_effect_change",
+    "absolute_effect_change",
+    "direction_retention",
+    "FDR_retention",
+    "FDR_loss",
+    "FDR_gain"
+  ],
+  "architecture_strata": [
+    "ALL_170",
+    "Shared core",
+    "Influenza-amplified",
+    "RSV-amplified",
+    "IFN224_members",
+    "Outside_IFN224"
+  ],
+  "sensitivity_models": [
+    "IFN_alpha96",
+    "IFN_gamma196",
+    "IFN_PLATFORM_SPECIFIC",
+    "Leave_one_reference_gene_out",
+    "Eligible_sample_influence",
+    "Eligible_covariate_sensitivity"
+  ],
+  "restrictions": [
+    "No cross-platform sample pooling",
+    "No biological IFN independence claim",
+    "No causal interpretation",
+    "No redefinition of frozen architecture",
+    "No gene-specific self-inclusion model without a qualified inference procedure"
+  ],
+  "seed": 20261201,
+  "conditional_execution_authorized": false,
+  "scope": "Primary IFN220 conditional analysis",
+  "frozen_utc": "2026-12-02T01:05:47.806773+00:00",
+  "R_version": "4.4.3",
+  "limma_version": "3.62.1",
+  "original_producer": "scripts/differential_expression/R/run_primary_limma_DE.R",
+  "model_fitting": "lmFit, contrasts.fit, eBayes",
+  "eBayes_trend": false,
+  "eBayes_robust": false,
+  "additional_expression_filtering": false,
+  "additional_normalization": false,
+  "observation_weights": false,
+  "GPL6884_tested_rows": 25440,
+  "GPL10558_tested_rows": 31426,
+  "expected_gene_contrast_records": 107746,
+  "replay_absolute_tolerance": 1e-08,
+  "replay_relative_tolerance": 1e-07,
+  "replay_significance_discrepancies_allowed": 0,
+  "replay_direction_discrepancies_allowed": 0,
+  "attenuation_definition": "abs(original_logFC)-abs(conditional_logFC)",
+  "relative_attenuation_minimum_original_abs_logFC": 0.1,
+  "retention_definition": "Original FDR<0.05, conditional FDR<0.05 and same nonzero effect direction",
+  "architecture_identity": "Original frozen gene symbol; preserve historical platform-specific identifiers and mapping flags",
+  "reference_member_inference": "Provisional because the outcome may contribute to the IFN220 predictor",
+  "sensitivity_protocol_freeze_required": true,
+  "conditional_execution_authorized_after_replay_pass": true
+}

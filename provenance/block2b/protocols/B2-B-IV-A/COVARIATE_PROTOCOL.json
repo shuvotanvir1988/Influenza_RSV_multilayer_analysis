@@ -1,0 +1,20 @@
+{
+  "version": "1.0",
+  "composition_covariates": ["PC1", "PC2", "PC3"],
+  "composition_source": "Existing Session19 MCPcounter PCs",
+  "primary_IFN_score": "IFN220",
+  "GPL10558_models": [
+    "IFN220_PC3",
+    "IFN220_SEX",
+    "IFN220_PC3_SEX"
+  ],
+  "GPL6884_models": [
+    "IFN220_PC3"
+  ],
+  "FDR_threshold": 0.05,
+  "multiple_testing": "Genome-wide BH per contrast",
+  "minimum_residual_df": 20,
+  "marker_overlap_policy": "Flag potential outcome self-inclusion",
+  "causal_interpretation_authorized": false,
+  "biological_IFN_independence_authorized": false
+}

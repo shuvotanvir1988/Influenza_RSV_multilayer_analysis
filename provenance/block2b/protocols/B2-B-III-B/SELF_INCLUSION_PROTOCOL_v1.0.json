@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "task": "B2-B-08",
+  "frozen_utc": "2026-12-02T01:15:57.578730+00:00",
+  "reference_features_per_platform": 220,
+  "score_method": "Within-platform sample-SD standardization of each feature, equal-weight mean, followed by sample-SD standardization of composite",
+  "exclusion_method": "Remove the exact frozen outcome feature from the IFN220 composite",
+  "reference_outcomes": "Gene-specific 219-feature exclusion score",
+  "nonreference_outcomes": "Original IFN220 score",
+  "feature_identity": [
+    "gene_symbol",
+    "entrez_id",
+    "probe_id"
+  ],
+  "unmoderated_statistics": [
+    "contrast coefficient",
+    "unscaled standard error",
+    "residual sigma",
+    "residual degrees of freedom"
+  ],
+  "moderation": "Assemble full-platform unmoderated statistics separately for each contrast, then eBayes",
+  "eBayes_trend": false,
+  "eBayes_robust": false,
+  "joint_moderated_F_inference": false,
+  "multiple_testing": "BH over the complete original platform testing family for each contrast",
+  "FDR_threshold": 0.05,
+  "score_tolerance": 1e-08,
+  "replay_absolute_tolerance": 1e-08,
+  "replay_relative_tolerance": 1e-07,
+  "expected_reference_fits": 440,
+  "expected_reference_contrast_records": 880,
+  "expected_genome_wide_records": 107746,
+  "expected_architecture_records": 680,
+  "original_architecture_preserved": true,
+  "biological_IFN_independence_claim_authorized": false
+}

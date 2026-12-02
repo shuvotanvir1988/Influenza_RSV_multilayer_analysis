@@ -1,0 +1,61 @@
+[
+  {
+    "source": "runtime_test_logs/B2-B-II-R02/CORRECTION_REGISTER.json",
+    "sha256": "d80c2690eda19af5beaaefe423e09f5ca75fe5f4828263a4c19f1914c2e696e7",
+    "record": {
+      "correction_id": "B2-B-CORR-001",
+      "utc": "2026-12-02T01:07:57.262121+00:00",
+      "root_cause": "Attribute-sensitive all.equal comparison between model.matrix and TSV-derived matrices",
+      "GPL10558_max_numeric_difference": 0,
+      "GPL6884_max_numeric_difference": 0,
+      "design_values_verified": 1507,
+      "original_producer_sha256": "8bab492005deb95183119879948e15db4114bd10ede442625baeddb5f170d661",
+      "corrected_producer_sha256": "7f9e12898d3e7f292ad172138a5c011b516b2a01af1280c71d0c7a70f504c07b",
+      "corrected_comparisons": 2,
+      "absolute_design_tolerance": 1e-12,
+      "statistical_model_modified": false,
+      "frozen_protocol_modified": false,
+      "protected_sources_modified": 0,
+      "execution_verified": false,
+      "status": "PATCH_READY"
+    }
+  },
+  {
+    "source": "runtime_test_logs/B2-B-II-R03/EXECUTION_RECOVERY_REGISTER.json",
+    "sha256": "3a3533eb8cdbdb425f015550f0bebdadd9c435ceb19889de72de1d16255fe6ce",
+    "record": {
+      "incident_id": "B2-B-EXEC-002",
+      "root_cause": "Original shell execution stopped before comparison producer creation",
+      "completed_statistical_models_reused": 4,
+      "statistical_models_refitted": 0,
+      "scientific_results_modified": false,
+      "original_producer_preserved": true,
+      "status": "RESOLVED"
+    }
+  },
+  {
+    "source": "runtime_test_logs/B2-B-II-R03/FINALIZED_CORRECTION_REGISTER.json",
+    "sha256": "bb3d4738b7f34c86b9733168cc6a2b233993f380d640003ddba73141346457f7",
+    "record": {
+      "correction_id": "B2-B-CORR-001",
+      "utc": "2026-12-02T01:07:57.262121+00:00",
+      "root_cause": "Attribute-sensitive all.equal comparison between model.matrix and TSV-derived matrices",
+      "GPL10558_max_numeric_difference": 0,
+      "GPL6884_max_numeric_difference": 0,
+      "design_values_verified": 1507,
+      "original_producer_sha256": "8bab492005deb95183119879948e15db4114bd10ede442625baeddb5f170d661",
+      "corrected_producer_sha256": "7f9e12898d3e7f292ad172138a5c011b516b2a01af1280c71d0c7a70f504c07b",
+      "corrected_comparisons": 2,
+      "absolute_design_tolerance": 1e-12,
+      "statistical_model_modified": false,
+      "frozen_protocol_modified": false,
+      "protected_sources_modified": 0,
+      "execution_verified": true,
+      "status": "RESOLVED",
+      "original_replay_discrepancies": 0,
+      "original_contrasts_replayed": 4,
+      "conditional_contrasts_completed": 4,
+      "resolved_utc": "2026-12-02T01:10:02.064225+00:00"
+    }
+  }
+]
