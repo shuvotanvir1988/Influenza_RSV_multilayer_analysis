@@ -1,0 +1,12 @@
+{
+  "primary_IAV_endpoint": "Secondary screen / screen p",
+  "IAV_strength": "negative_log10_p",
+  "clinical_strength": "absolute_moderated_t",
+  "RSV_endpoint_policy": "Separate positive and negative selection p or rank endpoints",
+  "duplicate_policy": "Exclude ambiguous duplicate Entrez records",
+  "minimum_intersection": 1000,
+  "primary_association": "Spearman",
+  "IFN_sensitivity": "exclude_original_IFN224",
+  "FDR_family": "All executed screen-contrast tests within each analysis scope",
+  "interpretation": "Association, not causal or directional validation"
+}

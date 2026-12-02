@@ -1,0 +1,47 @@
+{
+  "regulatory_membership": {
+    "incorrect_assumption": "Pathogen-biased 13 are a subset of frozen37",
+    "corrected_membership": {
+      "frozen37": 37,
+      "pathogen_biased13": 13,
+      "intersection": 8,
+      "union": 42
+    },
+    "additional_regulators": [
+      "BRCA1",
+      "MYB",
+      "POU2F2",
+      "SMAD3",
+      "SMAD4"
+    ],
+    "original_memberships_modified": false
+  },
+  "dependency_recovery": {
+    "missing_package": "statsmodels",
+    "replacement": "scipy.stats.false_discovery_control",
+    "correction_method": "Benjamini-Hochberg"
+  },
+  "RNAseq_authority": {
+    "historical_model": "M1_age",
+    "historical_direction": "59/159",
+    "historical_rho": 0.281246,
+    "historical_P": 0.000329,
+    "fully_adjusted_direction": "39/159",
+    "fully_adjusted_rho": -0.082332,
+    "fully_adjusted_P": 0.302198,
+    "interpretation": "Model-dependent evidence"
+  },
+  "limitations": [
+    "No independent IFN-conditional replication",
+    "No established biological IFN independence",
+    "No causal regulatory validation",
+    "Weak functional association effect sizes",
+    "No significant new architecture enrichment",
+    "No significant degree-matched regulon enrichment",
+    "GSE157240 expression-scale gate unresolved",
+    "TIMD4 external significant replication absent",
+    "Signed regulatory validation not established",
+    "Gene-level registry is an index to source-specific evidence",
+    "No validated composite evidence score"
+  ]
+}

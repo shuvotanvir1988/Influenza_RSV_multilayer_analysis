@@ -1,0 +1,10 @@
+{
+  "correction_id": "B2-D-CORR-001",
+  "cause": "Unverified assumption of Block 1 archive availability",
+  "resolution": "Accept verified Block 1 directory manifest while requiring archives for Blocks 2A through 2C",
+  "original_sha256": "0eda933e3e2c0819444d4593382e6b904817d9b14188a399e06298c7628d497c",
+  "corrected_sha256": "aa3194b03051367bd4817f3cee0c2d388f9d0bf63ca21d2acb573abd6dafee37",
+  "scientific_results_changed": false,
+  "protected_sources_changed": false,
+  "status": "RESOLVED"
+}

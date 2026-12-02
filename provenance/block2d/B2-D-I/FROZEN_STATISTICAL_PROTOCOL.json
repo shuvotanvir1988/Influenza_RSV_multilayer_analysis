@@ -1,0 +1,120 @@
+{
+  "protocol_version": "1.0",
+  "execution_plan": "v2.0",
+  "frozen170_modified": false,
+  "general": {
+    "multiple_testing": "Benjamini-Hochberg",
+    "primary_fdr": 0.05,
+    "report_effect_sizes": true,
+    "report_measurable_backgrounds": true,
+    "missing_evidence_is_negative_evidence": false,
+    "random_seed": 20261201,
+    "analysis_specific_parameters": "Freeze before each analytical execution"
+  },
+  "M1": {
+    "references": [
+      "Verified Mejias published signatures",
+      "Published RSV17 signature",
+      "Original IFN224 reference"
+    ],
+    "primary_outputs": [
+      "Exact membership overlap",
+      "Measurable coverage",
+      "Architecture-specific overlap",
+      "Directional concordance where available"
+    ],
+    "enrichment_tests": "Only with defensible selection backgrounds",
+    "same_cohort_independent_validation": false,
+    "unmatched_genes_prove_novelty": false
+  },
+  "M2": {
+    "primary_reference": "IFN220",
+    "reference_exclusion": "Original IFN224",
+    "score": "Equal-weight mean of gene-wise standardized expression, standardized within platform",
+    "base_model": "Original verified platform design",
+    "augmented_model": "Base model plus IFN220 score",
+    "primary_contrasts": [
+      "GPL6884 Influenza A vs Healthy",
+      "GPL6884 RSV vs Healthy",
+      "GPL6884 Influenza A vs RSV",
+      "GPL10558 RSV vs Healthy"
+    ],
+    "primary_method": "limma moderated linear models",
+    "sensitivity": [
+      "Platform-specific IFN scores",
+      "IFN-alpha and IFN-gamma references",
+      "Covariate and cell-composition sensitivity where eligible",
+      "Donor influence and stability"
+    ],
+    "interpretation": "Conditional association, not causal or biological IFN independence"
+  },
+  "M3": {
+    "primary_scope": "Genome-wide",
+    "secondary_scope": "Frozen170 and architecture",
+    "background": "Unique harmonized genes measured in both clinical contrast and functional screen",
+    "IAV": "Unsigned significance-rank association unless signed phenotypes are verified",
+    "RSV": "Separate viability and early-infection positive/negative screen evidence",
+    "same_publication_assays_independent": false,
+    "no_hit_proven_nonfunctional": false,
+    "interpretation": "Association, not causation"
+  },
+  "M4": {
+    "existing_validation": [
+      "GSE155925",
+      "Existing influenza seasonal validation",
+      "Existing frozen cellular evidence"
+    ],
+    "GSE73072": {
+      "eligible_subjects": 141,
+      "infected": 91,
+      "uninfected": 50,
+      "baseline": "Hour <= 0",
+      "followup": "Hour > 0",
+      "exclude_sham": true,
+      "unit_of_inference": "Participant",
+      "primary_scope": "Within-study baseline-relative responses",
+      "cross_study_pathogen_causal_claim": false
+    },
+    "GSE157240": {
+      "status": "EXPLORATORY_CONDITIONAL",
+      "influenza_samples": 65,
+      "healthy_samples": 20,
+      "GEO_samples": 187,
+      "publication_samples": 182,
+      "confirmatory_validation": false,
+      "RSV_specific_contrast": false,
+      "require_expression_scale_verification": true
+    }
+  },
+  "M5": {
+    "evidence_layers": [
+      "Clinical RNA",
+      "Independent RNA",
+      "Protein",
+      "Cellular",
+      "Regulatory",
+      "Functional screens"
+    ],
+    "preserve_source_identity": true,
+    "distinguish_missing_and_discordant": true,
+    "source_exclusion_sensitivity": true,
+    "unvalidated_composite_score": false
+  },
+  "M6": {
+    "primary_regulators": "Frozen37",
+    "secondary_regulators": "Pathogen-biased13",
+    "regulon_source": "Frozen human CollecTRI",
+    "null_model": "Coverage-, size- and degree-matched permutations where feasible",
+    "minimum_permutations": 10000,
+    "account_regulon_overlap": true,
+    "IFN_reference_exclusion_sensitivity": true,
+    "signed_interpretation": "Only for verified signed regulatory and functional evidence",
+    "independent_screen_claim": false,
+    "causal_regulator_claim": false
+  },
+  "M7": {
+    "status": "DEFERRED",
+    "activation_requirement": "Verified independent whole-screen evaluation and leakage-safe partitions",
+    "neural_network_authorized": false
+  }
+}
