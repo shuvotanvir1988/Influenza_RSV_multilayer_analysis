@@ -1,0 +1,18 @@
+claim_id	claim	authorization	evidence_or_reason
+C01	H3N2 DEE2 primary longitudinal concordance	SUPPORTED	129/139 concordant; 38 significant concordant
+C02	H3N2 DEE5 primary longitudinal concordance	SUPPORTED	126/139 concordant; 36 significant concordant
+C03	H1N1 longitudinal concordance	DESCRIPTIVE_ONLY	116/139 and 121/139; no genome-wide FDR05 genes
+C04	RSV longitudinal concordance	DESCRIPTIVE_ONLY	119/139; no genome-wide FDR05 genes
+C05	H3N2 time-weighted sensitivity	SUPPORTED	51 and 62 significant concordant genes
+C06	GSE157240 influenza corroboration	EXPLORATORY_PROVISIONAL	Sex-adjusted 165/168 concordant; 153 significant
+C07	Outside-IFN224 longitudinal evidence	SUPPORTED_WITH_LIMITATIONS	H3N2 primary: 17 and 9 significant concordant
+C08	Outside-IFN224 RNA-seq evidence	EXPLORATORY_PROVISIONAL	118/121 concordant; 106 significant
+C09	Priority10 infection-associated expression	EXPLORATORY_PROVISIONAL	10/10 concordant; 9 significant in GSE157240
+C10	TIMD4 longitudinal corroboration	NOT_EVALUABLE	Not measurable in GSE73072
+C11	TIMD4 RNA-seq statistical corroboration	NOT_ESTABLISHED	Unadjusted FDR 0.916609; adjusted FDR 0.986010
+C12	Independent replication of IFN-adjusted effects	NOT_AUTHORIZED	External models use different estimands
+C13	Biological interferon independence	NOT_AUTHORIZED	Reference nonmembership does not establish independence
+C14	Independent pathogen-specific validation	NOT_AUTHORIZED	Challenge studies are not direct IAV-versus-RSV contrasts
+C15	Regulatory or causal function of priority genes	NOT_AUTHORIZED	Expression concordance is not functional validation
+C16	HRV directional comparison	NOT_EVALUABLE	No matched HRV discovery contrast
+C17	GSE157240 confirmatory validation	NOT_AUTHORIZED	Age confounding and unresolved processing provenance

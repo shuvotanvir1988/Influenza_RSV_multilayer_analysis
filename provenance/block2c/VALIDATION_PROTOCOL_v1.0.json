@@ -1,0 +1,30 @@
+{
+  "protocol_version": "1.0",
+  "seed": 20261201,
+  "FDR": 0.05,
+  "multiple_testing": "BH across measurable features per contrast",
+  "GSE73072": {
+    "baseline": "hour <= 0",
+    "followup": "hour > 0",
+    "primary": "participant mean followup minus mean baseline",
+    "contrast": "infected versus uninfected within study",
+    "sensitivity": "time-weighted baseline-relative response through observed followup at or before 120 hours",
+    "minimum_sensitivity_followup_times": 2,
+    "extrapolation": false,
+    "cross_study_causal_claim": false
+  },
+  "GSE157240": {
+    "status": "EXPLORATORY",
+    "primary": "influenza versus healthy",
+    "sensitivity": "sex-adjusted limma",
+    "expression": "deposited processed expression without additional transformation",
+    "effect_units": "deposited expression units",
+    "confirmatory_validation": false
+  },
+  "mapping": {
+    "primary": "unique Entrez identifiers",
+    "ambiguous_identifiers": "exclude from strict concordance",
+    "missing_features": "not negative evidence"
+  },
+  "frozen170_modified": false
+}

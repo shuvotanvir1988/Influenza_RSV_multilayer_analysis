@@ -1,0 +1,20 @@
+limitation_id	scope	limitation
+L01	GSE73072	Participant response summaries are not clinical cross-sectional contrasts
+L02	GSE73072	Unequal follow-up schedules and durations
+L03	GSE73072	Time-weighted sensitivity uses observed intervals within 120 hours
+L04	GSE73072	Small and unequal infected/uninfected groups
+L05	GSE73072	No genome-wide significant genes in H1N1 or RSV models
+L06	GSE73072	139 of 170 discovery identifiers measurable
+L07	GSE73072	Historical Brainarray annotation; exact-ID matching only
+L08	GSE157240	Age and clinical recruitment confounding
+L09	GSE157240	187 deposited versus 182 published samples
+L10	GSE157240	Exact deposited transformation remains unresolved
+L11	GSE157240	Expression effects reported in deposited units
+L12	GSE157240	No RSV-specific contrast
+L13	Integration	Outside-reference membership is not biological IFN independence
+L14	Integration	External models do not reproduce IFN-adjusted discovery contrasts
+L15	Integration	Priority genes are not validated causal regulators
+L16	Integration	Missing measurements are not negative evidence
+L17	Integration	Full Frozen170 and strict discovery mapping must remain distinguishable
+L18	Integration	Existing RNA-seq seasonal and cellular evidence requires later M4/M5 consolidation
+L19	GSE157240	Exploratory outputs retained provisionally; expression-scale gate not fully resolved

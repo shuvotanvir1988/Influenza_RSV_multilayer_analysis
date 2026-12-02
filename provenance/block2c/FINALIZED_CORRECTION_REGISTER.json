@@ -1,0 +1,31 @@
+[
+  {
+    "correction_id": "B2-C-CORR-001",
+    "cause": "Quoted whitespace-delimited RNA-seq table",
+    "resolution": "Quote-aware parsing with shlex",
+    "status": "RESOLVED",
+    "frozen_scientific_results_changed": false
+  },
+  {
+    "correction_id": "B2-C-CORR-002",
+    "cause": "GPL14604 Entrez field named GENE_ID",
+    "resolution": "Use explicitly documented GENE_ID field",
+    "annotation_sha256": "54258da27e67e744e892529f88c28ae34ae8c766b660d097b9cb169426af693f",
+    "original_producer_sha256": "8aebc605404405d6a966cd08588cc5f99967e5ab1a7bd05366997a715473f903",
+    "corrected_producer_sha256": "37ab17f27597f6ac4373252799e457f18407c4fb88546e91a9b43fa6ddaf81d6",
+    "statistical_protocol_changed": false,
+    "frozen_results_changed": false,
+    "status": "RESOLVED"
+  },
+  {
+    "correction_id": "B2-C-CORR-003",
+    "cause": "Overescaped delimiter in embedded parser",
+    "resolution": "Use chr(9) as explicit tab delimiter",
+    "original_sha256": "0ff992ac7bf7559efe57220d7242571f3fa4d1dcc753b7a763d9f057ee6abc32",
+    "corrected_sha256": "86d5a8c6f6b7def758559008a05e6db6745a16839bda5af358b149156008fcd1",
+    "scientific_results_changed": false,
+    "statistical_protocol_changed": false,
+    "status": "RESOLVED",
+    "exact_parser_replay": true
+  }
+]
