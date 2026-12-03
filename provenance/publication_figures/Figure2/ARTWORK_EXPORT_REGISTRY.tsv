@@ -1,0 +1,6 @@
+format	path	bytes	sha256	below_15_MB	pixels	dpi	mode
+pdf	figures/Figure2_SUBMISSION_v9_gene_architecture.pdf	355391	9c1c5be78d256c8f7fe7cad0298249e31697838dc9598c6ce77d441a55a434cc	True			
+svg	figures/Figure2_SUBMISSION_v9_gene_architecture.svg	2400991	0fab9d8757c6f2acb1ba2c51322d88a886cd9dc93affe507bd31fc877496e67e	True			
+eps	figures/Figure2_SUBMISSION_v9_gene_architecture.eps	14294253	2abac1b761455dfe7659120478ec5576443cae88069806a390d134b1a714daf6	True			
+png	figures/Figure2_SUBMISSION_v9_gene_architecture.png	660562	7e2049a0b8a8d0759798ba22f62d0025498d74cae0d4e9e4cacd1e3a9377f0a0	True	[4200, 5100]	[599.9988, 599.9988]	RGB
+tiff	figures/Figure2_SUBMISSION_v9_gene_architecture.tiff	1490188	7a02d34634dfa62dc9ad49e1dd3f853bf34eacf09e4b662e94853475cceb0218	True	[4200, 5100]	[600.0, 600.0]	RGB

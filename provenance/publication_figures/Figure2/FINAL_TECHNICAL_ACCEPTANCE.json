@@ -1,0 +1,15 @@
+{
+  "status": "FIGURE2_V9_TECHNICAL_PASS",
+  "baseline": "v8",
+  "revised_version": "v9",
+  "scientific_tables_identical": 2,
+  "scientific_fields_unchanged": 12,
+  "scientific_sources_modified": 0,
+  "new_DE_models": 0,
+  "heatmap_values_clipped": 0,
+  "overlapping_text_pairs": 0,
+  "out_of_canvas": 0,
+  "artwork_formats": 5,
+  "visual_acceptance": false,
+  "github_synchronized": false
+}

@@ -1,0 +1,102 @@
+{
+  "status": "LOCAL_CANONICAL_FREEZE_PASS",
+  "figure": 2,
+  "version": "v9",
+  "panels": 4,
+  "width_inches": 7.0,
+  "height_inches": 8.5,
+  "raster_dpi": 600,
+  "font": "Arial",
+  "artwork_formats": 5,
+  "all_exports_below_15_MB": true,
+  "protected_sources_verified": 4,
+  "scientific_sources_verified": 8,
+  "scientific_sources_modified": 0,
+  "new_DE_models": 0,
+  "frozen_architecture": 170,
+  "architecture_classes": {
+    "Shared core": 130,
+    "Influenza-amplified": 37,
+    "RSV-amplified": 3
+  },
+  "volcano_features": 25440,
+  "influenza_FDR_significant": 3501,
+  "heatmap_rows": 170,
+  "heatmap_columns": [
+    "IAV_logFC",
+    "RSV_GPL6884_logFC",
+    "RSV_GPL10558_logFC",
+    "IAV_vs_RSV_logFC"
+  ],
+  "heatmap_scale": "Original log2 fold change",
+  "heatmap_color_limit": 5.47487277070315,
+  "heatmap_normalization": "Linear symmetric",
+  "heatmap_palette": "publication_diverging",
+  "heatmap_values_clipped": 0,
+  "revision_type": "Cosmetic only",
+  "text_objects": 63,
+  "overlapping_text_pairs": 0,
+  "out_of_canvas": 0,
+  "visual_acceptance": true,
+  "github_synchronized": false,
+  "exports": [
+    {
+      "format": "pdf",
+      "path": "figures/Figure2_SUBMISSION_v9_gene_architecture.pdf",
+      "bytes": 355391,
+      "sha256": "9c1c5be78d256c8f7fe7cad0298249e31697838dc9598c6ce77d441a55a434cc",
+      "below_15_MB": true
+    },
+    {
+      "format": "svg",
+      "path": "figures/Figure2_SUBMISSION_v9_gene_architecture.svg",
+      "bytes": 2400991,
+      "sha256": "0fab9d8757c6f2acb1ba2c51322d88a886cd9dc93affe507bd31fc877496e67e",
+      "below_15_MB": true
+    },
+    {
+      "format": "eps",
+      "path": "figures/Figure2_SUBMISSION_v9_gene_architecture.eps",
+      "bytes": 14294253,
+      "sha256": "2abac1b761455dfe7659120478ec5576443cae88069806a390d134b1a714daf6",
+      "below_15_MB": true
+    },
+    {
+      "format": "png",
+      "path": "figures/Figure2_SUBMISSION_v9_gene_architecture.png",
+      "bytes": 660562,
+      "sha256": "7e2049a0b8a8d0759798ba22f62d0025498d74cae0d4e9e4cacd1e3a9377f0a0",
+      "below_15_MB": true,
+      "pixels": [
+        4200,
+        5100
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "mode": "RGB"
+    },
+    {
+      "format": "tiff",
+      "path": "figures/Figure2_SUBMISSION_v9_gene_architecture.tiff",
+      "bytes": 1490188,
+      "sha256": "7a02d34634dfa62dc9ad49e1dd3f853bf34eacf09e4b662e94853475cceb0218",
+      "below_15_MB": true,
+      "pixels": [
+        4200,
+        5100
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "mode": "RGB"
+    }
+  ],
+  "uploaded_tiff_identity_verified": true,
+  "uploaded_pdf_identity_verified": true,
+  "journal_artwork_targets_pass": true,
+  "accepted_utc": "2026-12-03T02:56:58.308264+00:00",
+  "interpretation_boundary": "RSV replication within the selected frozen170 architecture; not unbiased genome-wide replication."
+}
