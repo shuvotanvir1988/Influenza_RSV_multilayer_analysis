@@ -1,0 +1,6 @@
+format	path	bytes	sha256	below_15_MB	pixels	dpi	mode
+pdf	figures/Figure1_SUBMISSION_v17_study_design.pdf	62840	eb1232e9b5a32f0ae2e6dc567ac5eea083b01bf80bd33a0b22f1ff193a471443	True			
+svg	figures/Figure1_SUBMISSION_v17_study_design.svg	23674	6abb0303df0ab9211968d4f22dc010cbb3cd7960d670cc4fd3c3e6aa3031707a	True			
+eps	figures/Figure1_SUBMISSION_v17_study_design.eps	229443	34d70f4d8ebc23481ec26149ab69b5384f0dcffce8439ab4093f6a0e4ca6188a	True			
+png	figures/Figure1_SUBMISSION_v17_study_design.png	765316	65461c8e2a2cf96241dbcc9c4b99faa344a71f2a6929a8d4dccdf5da3687c7d5	True	[4200, 5100]	[599.9988, 599.9988]	RGB
+tiff	figures/Figure1_SUBMISSION_v17_study_design.tiff	1712896	56b2e30fd7df7b0bb3107170b3a8598048852be5f6747c8db29921b188b827cc	True	[4200, 5100]	[600.0, 600.0]	RGB
