@@ -1,0 +1,6 @@
+format	path	bytes	sha256	below_15_MB	pixels	mode	dpi
+pdf	figures/Figure3_SUBMISSION_v9_signature_pathways.pdf	86336	cab0ece17ad2d5aa26cc0fea0e03028603a2c41dcb500ea1584ec49481195d05	True			
+svg	figures/Figure3_SUBMISSION_v9_signature_pathways.svg	76543	e163dafaa477f60f423f30870919cb7b881ce8d4e3048378472e0471ad4a86d7	True			
+eps	figures/Figure3_SUBMISSION_v9_signature_pathways.eps	13135778	dc590114fdcb4df6b7858c2bb912177f18ac80f027dce92674856adddceb75b0	True			
+png	figures/Figure3_SUBMISSION_v9_signature_pathways.png	728922	4818759fffbfb858ec4a6f7948d200c0a5ad25a9bf50ec66dfd9f3f3645a5b73	True	[4200, 5100]	RGB	[599.9988, 599.9988]
+tiff	figures/Figure3_SUBMISSION_v9_signature_pathways.tiff	1773324	1fb5f616476d27759893c9ee088ebf76f36ea3262f4a94dbdd5d6dea950981c2	True	[4200, 5100]	RGB	[600.0, 600.0]

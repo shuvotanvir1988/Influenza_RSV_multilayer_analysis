@@ -1,0 +1,24 @@
+{
+  "baseline_version": "v8",
+  "revised_version": "v9",
+  "baseline_producer_sha256": "b99e5830c74a270ca5a61bd0816fc8cf80af765bc71782e1c10b6fd31de2002e",
+  "revised_producer_sha256": "fddd92440b2a27fd5ddd1a7d6b062503e599c4f0f7402014589a42fa83ba2c6f",
+  "cosmetic_corrections": [
+    "Increase Panel A plotting height",
+    "Increase Panel B plotting height",
+    "Increase Hallmark heatmap dimensions",
+    "Move NES colorbar closer to heatmap",
+    "Reserve vertical space for narrow-segment counts",
+    "Initialize narrow-segment label registry",
+    "Display counts for every nonzero narrow segment",
+    "Provide clearance for narrow-segment labels",
+    "Adopt finalized Figure 2 diverging palette",
+    "Replace vertical labels with horizontal multiline labels",
+    "Adapt heatmap annotation contrast to cell color",
+    "Use verified pathway categories for heatmap separators",
+    "Specify Reactome IFN pathway scope",
+    "Clarify heatmap significance and contrast definitions"
+  ],
+  "scientific_changes_authorized": false,
+  "new_statistical_analyses_authorized": false
+}

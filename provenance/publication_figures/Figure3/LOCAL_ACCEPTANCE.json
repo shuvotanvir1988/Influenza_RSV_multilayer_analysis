@@ -1,0 +1,102 @@
+{
+  "status": "LOCAL_CANONICAL_FREEZE_PASS",
+  "figure": 3,
+  "version": "v9",
+  "panels": 4,
+  "width_inches": 7.0,
+  "height_inches": 8.5,
+  "raster_dpi": 600,
+  "font": "Arial",
+  "artwork_formats": 5,
+  "all_exports_below_15_MB": true,
+  "scientific_sources_verified": 34,
+  "protected_sources_verified": 4,
+  "scientific_sources_modified": 0,
+  "new_statistical_analyses": 0,
+  "new_GSEA_models": 0,
+  "frozen_architecture": 170,
+  "strict_published_matches": 48,
+  "IFN224_members": 47,
+  "outside_IFN224": 123,
+  "Hallmark_pathways": 12,
+  "Hallmark_NES_FDR_cells": 48,
+  "leading_edge_genes": 13,
+  "leading_edge_threshold": 4,
+  "NES_color_limit": 3.46708547160709,
+  "NES_values_clipped": 0,
+  "same_cohort_benchmarking": true,
+  "independent_validation_claim": false,
+  "biological_IFN_independence_claim": false,
+  "novel_gene_claim": false,
+  "text_objects": 146,
+  "overlapping_text_pairs": 0,
+  "out_of_canvas": 0,
+  "visual_acceptance": true,
+  "github_synchronized": false,
+  "created_utc": "2026-12-03T03:10:08.701822+00:00",
+  "exports": [
+    {
+      "format": "pdf",
+      "path": "figures/Figure3_SUBMISSION_v9_signature_pathways.pdf",
+      "bytes": 86336,
+      "sha256": "cab0ece17ad2d5aa26cc0fea0e03028603a2c41dcb500ea1584ec49481195d05",
+      "below_15_MB": true
+    },
+    {
+      "format": "svg",
+      "path": "figures/Figure3_SUBMISSION_v9_signature_pathways.svg",
+      "bytes": 76543,
+      "sha256": "e163dafaa477f60f423f30870919cb7b881ce8d4e3048378472e0471ad4a86d7",
+      "below_15_MB": true
+    },
+    {
+      "format": "eps",
+      "path": "figures/Figure3_SUBMISSION_v9_signature_pathways.eps",
+      "bytes": 13135778,
+      "sha256": "dc590114fdcb4df6b7858c2bb912177f18ac80f027dce92674856adddceb75b0",
+      "below_15_MB": true
+    },
+    {
+      "format": "png",
+      "path": "figures/Figure3_SUBMISSION_v9_signature_pathways.png",
+      "bytes": 728922,
+      "sha256": "4818759fffbfb858ec4a6f7948d200c0a5ad25a9bf50ec66dfd9f3f3645a5b73",
+      "below_15_MB": true,
+      "pixels": [
+        4200,
+        5100
+      ],
+      "mode": "RGB",
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "format": "tiff",
+      "path": "figures/Figure3_SUBMISSION_v9_signature_pathways.tiff",
+      "bytes": 1773324,
+      "sha256": "1fb5f616476d27759893c9ee088ebf76f36ea3262f4a94dbdd5d6dea950981c2",
+      "below_15_MB": true,
+      "pixels": [
+        4200,
+        5100
+      ],
+      "mode": "RGB",
+      "dpi": [
+        600.0,
+        600.0
+      ]
+    }
+  ],
+  "uploaded_tiff_identity_verified": true,
+  "uploaded_pdf_identity_verified": true,
+  "accepted_utc": "2026-12-03T03:12:09.197117+00:00",
+  "interpretation_boundaries": [
+    "Published signature overlap is descriptive benchmarking.",
+    "Same-cohort overlap is not independent validation.",
+    "Outside IFN224 does not establish biological IFN independence.",
+    "Leading-edge recurrence is historical pathway evidence.",
+    "Absence from recovered signatures does not establish gene novelty."
+  ]
+}

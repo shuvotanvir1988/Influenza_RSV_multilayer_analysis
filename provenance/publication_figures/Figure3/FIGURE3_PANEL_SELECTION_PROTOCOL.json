@@ -1,0 +1,26 @@
+{
+  "panel_A": "Descriptive published signature membership",
+  "panel_B": "Descriptive original IFN224 membership",
+  "panel_C": "Original Hallmark NES across four contrasts",
+  "panel_C_selection": {
+    "maximum_pathways": 12,
+    "eligible": "FDR < 0.05 in at least one contrast",
+    "initial_quota_per_category": 3,
+    "ranking": [
+      "evidence category",
+      "number of significant contrasts descending",
+      "maximum absolute NES descending",
+      "pathway identifier ascending"
+    ],
+    "fill_unused_positions": true,
+    "display_selection_only": true,
+    "recalculate_FDR": false,
+    "missing_results_distinct_from_nonsignificant": true
+  },
+  "panel_D": "Leading-edge recurrence; final selection pending",
+  "same_cohort_benchmarking": true,
+  "independent_validation_claim": false,
+  "biological_IFN_independence_claim": false,
+  "novel_gene_claim": false,
+  "new_GSEA_models": 0
+}

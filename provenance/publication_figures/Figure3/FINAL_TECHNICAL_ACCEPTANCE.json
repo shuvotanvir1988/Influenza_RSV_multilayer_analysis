@@ -1,0 +1,19 @@
+{
+  "status": "FIGURE3_V9_TECHNICAL_PASS",
+  "baseline_version": "v8",
+  "revised_version": "v9",
+  "identical_plotting_tables": 4,
+  "unchanged_scientific_fields": 16,
+  "Hallmark_separator_classification_verified": true,
+  "scientific_sources_verified": 34,
+  "protected_sources_verified": 4,
+  "scientific_changes": 0,
+  "new_statistical_analyses": 0,
+  "overlapping_text_pairs": 0,
+  "out_of_canvas": 0,
+  "artwork_formats_verified": 5,
+  "TIFF_RGB": true,
+  "TIFF_LZW": true,
+  "visual_acceptance": false,
+  "github_synchronized": false
+}

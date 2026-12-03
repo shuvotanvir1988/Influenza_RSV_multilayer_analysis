@@ -1,0 +1,15 @@
+0278: # PANEL D — RECURRENT LEADING-EDGE MACHINERY
+0279: # ============================================================
+0280: 
+0281: r = rec[
+0282:     (rec["contrast"] == "Influenza_GPL6884") &
+0283:     (rec["theme"] == "Interferon") &
+0284:     (rec["pathways_containing_gene"] >= 4)
+0285: ].copy()
+0286: 
+0287: r = r.sort_values(
+0288:     ["pathways_containing_gene", "median_pathway_NES", "leading_edge_gene"],
+0289:     ascending=[True, True, True]
+0290: )
+0291: 
+0292: y = np.arange(len(r))
