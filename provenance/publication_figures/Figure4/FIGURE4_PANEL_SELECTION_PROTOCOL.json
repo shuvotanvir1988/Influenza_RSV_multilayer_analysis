@@ -1,0 +1,53 @@
+{
+  "figure": 4,
+  "panel_A": {
+    "samples": 241,
+    "groups": 7,
+    "platforms": 2,
+    "score": "IFN220",
+    "pool_platforms": false,
+    "new_inferential_tests": false
+  },
+  "panel_B": {
+    "contrasts": 4,
+    "strata": 6,
+    "retention_definition": "Original FDR < 0.05, conditional FDR < 0.05 and preserved effect direction",
+    "zero_denominator_display": "Not applicable",
+    "three_contrast_retained": 2,
+    "outside_IFN224_three_contrast_retained": 0
+  },
+  "panel_C": {
+    "candidates": 12,
+    "strict_candidates": 10,
+    "mapping_limited": [
+      "CCR2",
+      "LOC650518"
+    ],
+    "sample_exclusion_refits_per_gene": 205,
+    "range_definition": "Minimum and maximum sample-exclusion logFC; not confidence intervals",
+    "strict_outside_IFN224": [
+      "TIMD4"
+    ]
+  },
+  "panel_D": {
+    "genes": [
+      "IFI27",
+      "IFI44",
+      "TIMD4"
+    ],
+    "contrasts": 4,
+    "models": 3,
+    "effect_FDR_cells": 36,
+    "composition_model": "IFN220_PC3",
+    "GPL10558_composition_adjusted_significant": 0
+  },
+  "interpretation_boundaries": [
+    "IFN conditioning is statistical, not causal.",
+    "Outside IFN224 does not establish biological IFN independence.",
+    "Composition estimates are expression-derived proxies.",
+    "Sample-exclusion refits are not donor-exclusion refits.",
+    "Sensitivity tests were evaluated separately.",
+    "TIMD4 is not independently validated as an IFN-conditional pathogen-associated candidate.",
+    "No new statistical models were fitted."
+  ]
+}

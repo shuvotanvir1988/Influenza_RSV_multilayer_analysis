@@ -1,0 +1,21 @@
+{
+  "status": "FIGURE4_V3_LOCAL_FINAL_ACCEPTANCE_PASS",
+  "figure": 4,
+  "version": "v3",
+  "visual_acceptance": true,
+  "uploaded_pdf_sha256_verified": true,
+  "uploaded_tiff_sha256_verified": true,
+  "scientific_authorities_verified": 22,
+  "protected_sources_verified": 4,
+  "identical_plotting_tables": 7,
+  "scientific_invariants_verified": 26,
+  "scientific_changes": 0,
+  "new_statistical_analyses": 0,
+  "overlapping_text_pairs": 0,
+  "out_of_canvas": 0,
+  "artwork_formats": 5,
+  "strict_candidates": 10,
+  "robust_candidates": 12,
+  "github_synchronized": false,
+  "created_utc": "2026-12-03T03:24:43.385062+00:00"
+}

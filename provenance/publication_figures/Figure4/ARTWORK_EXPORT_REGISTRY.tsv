@@ -1,0 +1,6 @@
+format	path	export_dpi	bytes	sha256	below_15_MB	pixels	mode	dpi
+pdf	figures/Figure4_SUBMISSION_v3_IFN_conditioning.pdf	600	100688	20186119d1b68f7c6db3572cbc4fd30c3a30727dc41e1cd3291d7803a0f33752	True			
+svg	figures/Figure4_SUBMISSION_v3_IFN_conditioning.svg	600	146678	b77c158318b10c59ca504bd6a983bb0cc53c1e907a44523fe8a4fa0f592711e9	True			
+eps	figures/Figure4_SUBMISSION_v3_IFN_conditioning.eps	300	6625742	870823130db66eb1af510525944eae8fba197894c24db7eab476f48c1ec9d64f	True			
+png	figures/Figure4_SUBMISSION_v3_IFN_conditioning.png	600	919157	a98440876cd32a1b35f2f9091d500378baeefbf82ae3ece833e9ec44f1c8cfe6	True	[4200, 5100]	RGB	[599.9988, 599.9988]
+tiff	figures/Figure4_SUBMISSION_v3_IFN_conditioning.tiff	600	1888364	458860e4447e9a8469e0bb9ef43dbb870c46b276eea61dea7798b7f320e62d49	True	[4200, 5100]	RGB	[600.0, 600.0]

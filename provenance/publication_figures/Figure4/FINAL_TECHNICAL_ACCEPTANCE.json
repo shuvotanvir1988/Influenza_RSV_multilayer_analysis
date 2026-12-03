@@ -1,0 +1,19 @@
+{
+  "status": "FIGURE4_V3_TECHNICAL_PASS",
+  "baseline_version": "v2",
+  "revised_version": "v3",
+  "producer_sha256": "dd64b20abe87e269d08318b47238e66045590bda706c4e0a5b93631d2066d8c4",
+  "identical_plotting_tables": 7,
+  "invariants_verified": 26,
+  "scientific_authorities_verified": 22,
+  "protected_sources_verified": 4,
+  "scientific_changes": 0,
+  "new_statistical_analyses": 0,
+  "artwork_formats_verified": 5,
+  "text_objects": 144,
+  "overlapping_text_pairs": 0,
+  "out_of_canvas": 0,
+  "effect_color_limit": 5.47487277070315,
+  "visual_acceptance": false,
+  "github_synchronized": false
+}

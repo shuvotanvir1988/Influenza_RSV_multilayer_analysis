@@ -1,0 +1,14 @@
+{
+  "baseline_version": "v1",
+  "corrected_version": "v2",
+  "baseline_producer_sha256": "41d97de01fd681917990f6c0e1a61da7f9c16ee6ebc7292e596521ae2b8e6b1d",
+  "corrected_producer_sha256": "9d560a59949cc81cee2071c14843a7576bce22f3f5bef5e516078b91fd0222a0",
+  "corrections": [
+    "Convert TIFF resolution metadata to float",
+    "Use 300 dpi for EPS embedded raster elements",
+    "Preserve 600 dpi PNG and TIFF exports",
+    "Replace transparent plotting colors with opaque white-background equivalents"
+  ],
+  "scientific_changes_authorized": false,
+  "new_statistical_analyses_authorized": false
+}
