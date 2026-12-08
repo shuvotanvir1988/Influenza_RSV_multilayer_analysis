@@ -1,0 +1,240 @@
+{
+  "status": "TECHNICAL_PASS_VISUAL_REVIEW_PENDING",
+  "source_registry_records_verified": 19,
+  "source_records": {
+    "BENCHMARKING_SENSITIVITY_COMPARISON.tsv": {
+      "source": "logs/session44/B2-A-FREEZE/BLOCK2A_FINAL_FREEZE_v1.0/accepted_evidence/B2-A-04B/BENCHMARKING_SENSITIVITY_COMPARISON.tsv",
+      "sha256": "076a72b930efb57535ea87b6c1f63842208f97cb0e4e8a5560c5fa8bef4c1831",
+      "rows": 52
+    },
+    "IFN_MEMBERSHIP_SENSITIVITY.tsv": {
+      "source": "logs/session44/B2-A-FREEZE/BLOCK2A_FINAL_FREEZE_v1.0/accepted_evidence/B2-A-05/IFN_MEMBERSHIP_SENSITIVITY.tsv",
+      "sha256": "fe950fd9f2d25088b5982048f9cc3faba818e5387acb977b8645197af1dcdeaf",
+      "rows": 16
+    },
+    "PLATFORM_REFERENCE_SENSITIVITY.tsv": {
+      "source": "logs/session44/B2-A-FREEZE/BLOCK2A_FINAL_FREEZE_v1.0/accepted_evidence/B2-A-06B-R02/PLATFORM_REFERENCE_SENSITIVITY.tsv",
+      "sha256": "fb9dd0973edfe2d301d55796f66bb1f51d895291bb7196c3787d90c7fa07c8b7",
+      "rows": 2
+    },
+    "IFN_MEMBERSHIP_ROBUSTNESS_AUDIT.tsv": {
+      "source": "logs/session44/B2-A-FREEZE/BLOCK2A_FINAL_FREEZE_v1.0/accepted_evidence/B2-A-07/IFN_MEMBERSHIP_ROBUSTNESS_AUDIT.tsv",
+      "sha256": "91709515b6514527f429cebc48c999366c16ce4aad3c5523402a487b46fac093",
+      "rows": 4
+    },
+    "IFN_SENSITIVITY_SUMMARY.tsv": {
+      "source": "logs/session44/B2-B-FREEZE/BLOCK2B_FINAL_FREEZE_v1.0/evidence/B2-B-III-A/IFN_SENSITIVITY_SUMMARY.tsv",
+      "sha256": "50aa7fb44cfd754bac3f24f0d93fe5f8b9c5436aceb1d8e78f15a83d5f11cce9",
+      "rows": 108
+    },
+    "MAPPING_SENSITIVITY_SUMMARY.tsv": {
+      "source": "logs/session44/B2-B-FREEZE/BLOCK2B_FINAL_FREEZE_v1.0/evidence/B2-B-II-R03/MAPPING_SENSITIVITY_SUMMARY.tsv",
+      "sha256": "a557e80af0a2f3790e4e67949f275336e5d2500a1e2f5bb3c571db2be6533b1a",
+      "rows": 4
+    },
+    "JOINT_ARCHITECTURE_RETENTION.tsv": {
+      "source": "logs/session44/B2-B-FREEZE/BLOCK2B_FINAL_FREEZE_v1.0/evidence/B2-B-II-R03/JOINT_ARCHITECTURE_RETENTION.tsv",
+      "sha256": "c4d498f4a60a1ef890d35e668eb657dbba9de372510f45144299226d7d94d2de",
+      "rows": 170
+    },
+    "FOCUSED_CANDIDATE_SENSITIVITY.tsv": {
+      "source": "logs/session44/B2-B-FREEZE/BLOCK2B_FINAL_FREEZE_v1.0/evidence/B2-B-III-B/FOCUSED_CANDIDATE_SENSITIVITY.tsv",
+      "sha256": "f9318004f260102db5e5500df4165b238c09b2db692f70958b24a80306f9137a",
+      "rows": 24
+    },
+    "COVARIATE_RETENTION_SUMMARY.tsv": {
+      "source": "logs/session44/B2-B-FREEZE/BLOCK2B_FINAL_FREEZE_v1.0/evidence/B2-B-IV-A/COVARIATE_RETENTION_SUMMARY.tsv",
+      "sha256": "6ee0db36eced4d4c4c8fbd5e5b6370169d219e283febdb4839ea6317cb3ad377",
+      "rows": 42
+    },
+    "M3_ARCHITECTURE_FUNCTIONAL_ENRICHMENT.tsv": {
+      "source": "logs/session44/B2-D-FREEZE/BLOCK2D_FINAL_FREEZE_v1.0/evidence/B2-D-III-B02/M3_ARCHITECTURE_FUNCTIONAL_ENRICHMENT.tsv",
+      "sha256": "acb3ee2e0bf915593e8fb270a3aa8dbd6ef64209cd284e5692e568d7f224c3d6",
+      "rows": 81
+    },
+    "M6_DEGREE_MATCHED_REGULATORY_ENRICHMENT.tsv": {
+      "source": "logs/session44/B2-D-FREEZE/BLOCK2D_FINAL_FREEZE_v1.0/evidence/B2-D-III-B02/M6_DEGREE_MATCHED_REGULATORY_ENRICHMENT.tsv",
+      "sha256": "c7200c20912f1a7ee13737dc6ab7e0622d5703cf3c4a9d1244d8c33079df6a86",
+      "rows": 756
+    },
+    "M6_REGULON_PAIRWISE_OVERLAP.tsv": {
+      "source": "logs/session44/B2-D-FREEZE/BLOCK2D_FINAL_FREEZE_v1.0/evidence/B2-D-III-B02/M6_REGULON_PAIRWISE_OVERLAP.tsv",
+      "sha256": "24f59e6870750bf599d38f89fa6e64fe3b8c0eac31e38bfa61f9c47c0169ca33",
+      "rows": 861
+    },
+    "GSE283746_frozen37_celltype_validation_summary_v1.0.tsv": {
+      "source": "logs/session44/B2-D-FREEZE/BLOCK2D_FINAL_FREEZE_v1.0/evidence/B2-D-II-B/historical_evidence/REGULATORY_CELLULAR/GSE283746_frozen37_celltype_validation_summary_v1.0.tsv",
+      "sha256": "3e4d3086c7448ff758fb96ec73130c76a4d97bb699d66149e100f29064237512",
+      "rows": 11
+    },
+    "FINAL_FUNCTIONAL_REGULATORY_TEST_SUMMARY.tsv": {
+      "source": "logs/session44/B2-D-FREEZE/BLOCK2D_FINAL_FREEZE_v1.0/evidence/B2-D-III-C/FINAL_FUNCTIONAL_REGULATORY_TEST_SUMMARY.tsv",
+      "sha256": "a23297b3d09dd8aeb9a730d223c54ce22a145f881c3944be17ad3773f0c8978f",
+      "rows": 3
+    },
+    "FINAL_MANUSCRIPT_CLAIM_REGISTRY.tsv": {
+      "source": "logs/session44/B2-D-FREEZE/BLOCK2D_FINAL_FREEZE_v1.0/evidence/B2-D-IV-A/FINAL_MANUSCRIPT_CLAIM_REGISTRY.tsv",
+      "sha256": "c2796672b34a65c41a5215286ab732386fa56465f0d70eb94ae62e1e5ff5479e",
+      "rows": 16
+    },
+    "HISTORICAL_EVIDENCE_LIMITATIONS.tsv": {
+      "source": "logs/session44/B2-D-FREEZE/BLOCK2D_FINAL_FREEZE_v1.0/evidence/B2-D-II-B/HISTORICAL_EVIDENCE_LIMITATIONS.tsv",
+      "sha256": "beefeceee4d19413ba8dd0dcbdbb102d61c4609c7dfd3dad01ea6ed5a44b3e10",
+      "rows": 9
+    },
+    "FigureS5_v14_influenza_composition_robustness.pdf": {
+      "source": "results/supplementary_figures/FigureS5_composition_robustness/frozen_v14/figures/FigureS5_v14_influenza_composition_robustness.pdf",
+      "sha256": "c3b8ad7b0c1a74d29a84ca50b1cf30284782b4a88cf8b64d2f3fc5866a6a6510"
+    },
+    "FigureS6_v11_extended_regulatory_architecture.pdf": {
+      "source": "results/supplementary_figures/FigureS6_regulatory_architecture/frozen_v11/figures/FigureS6_v11_extended_regulatory_architecture.pdf",
+      "sha256": "2df2d6c68cda409abd588e118ab0eb2a0d4864528ad850b2a66828245c124fae"
+    },
+    "FigureS7_v9_crispr_functional_convergence.pdf": {
+      "source": "results/supplementary_figures/FigureS7_crispr_functional_convergence/frozen_v9/figures/FigureS7_v9_crispr_functional_convergence.pdf",
+      "sha256": "737eb42a03d3d3f678e34324fcfcce1dee11b41a2cf4782b15083dbf8f421577"
+    }
+  },
+  "rendering_font": "Liberation Sans",
+  "new_statistical_models": 0,
+  "M3_tested": 63,
+  "M3_insufficient_coverage": 18,
+  "M3_FDR05": 0,
+  "M6_tested": 756,
+  "M6_FDR05": 0,
+  "overlap_pairs": 861,
+  "regulators": [
+    37,
+    13,
+    8,
+    42
+  ],
+  "historical_pdf_panels": "S6 original PDF; S7 A/B and S8 A/B vector crops with historical plot geometry; historical numerical data not independently reconstructed",
+  "github_synchronized": false,
+  "artwork": [
+    {
+      "figure": "S5",
+      "panels": 4,
+      "raster_pixels": [
+        4200,
+        5100
+      ],
+      "exports": {
+        "tiff": {
+          "file": "FigureS5_SUBMISSION_IFN_benchmarking_sensitivity.tiff",
+          "bytes": 1204546,
+          "sha256": "3cf22f633375cf9e895742237f1d90be6cb5fdf5d13c0d3395d75ef898aa0e54"
+        },
+        "svg": {
+          "file": "FigureS5_SUBMISSION_IFN_benchmarking_sensitivity.svg",
+          "bytes": 238614,
+          "sha256": "a5c892d0b52aba4efcb9f49fd491e038a6cad5d1d8f03d0c78fa612c999dcdb6"
+        },
+        "pdf": {
+          "file": "FigureS5_SUBMISSION_IFN_benchmarking_sensitivity.pdf",
+          "bytes": 33524,
+          "sha256": "a3d5ae41771a0a079413bc41abd76a9efaeb5d5de9db5da55c608e96c6af229f"
+        },
+        "png": {
+          "file": "FigureS5_SUBMISSION_IFN_benchmarking_sensitivity.png",
+          "bytes": 521764,
+          "sha256": "7d462a5c4787a1669ac439e21a99224ed9e96c17e5c7e5043bd285b5588d7bc4"
+        }
+      },
+      "retained_original_pdf": false
+    },
+    {
+      "figure": "S6",
+      "panels": 4,
+      "raster_pixels": [
+        4200,
+        3301
+      ],
+      "exports": {
+        "png": {
+          "file": "FigureS6_SUBMISSION_composition_robustness.png",
+          "bytes": 462411,
+          "sha256": "a885e87bac7afe305705b0efa2b37e0dcbed035c47666d8c63611f9bf372bd10"
+        },
+        "pdf": {
+          "file": "FigureS6_SUBMISSION_composition_robustness.pdf",
+          "bytes": 34901,
+          "sha256": "c3b8ad7b0c1a74d29a84ca50b1cf30284782b4a88cf8b64d2f3fc5866a6a6510"
+        },
+        "svg": {
+          "file": "FigureS6_SUBMISSION_composition_robustness.svg",
+          "bytes": 190346,
+          "sha256": "ad247297f995874d8a30e00941749ab295a16014e8394005210f7083b7c6d781"
+        },
+        "tiff": {
+          "file": "FigureS6_SUBMISSION_composition_robustness.tiff",
+          "bytes": 748542,
+          "sha256": "de12a8267009e4ee5a28e9caadc0324fa6e9c23f6b2a4003d742a3af7835acb3"
+        }
+      },
+      "retained_original_pdf": true
+    },
+    {
+      "figure": "S7",
+      "panels": 4,
+      "raster_pixels": [
+        4200,
+        5100
+      ],
+      "exports": {
+        "svg": {
+          "file": "FigureS7_SUBMISSION_extended_regulatory_architecture.svg",
+          "bytes": 510859,
+          "sha256": "599c20ec54cf3dd0c11c4950b2a82b9de78303e857470cb746b24138bf3d8229"
+        },
+        "tiff": {
+          "file": "FigureS7_SUBMISSION_extended_regulatory_architecture.tiff",
+          "bytes": 1579822,
+          "sha256": "3e6a3745cd1b4976af92296db62d2d8bdbbe2f595dcadf5f62a155217968807f"
+        },
+        "pdf": {
+          "file": "FigureS7_SUBMISSION_extended_regulatory_architecture.pdf",
+          "bytes": 80843,
+          "sha256": "6fc437a6a5797fe95adf667d45367ccf8496fc68d61466d00a56d56fe105f087"
+        },
+        "png": {
+          "file": "FigureS7_SUBMISSION_extended_regulatory_architecture.png",
+          "bytes": 597420,
+          "sha256": "4b176d7a6cc8c1fafc26f91ccb2c7ea654e289995af7180a577bd99de76030cb"
+        }
+      },
+      "retained_original_pdf": false
+    },
+    {
+      "figure": "S8",
+      "panels": 4,
+      "raster_pixels": [
+        4200,
+        5100
+      ],
+      "exports": {
+        "svg": {
+          "file": "FigureS8_SUBMISSION_CRISPR_matched_enrichment.svg",
+          "bytes": 723716,
+          "sha256": "c596c9bdfadced8775152fcfc1747d4f54f4252c68598deaa149c890cbe01007"
+        },
+        "tiff": {
+          "file": "FigureS8_SUBMISSION_CRISPR_matched_enrichment.tiff",
+          "bytes": 1318542,
+          "sha256": "1b737485d4de1efaec2ff96ad0976eefecd73227047f68f903b8d49773319284"
+        },
+        "pdf": {
+          "file": "FigureS8_SUBMISSION_CRISPR_matched_enrichment.pdf",
+          "bytes": 66184,
+          "sha256": "2a4871e3b6b7e59da4f44d45d7ff6955a6a19811aff3337358517760a3c3b1da"
+        },
+        "png": {
+          "file": "FigureS8_SUBMISSION_CRISPR_matched_enrichment.png",
+          "bytes": 773564,
+          "sha256": "6bfb2d549de407313138f7e362d74442961bcdf7a0c8334853b5fe1d205c36cc"
+        }
+      },
+      "retained_original_pdf": false
+    }
+  ]
+}

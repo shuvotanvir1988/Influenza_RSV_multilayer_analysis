@@ -1,0 +1,9 @@
+{
+  "batch": "S5-S8",
+  "visual_acceptance": true,
+  "source_and_artwork_manifest_records_verified": 40,
+  "artwork_files": 16,
+  "new_models": 0,
+  "archive_sha256": "e65d9c464109bf2269bd8225782abd6f809505386851496d794284d611e091f9",
+  "accepted_utc": "2026-12-08T02:25:54.057516+00:00"
+}
