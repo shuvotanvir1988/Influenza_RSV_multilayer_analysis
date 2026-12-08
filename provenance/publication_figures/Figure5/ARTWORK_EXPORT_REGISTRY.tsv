@@ -1,0 +1,6 @@
+format	path	bytes	sha256	below_15_MB	export_dpi	pixels	mode	dpi
+pdf	figures/Figure5_SUBMISSION_v18_cellular_regulatory_evidence.pdf	73970	3faa4f711a12777a06a5371ac4c2c29f5ed6b1bd4ce65222fb5f20a99ff22d20	True	600			
+svg	figures/Figure5_SUBMISSION_v18_cellular_regulatory_evidence.svg	112109	9e5595376db238ac3f5b88e5233b39b0c192c1267c1588f5bead52345e7a85ad	True	600			
+eps	figures/Figure5_SUBMISSION_v18_cellular_regulatory_evidence.eps	430827	bd3383c23b73d8f7b6908fa9cb62bef7d3ef46a167f4c9ce796fd024c739abd8	True	300			
+png	figures/Figure5_SUBMISSION_v18_cellular_regulatory_evidence.png	832628	17fd368772cbd9f5c2b89b52349ed07b5a7ad8998a621413505f7ef19bf2519c	True	600	[4200, 5100]	RGB	[599.9988, 599.9988]
+tiff	figures/Figure5_SUBMISSION_v18_cellular_regulatory_evidence.tiff	1735006	c18eacd5b5e4422f77fed1c2a2aa6b1350eaae8dbda5ec0dbaea346cc36f2263	True	600	[4200, 5100]	RGB	[600.0, 600.0]
