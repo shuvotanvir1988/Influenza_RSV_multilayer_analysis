@@ -1,0 +1,6 @@
+format	path	bytes	sha256	export_dpi	below_15_MB	pixels	mode	dpi
+pdf	figures/Figure6_SUBMISSION_v11_external_functional_evidence.pdf	64780	51035946381804236248081b056f8c6cd47f4e539392c32518b284f3e5a036c3	600	True			
+svg	figures/Figure6_SUBMISSION_v11_external_functional_evidence.svg	38031	c93dee85440ba0f0918a974a03e313f51890fa1fdc2e8f0eb157f9a83559a36e	600	True			
+eps	figures/Figure6_SUBMISSION_v11_external_functional_evidence.eps	255400	8fce1bcedceddb5c8875038699db8f18bb235ec277483af8c3031410495b7c68	300	True			
+png	figures/Figure6_SUBMISSION_v11_external_functional_evidence.png	919462	e759cb99b1d0a74ab02e47ba8fc9cfba90ec35091eeef1b62a4114fc285f0e40	600	True	[4200, 5100]	RGB	[599.9988, 599.9988]
+tiff	figures/Figure6_SUBMISSION_v11_external_functional_evidence.tiff	1308738	8e604e3e738658b62c4c51e646220177c5baef94e5f15bea5dfe42993524b9d1	600	True	[4200, 5100]	RGB	[600.0, 600.0]

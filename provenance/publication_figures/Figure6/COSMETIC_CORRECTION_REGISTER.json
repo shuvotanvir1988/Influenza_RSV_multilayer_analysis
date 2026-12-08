@@ -1,0 +1,16 @@
+{
+  "baseline": "v10",
+  "revised": "v11",
+  "baseline_sha256": "c1c077c1ce49eb4890a8b01a72a54ff745f0e732c56fbd266c3ab83b790598af",
+  "revised_sha256": "59e24207ad582425ac11a2e1dbe5499ed34853165e87f90528e3ca46b560516d",
+  "corrections": [
+    "Clarify Panel A numerical ratios",
+    "Replace zero-denominator display with N/E",
+    "Define N/E",
+    "Improve exploratory-row text contrast",
+    "Clarify functional correlation magnitude",
+    "Clarify eligible gene background"
+  ],
+  "scientific_changes_authorized": false,
+  "new_statistical_models_authorized": false
+}
