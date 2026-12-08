@@ -1,0 +1,12 @@
+{
+  "batch": "S9-S12",
+  "visual_acceptance": true,
+  "source_and_artwork_manifest_records_verified": 23,
+  "artwork_files": 16,
+  "new_models": 0,
+  "archive_sha256": "67572f519795c4f113b9888e51701dede5e1e1a6c343b068930e67532551b450",
+  "verified_original_source_records": 6,
+  "nn_manifest_files_verified": 47,
+  "nn_manifest_verification": "PASS",
+  "accepted_utc": "2026-12-08T02:26:04.562118+00:00"
+}

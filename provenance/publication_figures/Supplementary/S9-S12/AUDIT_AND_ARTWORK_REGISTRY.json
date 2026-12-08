@@ -1,0 +1,169 @@
+{
+  "status": "TECHNICAL_PASS_VISUAL_REVIEW_PENDING",
+  "sources": {
+    "FigureS8_v7_proteomic_validation.pdf": {
+      "source": "results/supplementary_figures/FigureS8_proteomic_validation/frozen_v7/figures/FigureS8_v7_proteomic_validation.pdf",
+      "sha256": "73bfaea6d01f1a62e3fa724c8d2e515d4c9b0e818d56a6e4334f20951c403566",
+      "verification": "historical registry match"
+    },
+    "Supplementary_Figure_S10_molecular_functional_convergence_robustness.pdf": {
+      "source": "results/session40_script_organization/manuscript_supplementary_figures/figures/Supplementary_Figure_S10_molecular_functional_convergence_robustness.pdf",
+      "sha256": "1061fba49780fae0ed1cdd5495e491f06035905c26fde8be69f641d23fcfb6ab",
+      "verification": "historical registry match"
+    },
+    "Supplementary_Figure_S11_single_cell_localization_robustness.pdf": {
+      "source": "results/session40_script_organization/manuscript_supplementary_figures/figures/Supplementary_Figure_S11_single_cell_localization_robustness.pdf",
+      "sha256": "2ef39abb1fe9d60d764b949c59e97e16cf91f2a192f8949558e32084b3ac8266",
+      "verification": "historical registry match"
+    },
+    "NN_Supplementary_Figure_Candidate_v1.3.pdf": {
+      "source": "results/neural_network/final_release/NN_FIGURE_PACKAGE_v1.3/figures/NN_Supplementary_Figure_Candidate_v1.3.pdf",
+      "sha256": "5f0b5f08d63d37cf3bddda79e6f1f112ed8f426793fd8ca0c9c50c35196479f1",
+      "verification": "uploaded PDF identity and recovered file size; local frozen manifest verification required before release"
+    },
+    "NN_Supplementary_Attribution_v1.3.pdf": {
+      "source": "results/neural_network/final_release/NN_FIGURE_PACKAGE_v1.3/figures/NN_Supplementary_Attribution_v1.3.pdf",
+      "sha256": "a278d6d006543dd8f8e68f58e9facb15b745c308172ca7dcd2aa8d0b59128970",
+      "verification": "uploaded PDF identity and recovered file size; local frozen manifest verification required before release"
+    },
+    "Influenza-P01_frozen84_validation_summary_v1.0.tsv": {
+      "source": "logs/session44/B2-D-FREEZE/BLOCK2D_FINAL_FREEZE_v1.0/evidence/B2-D-II-B/historical_evidence/PROTEOMIC/Influenza-P01_frozen84_validation_summary_v1.0.tsv",
+      "sha256": "9d5aaf917a7f3f517c711caf59f7a584c7acb1c0382cd05b3609803744328b23",
+      "verification": "evidence registry match"
+    }
+  },
+  "source_registry_records_verified": 4,
+  "neural_pdf_uploaded_identity_verified": 2,
+  "neural_frozen_manifest_verification_pending": true,
+  "new_statistical_models": 0,
+  "new_model_training": 0,
+  "rendering_font": "Liberation Sans",
+  "historical_numerical_plotting_tables_not_independently_recovered": true,
+  "superseded_historical_priority_ranking_excluded": true,
+  "artwork": [
+    {
+      "figure": "S9",
+      "panels": 4,
+      "raster_pixels": [
+        4200,
+        5100
+      ],
+      "source_pdf_byte_identical": false,
+      "exports": {
+        "svg": {
+          "file": "FigureS9_SUBMISSION_extended_molecular_proteomic_evidence.svg",
+          "bytes": 1318016,
+          "sha256": "c7fcc4a36f6f62944ee303f8c0f5d4f2305203fe5fcac59d4b91f9d22ab64469"
+        },
+        "tiff": {
+          "file": "FigureS9_SUBMISSION_extended_molecular_proteomic_evidence.tiff",
+          "bytes": 1208142,
+          "sha256": "41c202d091a43f4d04280c0704f345958aacb0df36c05ca2a3a86f27f55ce26f"
+        },
+        "png": {
+          "file": "FigureS9_SUBMISSION_extended_molecular_proteomic_evidence.png",
+          "bytes": 637191,
+          "sha256": "54e8669e43ec1d36403c4fcdd209c08f68c0eb62c02632271aac975cd46dabb8"
+        },
+        "pdf": {
+          "file": "FigureS9_SUBMISSION_extended_molecular_proteomic_evidence.pdf",
+          "bytes": 97330,
+          "sha256": "464e76e95712759a03fef326b94c3b7cb52ba8224a566a1e6a635009e42db7e5"
+        }
+      }
+    },
+    {
+      "figure": "S10",
+      "panels": 2,
+      "raster_pixels": [
+        4200,
+        2280
+      ],
+      "source_pdf_byte_identical": false,
+      "exports": {
+        "tiff": {
+          "file": "FigureS10_SUBMISSION_influenza_single_cell_localization.tiff",
+          "bytes": 511542,
+          "sha256": "68e33a56b6f73ddd684b43d1753293678c8e723d94b1a8bd73bdc99fb3ee9e9c"
+        },
+        "pdf": {
+          "file": "FigureS10_SUBMISSION_influenza_single_cell_localization.pdf",
+          "bytes": 62645,
+          "sha256": "f88de8cac76a3774c8b5bce7006bd9d276eab267914f178396c15b7319c6c38f"
+        },
+        "png": {
+          "file": "FigureS10_SUBMISSION_influenza_single_cell_localization.png",
+          "bytes": 225247,
+          "sha256": "45969acf753b995524d5243e21e039834eceec3fbb3de0e61ecb820a5a529e44"
+        },
+        "svg": {
+          "file": "FigureS10_SUBMISSION_influenza_single_cell_localization.svg",
+          "bytes": 456512,
+          "sha256": "d5508a8ff16011807b410c04880c37aee5a09da1de5b5d8c91146170fc9766ce"
+        }
+      }
+    },
+    {
+      "figure": "S11",
+      "panels": 4,
+      "raster_pixels": [
+        4200,
+        3110
+      ],
+      "source_pdf_byte_identical": true,
+      "exports": {
+        "pdf": {
+          "file": "FigureS11_SUBMISSION_neural_network_robustness.pdf",
+          "bytes": 32270,
+          "sha256": "5f0b5f08d63d37cf3bddda79e6f1f112ed8f426793fd8ca0c9c50c35196479f1"
+        },
+        "png": {
+          "file": "FigureS11_SUBMISSION_neural_network_robustness.png",
+          "bytes": 312843,
+          "sha256": "23ec092747d92b80a32b8afdf5e94833d63eeb6dac19c85636d51514b5e0ad43"
+        },
+        "svg": {
+          "file": "FigureS11_SUBMISSION_neural_network_robustness.svg",
+          "bytes": 163238,
+          "sha256": "bd580bd214f8bd81f12ffc35b3e3301c3df73f6364a17a721d0d7a24d07c9bb1"
+        },
+        "tiff": {
+          "file": "FigureS11_SUBMISSION_neural_network_robustness.tiff",
+          "bytes": 1028548,
+          "sha256": "6841e02af62f7cafcde84dd4167ab22f982b543a3901f13233f29b115ecd3858"
+        }
+      }
+    },
+    {
+      "figure": "S12",
+      "panels": 1,
+      "raster_pixels": [
+        4200,
+        2575
+      ],
+      "source_pdf_byte_identical": true,
+      "exports": {
+        "svg": {
+          "file": "FigureS12_SUBMISSION_neural_network_pathway_attribution.svg",
+          "bytes": 82653,
+          "sha256": "dbff47079861f1a2e26b32b729d78f195e4d5be664478d7293ab153239c0e6ed"
+        },
+        "tiff": {
+          "file": "FigureS12_SUBMISSION_neural_network_pathway_attribution.tiff",
+          "bytes": 525930,
+          "sha256": "e639892e7e4b2b0121afa49567fc10abacadc9c6acf98e687357891d2e708f4b"
+        },
+        "pdf": {
+          "file": "FigureS12_SUBMISSION_neural_network_pathway_attribution.pdf",
+          "bytes": 26596,
+          "sha256": "a278d6d006543dd8f8e68f58e9facb15b745c308172ca7dcd2aa8d0b59128970"
+        },
+        "png": {
+          "file": "FigureS12_SUBMISSION_neural_network_pathway_attribution.png",
+          "bytes": 168695,
+          "sha256": "e745c794a1f51dd2bb265834552fd0ee68a3319bf09e56d9a26581b142a37d96"
+        }
+      }
+    }
+  ]
+}
