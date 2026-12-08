@@ -1,0 +1,362 @@
+{
+  "status": "SOURCE_AND_TECHNICAL_VERIFICATION_PASS",
+  "source_manifest_records_verified": 41,
+  "source_manifest_records_not_supplied": [
+    "results/supplementary_figures/FigureS1_discovery_QC/frozen_v6/figures/FigureS1_v6_discovery_postcollapse_QC.png",
+    "results/supplementary_figures/FigureS1_discovery_QC/frozen_v6/figures/FigureS1_v6_discovery_postcollapse_QC.svg",
+    "results/supplementary_figures/FigureS1_discovery_QC/frozen_v6/logs/FigureS1_v6_FINAL_QA.log",
+    "results/supplementary_figures/FigureS2_DE_robustness/frozen_v4/figures/FigureS2_v4_differential_expression_robustness.png",
+    "results/supplementary_figures/FigureS2_DE_robustness/frozen_v4/figures/FigureS2_v4_differential_expression_robustness.svg",
+    "results/supplementary_figures/FigureS2_DE_robustness/frozen_v4/logs/FigureS2_v4_FINAL_QA.log",
+    "results/supplementary_figures/FigureS3_signature_robustness/frozen_v10/figures/FigureS3_v10_influenza_amplified_architecture.png",
+    "results/supplementary_figures/FigureS3_signature_robustness/frozen_v10/figures/FigureS3_v10_influenza_amplified_architecture.svg",
+    "results/supplementary_figures/FigureS3_signature_robustness/frozen_v10/logs/FigureS3_v10_FINAL_QA.log",
+    "results/supplementary_figures/FigureS4_influenza_pathways/frozen_v4/figures/FigureS4_v4_extended_influenza_pathway_architecture.png",
+    "results/supplementary_figures/FigureS4_influenza_pathways/frozen_v4/figures/FigureS4_v4_extended_influenza_pathway_architecture.svg",
+    "results/supplementary_figures/FigureS4_influenza_pathways/frozen_v4/logs/FigureS4_v4_FINAL_QA.log"
+  ],
+  "verified_source_records": [
+    {
+      "path": "results/supplementary_figures/FigureS1_discovery_QC/frozen_v6/figures/FigureS1_v6_discovery_postcollapse_QC.pdf",
+      "sha256": "7f23c8f5201fe38ab164331b9f813e6cdda1aa0e0a49ae6174231caf9e7ed035"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS1_discovery_QC/frozen_v6/provenance/FigureS1_v6_FREEZE_MANIFEST.txt",
+      "sha256": "3c7706c667968b1543b55fa29189a54a6700cb8a981aab81602481d04544a725"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS1_discovery_QC/frozen_v6/scripts/generate_FigureS1_discovery_QC_v6.py",
+      "sha256": "db1576dcc7ed35c6b2da1378580a80c22f6f44adb9e1b5f6d81b840f5b7d89bb"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS1_discovery_QC/frozen_v6/tables/FigureS1_GPL10558_PCA_source.tsv",
+      "sha256": "98ccbf3dc01d3686ee4cd99de89cd70fa0bf160dfa5f9bedecdd15faef148dfc"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS1_discovery_QC/frozen_v6/tables/FigureS1_GPL10558_sample_statistics_source.tsv",
+      "sha256": "cf06e04ef0a24dd68e9655360348a8c9783c4589ddd685a9be117509e152a830"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS1_discovery_QC/frozen_v6/tables/FigureS1_GPL6884_PCA_source.tsv",
+      "sha256": "547784cc87e3fe897b380bbf6d99c7865edd23a004545dbd8e0da6064473f43d"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS1_discovery_QC/frozen_v6/tables/FigureS1_GPL6884_sample_statistics_source.tsv",
+      "sha256": "4df1d58b09215dfc24dabc5563cdc7c7fa5458a8758929b4bb331ae75b286c72"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS2_DE_robustness/frozen_v4/figures/FigureS2_v4_differential_expression_robustness.pdf",
+      "sha256": "6c5feab86e60ae3726c99137e78f31ccedbf489a5336b5b84cc4f7077c5ab258"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS2_DE_robustness/frozen_v4/provenance/FigureS2_v4_FREEZE_MANIFEST.txt",
+      "sha256": "903db16428b6dac20ef7208d4397256a4bc49ecc9a816172d9a86c9b9b2d52f5"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS2_DE_robustness/frozen_v4/scripts/generate_FigureS2_DE_robustness_v4.py",
+      "sha256": "e324670a2c9ecb3fd84cccea29bcca006fadecabed9c5be77bc1708037bdf53e"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS2_DE_robustness/frozen_v4/tables/FigureS2_panelA_Influenza_adjusted_vs_unadjusted.tsv",
+      "sha256": "379663f41fb15b6f9e308d23c10c297fa2c6de4f369046dcc053aef3cc9b1619"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS2_DE_robustness/frozen_v4/tables/FigureS2_panelB_Influenza_vs_RSV_adjusted_vs_unadjusted.tsv",
+      "sha256": "38de5500b957e4dd3050bc8f1b75419f9fcbfdbe253d18074a04fd7928bb9f50"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS2_DE_robustness/frozen_v4/tables/FigureS2_panelC_Influenza_vs_RSV_age_sensitivity.tsv",
+      "sha256": "98957dcfd50837e4de8c8726057820fea668546ccd9ae90168d686707049183d"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS2_DE_robustness/frozen_v4/tables/FigureS2_panelD_global_sensitivity_summary.tsv",
+      "sha256": "342e84b114a93aa0cf7ebe1c5578238df180ca8cbce0183b8bac47006950fd35"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS3_signature_robustness/frozen_v10/figures/FigureS3_v10_influenza_amplified_architecture.pdf",
+      "sha256": "6924ca47c95063d5a5db790ac7806234707cdfb355192f5e405de06e8231dfce"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS3_signature_robustness/frozen_v10/provenance/FigureS3_v10_FREEZE_MANIFEST.txt",
+      "sha256": "8c18395a984aa98ce37c53b036a0e137d62c84f94e7590348a6a9c578a227f0e"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS3_signature_robustness/frozen_v10/scripts/generate_FigureS3_signature_robustness_v10.py",
+      "sha256": "95e07d264bf505ff991835392e406a84ef097c9acfd5bedd6353d52d21976c69"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS3_signature_robustness/frozen_v10/tables/FigureS3_derivation_source.tsv",
+      "sha256": "f1705242502dbbb9be17a00994f8c7da474550cdbe1e6bdb51560102f62cadf4"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS3_signature_robustness/frozen_v10/tables/FigureS3_frozen170_source.tsv",
+      "sha256": "86338049d883cd4ab7f2ee29e03a774374c7815ab8f458c50a96c08370fa53be"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS3_signature_robustness/frozen_v10/tables/FigureS3_panelD_frozen37_influenza_amplification.tsv",
+      "sha256": "841059699244e6a0bb85e8a1d4c44ae10f72b858462ee72bb6909db97fd3501c"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS4_influenza_pathways/frozen_v4/figures/FigureS4_v4_extended_influenza_pathway_architecture.pdf",
+      "sha256": "2a8353def03d0b01a4672008b88197ff9678f6b010755f83b7df575e4ca21520"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS4_influenza_pathways/frozen_v4/provenance/FigureS4_v4_FREEZE_MANIFEST.txt",
+      "sha256": "b5eaccf51c01b623a3ef350a616ef7f64402c2c809d3f3d11c90df60e74c2f22"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS4_influenza_pathways/frozen_v4/scripts/generate_FigureS4_influenza_pathways_v4.py",
+      "sha256": "43a4d031d9880b002e6a71fa7bbc33f3c52f24858e0d7b5f0ac970c089e93f06"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS4_influenza_pathways/frozen_v4/tables/FigureS4_panelA_significant_Hallmark.tsv",
+      "sha256": "ecc4e7d0c6cb067355f04e4ec4a648a3632b7c66f553de67fafa6c19174c22dc"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS4_influenza_pathways/frozen_v4/tables/FigureS4_panelB_representative_Reactome.tsv",
+      "sha256": "8a54d8874a2a0799f02fd235198f4af9137cc382dde80955e5468a218137d06a"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS4_influenza_pathways/frozen_v4/tables/FigureS4_panelC_recurrent_leading_edge_genes.tsv",
+      "sha256": "bafa9de79d8239c3b31d012fbac447cd6fa9a741255d77e8bf8a496ada841039"
+    },
+    {
+      "path": "results/supplementary_figures/FigureS4_influenza_pathways/frozen_v4/tables/FigureS4_panelD_theme_robustness.tsv",
+      "sha256": "7f2cf648adf95400c36ad6711ffb9d9e32b9af4a01d982eca2d495bd313c8e5e"
+    },
+    {
+      "path": "runtime_test_logs/P3-04-F03-B/FIGURE3A_PUBLISHED_SIGNATURE_DATA.tsv",
+      "sha256": "dc7691c4a3f922da6195216845605e3a662fe8f99dc1006dcc4245cb846ed433"
+    },
+    {
+      "path": "runtime_test_logs/P3-04-F03-B/FIGURE3B_IFN_PARTITION_DATA.tsv",
+      "sha256": "905eb777b15b27228d18051210d35a06035f48178131e3f37388f3fdf5342214"
+    },
+    {
+      "path": "runtime_test_logs/P3-04-F03-B/FIGURE3C_HALLMARK_DISPLAY_CANDIDATES.tsv",
+      "sha256": "3557c016b58edbd134f6ca1fc8193d20909e12b4aa1c531e191a70226ed62072"
+    },
+    {
+      "path": "runtime_test_logs/P3-04-F03-B/FIGURE3_PANEL_SELECTION_PROTOCOL.json",
+      "sha256": "23144b82f661410d7546c1ec2982c40da920765b1612b14872ff36d40e951369"
+    },
+    {
+      "path": "runtime_test_logs/P3-04-F03-B/FIGURE3_SOURCE_AUTHORITY_REGISTRY.tsv",
+      "sha256": "200c49306870f1f2f017e3aa98ea55bb0f08fb2d154149ca6d4c8f6ad552986f"
+    },
+    {
+      "path": "runtime_test_logs/P3-04-F03-B/FINAL_SUMMARY.json",
+      "sha256": "c001d33bf3a4b72ed2406b48584ab7730a5c640f0a7f74269f175a9012a4ed00"
+    },
+    {
+      "path": "runtime_test_logs/P3-04-F03-B/GSEA_AUTHORITY_AUDIT.tsv",
+      "sha256": "f75f34e2e2b2f9f0e578abd3d203cae9aac24a424b1ce4ba3ae0feb4d8d59ae2"
+    },
+    {
+      "path": "runtime_test_logs/P3-04-F03-B/HALLMARK_PATHWAY_CLASSIFICATION.tsv",
+      "sha256": "ecb86a0debc998137ccb07ac2ff498aef5ab4ab1968ad41927adecfc36a5dcfe"
+    },
+    {
+      "path": "runtime_test_logs/P3-04-F03-B/ORIGINAL_FIGURE3_PRODUCER_EXCERPT.txt",
+      "sha256": "6207534803e606edabe2900b9b6072a49dc09af1dc69651b8cbabc00e89ba1b5"
+    },
+    {
+      "path": "runtime_test_logs/P3-04-F03-B/RECOVERED_Figure3_SUBMISSION_v4_antiviral_programs.tsv",
+      "sha256": "11ac456359824d1c750f9423ec4c1feb01b77f4d34be8bdf64c3a64208d7d2c9"
+    },
+    {
+      "path": "runtime_test_logs/P3-04-F03-B/RECOVERED_Figure3_SUBMISSION_v4_domain_matrix.tsv",
+      "sha256": "e24ed751afde76810d71b97225f4dd982a88d28a137d5df17a258cf7b74ede11"
+    },
+    {
+      "path": "runtime_test_logs/P3-04-F03-B/RECOVERED_Figure3_SUBMISSION_v4_leading_edge_recurrence.tsv",
+      "sha256": "c0d342d2424dbb2d03bcbbbae593b1f452eb3b0f4b6a07a7615012777cc6dd9a"
+    },
+    {
+      "path": "runtime_test_logs/P3-04-F03-B/VERIFIED_COMPLETE_GSEA_RESULTS.tsv.gz",
+      "sha256": "28867f35353d5b83ef43f292222078252f5ed947254704e98ae20ae01432105c"
+    },
+    {
+      "path": "runtime_test_logs/P3-04-F03-B/select_figure3_pathways.py",
+      "sha256": "cd0a6c6d54a3efb7f3d35629c077f4353dcab8e34d74e311af5582033e3970eb"
+    }
+  ],
+  "QC_group_counts": {
+    "GPL6884": {
+      "RSV acute": 107,
+      "Healthy control": 31,
+      "HRV acute": 30,
+      "RSV recovery": 21,
+      "Influenza A acute": 16
+    },
+    "GPL10558": {
+      "RSV acute": 28,
+      "Healthy control": 8
+    }
+  },
+  "DE_sensitivity_correlations": {
+    "GPL6884 Influenza adjusted vs unadjusted": [
+      0.9998814578007916,
+      0.9998776022999283
+    ],
+    "GPL6884 Influenza-vs-RSV adjusted vs unadjusted": [
+      0.9925084646108999,
+      0.9910017527963024
+    ],
+    "GPL6884 Influenza-vs-RSV primary vs age-restricted": [
+      0.994088405271665,
+      0.9908559980371152
+    ]
+  },
+  "architecture_counts": {
+    "Shared core": 130,
+    "Influenza-amplified": 37,
+    "RSV-amplified": 3
+  },
+  "S4_Hallmark_exact": 25,
+  "S4_Reactome_exact": 10,
+  "S4_IFN_recurrence_crosschecked": 5,
+  "S4_other_recurrence_and_theme_summary": "Preserved checksum-verified historical tables; full theme-membership sources not independently recomputed",
+  "new_models": 0,
+  "artwork": [
+    {
+      "figure": "S1",
+      "source_pdf_sha256": "7f23c8f5201fe38ab164331b9f813e6cdda1aa0e0a49ae6174231caf9e7ed035",
+      "source_pdf_original_preserved": true,
+      "panels": 4,
+      "width_inches": 7,
+      "raster_pixels": [
+        4200,
+        2956
+      ],
+      "dpi": 600,
+      "exports": {
+        "pdf": {
+          "file": "FigureS1_SUBMISSION_discovery_QC.pdf",
+          "sha256": "7f23c8f5201fe38ab164331b9f813e6cdda1aa0e0a49ae6174231caf9e7ed035",
+          "bytes": 31089
+        },
+        "png": {
+          "file": "FigureS1_SUBMISSION_discovery_QC.png",
+          "sha256": "4538114ad05393949b23a3785e5b5453b0052da12da6f2be5d1705cb9f6c098b",
+          "bytes": 422971
+        },
+        "svg": {
+          "file": "FigureS1_SUBMISSION_discovery_QC.svg",
+          "sha256": "2caafe244bc4a99bb941da10e3f1f101de1661a1dd59719cb4beee4bd1696c79",
+          "bytes": 428579
+        },
+        "tiff": {
+          "file": "FigureS1_SUBMISSION_discovery_QC.tiff",
+          "sha256": "64e0489048c41c7877bf19fd4cf26968f56247bb26e8a50298adb805e08b0442",
+          "bytes": 741776
+        }
+      }
+    },
+    {
+      "figure": "S2",
+      "source_pdf_sha256": "6c5feab86e60ae3726c99137e78f31ccedbf489a5336b5b84cc4f7077c5ab258",
+      "source_pdf_original_preserved": true,
+      "panels": 4,
+      "width_inches": 7,
+      "raster_pixels": [
+        4200,
+        3059
+      ],
+      "dpi": 600,
+      "exports": {
+        "pdf": {
+          "file": "FigureS2_SUBMISSION_DE_robustness.pdf",
+          "sha256": "6c5feab86e60ae3726c99137e78f31ccedbf489a5336b5b84cc4f7077c5ab258",
+          "bytes": 48934
+        },
+        "png": {
+          "file": "FigureS2_SUBMISSION_DE_robustness.png",
+          "sha256": "53665e43f9614eb86d56c8821f94f82147cbb2c4b520b16b58fb2222ba84c99a",
+          "bytes": 467780
+        },
+        "svg": {
+          "file": "FigureS2_SUBMISSION_DE_robustness.svg",
+          "sha256": "98fd83d6340e45f46cd44735c5a5143e356af1095f53d8961f2c94a78cdac121",
+          "bytes": 174844
+        },
+        "tiff": {
+          "file": "FigureS2_SUBMISSION_DE_robustness.tiff",
+          "sha256": "cb0af2f7a05d485a898f7a25d6d310e1d6f255a1fc4205f8217124aaccd5c59e",
+          "bytes": 843792
+        }
+      }
+    },
+    {
+      "figure": "S3",
+      "source_pdf_sha256": "6924ca47c95063d5a5db790ac7806234707cdfb355192f5e405de06e8231dfce",
+      "source_pdf_original_preserved": false,
+      "panels": 2,
+      "width_inches": 7,
+      "raster_pixels": [
+        4200,
+        3210
+      ],
+      "dpi": 600,
+      "exports": {
+        "pdf": {
+          "file": "FigureS3_SUBMISSION_extended_gene_architecture.pdf",
+          "sha256": "f22a94301e59eeb27a67aaf1902a9ada667d5998a4ce1d829609ca110b52755b",
+          "bytes": 26400
+        },
+        "png": {
+          "file": "FigureS3_SUBMISSION_extended_gene_architecture.png",
+          "sha256": "c504f72e9615030e2cea44ef32e426898cc4d85c626228c1fed54173a9864523",
+          "bytes": 295618
+        },
+        "svg": {
+          "file": "FigureS3_SUBMISSION_extended_gene_architecture.svg",
+          "sha256": "e880ddf29610af3726af93a3519758c1b00277d90db3c395b8d30e95009a6409",
+          "bytes": 158254
+        },
+        "tiff": {
+          "file": "FigureS3_SUBMISSION_extended_gene_architecture.tiff",
+          "sha256": "bcb869dbcc554a7f9e0394e8be9e06861ad0d49bc719928e9813b702dc147213",
+          "bytes": 776570
+        }
+      }
+    },
+    {
+      "figure": "S4",
+      "source_pdf_sha256": "2a8353def03d0b01a4672008b88197ff9678f6b010755f83b7df575e4ca21520",
+      "source_pdf_original_preserved": false,
+      "panels": 4,
+      "width_inches": 7,
+      "raster_pixels": [
+        4200,
+        5100
+      ],
+      "dpi": 600,
+      "exports": {
+        "pdf": {
+          "file": "FigureS4_SUBMISSION_extended_pathways.pdf",
+          "sha256": "760a9f104d21a2279f34ead3afbd1286b4b55effbb1e8f3cfa147355da2980c6",
+          "bytes": 33779
+        },
+        "png": {
+          "file": "FigureS4_SUBMISSION_extended_pathways.png",
+          "sha256": "d2ccfde55fa6006999f9962bc4607f9ee842e8e07417131c190d0c60a5295f4d",
+          "bytes": 772899
+        },
+        "svg": {
+          "file": "FigureS4_SUBMISSION_extended_pathways.svg",
+          "sha256": "ed3aacc51e1005e2748c275750821b5c979ef7809c294713fb4bb70a81bdd1ae",
+          "bytes": 286326
+        },
+        "tiff": {
+          "file": "FigureS4_SUBMISSION_extended_pathways.tiff",
+          "sha256": "5a01db41885593dae33110b53e9867c24d53100b129369eb119e8a48143fd11b",
+          "bytes": 1371200
+        }
+      }
+    }
+  ],
+  "visual_acceptance": "PENDING_USER_REVIEW",
+  "github_synchronized": false,
+  "rendering_font": "Liberation Sans"
+}
