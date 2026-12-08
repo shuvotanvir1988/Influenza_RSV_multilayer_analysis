@@ -1,0 +1,11 @@
+{
+  "release": "v1.3",
+  "revision_type": "cosmetic_only",
+  "original_scientific_tables_verified": 20,
+  "original_fitted_weights_unchanged": true,
+  "original_attributions_unchanged": true,
+  "original_predictions_unchanged": true,
+  "model_retraining_performed": false,
+  "figure_files": 12,
+  "status": "PASS"
+}

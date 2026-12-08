@@ -1,0 +1,9 @@
+claim	status	scope
+Internal pathway discrimination	SUPPORTED	Dallas nested cross-validation
+Residual discrimination after IFN exclusion	SUPPORTED_INTERNAL	Reference-membership removal only
+Biological IFN independence	NOT_ESTABLISHED	IFN-score adjustment reduces performance
+Nonlinear superiority	NOT_SUPPORTED	MLP does not outperform logistic regression
+Robust external MLP generalization	NOT_SUPPORTED	London AUROC 0.591
+Metabolic pathway importance	SUPPORTED_MODEL_ATTRIBUTION	Absolute OXPHOS attribution ranks first; signed attribution differs across cohorts
+Curated pathways outperform all random controls	NOT_SUPPORTED	4 of 30 random panels equal or exceed the curated pathway model
+Superior published-signature performance	NOT_SUPPORTED	Chawla 179-gene benchmark scores higher

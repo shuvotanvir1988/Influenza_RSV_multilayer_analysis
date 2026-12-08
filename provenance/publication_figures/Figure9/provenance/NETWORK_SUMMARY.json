@@ -1,0 +1,13 @@
+{
+  "model_sha256": "219501297d128e78fdbcad4ef5aae72e591eee354bfcbb71e419e6602667670e",
+  "model_checksum_verified": true,
+  "feature_order_verified": true,
+  "input_nodes": 10,
+  "hidden_nodes": 4,
+  "output_nodes": 1,
+  "weighted_edges": 44,
+  "IG_source": "LONDON_LOCKED",
+  "model_retraining_performed": false,
+  "external_model_tuning_performed": false,
+  "artificial_weights_used": false
+}

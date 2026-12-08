@@ -1,0 +1,41 @@
+{
+  "status": "FIGURE9_LOCAL_FREEZE_PASS",
+  "figure": 9,
+  "version": "v1.3",
+  "panels": 4,
+  "network_inputs": 10,
+  "hidden_units": 4,
+  "output_units": 1,
+  "fitted_connections": 44,
+  "original_artwork_modified": false,
+  "models_retrained": 0,
+  "scientific_sources_modified": 0,
+  "original_landscape_layout_retained": true,
+  "artwork_formats": 3,
+  "exports": [
+    {
+      "format": "pdf",
+      "original_filename": "NN_Main_Figure_Candidate_v1.3.pdf",
+      "final_filename": "Figure9_SUBMISSION_v1.3_neural_network.pdf",
+      "sha256": "7f0d4a2a5bc173a22b80e96fe81e134e5929dbd07fc9f42237a4e6b8af50ad6b",
+      "bytes": 45780,
+      "original_bytes_preserved": true
+    },
+    {
+      "format": "svg",
+      "original_filename": "NN_Main_Figure_Candidate_v1.3.svg",
+      "final_filename": "Figure9_SUBMISSION_v1.3_neural_network.svg",
+      "sha256": "d4376db062c2fe0870eb34bd58882e07d2ca5f90c36e9f87368bf497a952e034",
+      "bytes": 69682,
+      "original_bytes_preserved": true
+    },
+    {
+      "format": "png",
+      "original_filename": "NN_Main_Figure_Candidate_v1.3.png",
+      "final_filename": "Figure9_SUBMISSION_v1.3_neural_network.png",
+      "sha256": "2e3648e78b7f050e8852abb1bed185d4dc6b854553366c82be03cdb09c79a711",
+      "bytes": 3281336,
+      "original_bytes_preserved": true
+    }
+  ]
+}

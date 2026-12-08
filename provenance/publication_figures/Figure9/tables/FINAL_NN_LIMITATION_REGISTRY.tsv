@@ -1,0 +1,9 @@
+issue	interpretation
+Limited external MLP discrimination	No robust external nonlinear advantage
+MLP fixed training epochs	Protocol early stopping was not implemented
+Elastic-net convergence warnings	Selected-configuration refits performed; original candidate tuning warnings remain
+Cell composition	Marker-expression proxies, not measured fractions
+IFN exclusion	Does not establish biological IFN independence
+Model interactions	Predictive mathematical interactions, not causality
+Published signature scoring	Rank-adapted comparison; independence unverified
+London secondary analyses	Exploratory; primary external results already known
