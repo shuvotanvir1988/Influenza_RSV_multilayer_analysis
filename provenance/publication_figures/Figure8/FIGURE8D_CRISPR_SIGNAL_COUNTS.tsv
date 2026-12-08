@@ -1,0 +1,25 @@
+endpoint	architecture_class	frozen_genes	rank_available	prespecified_signal
+IAV dependency	Shared core	130	115	5
+IAV dependency	Influenza-amplified	37	35	2
+IAV dependency	RSV-amplified	3	2	0
+IAV dependency	All genes	170	152	7
+IAV high confidence	Shared core	130	115	3
+IAV high confidence	Influenza-amplified	37	35	0
+IAV high confidence	RSV-amplified	3	2	0
+IAV high confidence	All genes	170	152	3
+RSV early dependency	Shared core	130	123	8
+RSV early dependency	Influenza-amplified	37	36	2
+RSV early dependency	RSV-amplified	3	2	0
+RSV early dependency	All genes	170	161	10
+RSV viability dependency	Shared core	130	123	5
+RSV viability dependency	Influenza-amplified	37	36	4
+RSV viability dependency	RSV-amplified	3	2	0
+RSV viability dependency	All genes	170	161	9
+RSV replicated dependency	Shared core	130	123	0
+RSV replicated dependency	Influenza-amplified	37	36	1
+RSV replicated dependency	RSV-amplified	3	2	0
+RSV replicated dependency	All genes	170	161	1
+RSV replicated negative rank	Shared core	130	123	2
+RSV replicated negative rank	Influenza-amplified	37	36	0
+RSV replicated negative rank	RSV-amplified	3	2	0
+RSV replicated negative rank	All genes	170	161	2

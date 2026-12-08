@@ -1,0 +1,10 @@
+{
+  "status": "VISUAL_GEOMETRY_ACCEPTED",
+  "raw_audit_flags": 2,
+  "confirmed_rendered_overlaps": 0,
+  "out_of_canvas": 0,
+  "review_basis": "Reviewed original PDF and TIFF. The flagged off-axis tick labels \u22122 and 2.5 are absent from the rendered PDF text.",
+  "raw_audit_preserved": true,
+  "reviewed_pdf_sha256": "f44da717943c29904f0f6b953be3aedbb8ece21e5ab6e38de9141b12cff02c5f",
+  "reviewed_tiff_sha256": "c9bbd89e77e645e9e385a286058e88ab134b97a7ee89ee7f0f2b74336a3596a1"
+}

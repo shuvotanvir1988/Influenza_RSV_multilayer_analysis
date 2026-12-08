@@ -1,0 +1,96 @@
+{
+  "status": "LOCAL_CANONICAL_FREEZE_PASS",
+  "figure": 8,
+  "version": "v3",
+  "panels": 4,
+  "width_inches": 7.0,
+  "height_inches": 8.5,
+  "font": "Arial",
+  "raster_dpi": 600,
+  "artwork_formats": 5,
+  "scientific_sources_verified": 13,
+  "scientific_sources_modified": 0,
+  "new_statistical_models": 0,
+  "frozen_genes": 170,
+  "molecular_contexts": 16,
+  "crossseason_evaluable": 157,
+  "crossseason_match_all4": 154,
+  "crossseason_match_3plus": 155,
+  "conditional_candidates": 12,
+  "strict_candidates": 10,
+  "strict_candidate_IFN224_members": 9,
+  "strict_candidate_outside_IFN224": 1,
+  "functional_screen_signal_rows": 24,
+  "causal_validation_claim": false,
+  "biological_IFN_independence_claim": false,
+  "overlapping_text_pairs": 0,
+  "out_of_canvas": 0,
+  "visual_acceptance": true,
+  "github_synchronized": false,
+  "created_utc": "2026-12-08T01:30:18.697278+00:00",
+  "exports": [
+    {
+      "format": "pdf",
+      "path": "figures/Figure8_SUBMISSION_v3_multilayer_prioritization.pdf",
+      "export_dpi": 600,
+      "bytes": 81921,
+      "sha256": "2ddbd0f08ff4baaf3a4364ffb53f57092b24b416b8c2ab4dc0aec18bd53e7a07",
+      "below_15_MB": true
+    },
+    {
+      "format": "svg",
+      "path": "figures/Figure8_SUBMISSION_v3_multilayer_prioritization.svg",
+      "export_dpi": 600,
+      "bytes": 86121,
+      "sha256": "3cae23ad6ed74cf03d8a7203408a688ab6890c3b82da8b38593afcade88c0353",
+      "below_15_MB": true
+    },
+    {
+      "format": "eps",
+      "path": "figures/Figure8_SUBMISSION_v3_multilayer_prioritization.eps",
+      "export_dpi": 300,
+      "bytes": 3128850,
+      "sha256": "d15af91a488543c8bc66bc7094da410efafe8bcb07e5ce2309ef20232fb807de",
+      "below_15_MB": true
+    },
+    {
+      "format": "png",
+      "path": "figures/Figure8_SUBMISSION_v3_multilayer_prioritization.png",
+      "export_dpi": 600,
+      "pixels": [
+        4200,
+        5100
+      ],
+      "mode": "RGB",
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "bytes": 940723,
+      "sha256": "d77aedf24a2f8f18674e2f508426eab043da4eb206af47d645eef0c04e19568f",
+      "below_15_MB": true
+    },
+    {
+      "format": "tiff",
+      "path": "figures/Figure8_SUBMISSION_v3_multilayer_prioritization.tiff",
+      "export_dpi": 600,
+      "pixels": [
+        4200,
+        5100
+      ],
+      "mode": "RGB",
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "bytes": 2091766,
+      "sha256": "d9dc608a77e26d8eb713164825a53f825962740951c3169048cce75340fc9d12",
+      "below_15_MB": true
+    }
+  ],
+  "scientific_tables_identical": 5,
+  "uploaded_pdf_identity_verified": true,
+  "uploaded_tiff_identity_verified": true,
+  "confirmed_rendered_overlaps": 0,
+  "accepted_utc": "2026-12-08T01:33:20.703276+00:00"
+}

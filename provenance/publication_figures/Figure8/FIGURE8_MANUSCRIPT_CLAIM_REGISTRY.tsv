@@ -1,0 +1,17 @@
+claim_id	claim	status	authorized_interpretation
+C01	Replicated 170-gene architecture	SUPPORTED	130 shared core; 37 influenza-amplified; 3 RSV-amplified
+C02	Genes outside predefined IFN reference	SUPPORTED_WITH_QUALIFICATION	123 outside IFN224; 118 under strict common-background mapping
+C03	Biological IFN independence	NOT_AUTHORIZED	Reference exclusion and conditional modeling do not establish independence
+C04	Conditional direct pathogen candidates	SUPPORTED_WITH_QUALIFICATION	12 candidates; 10 strict mapping candidates across evaluated sensitivities
+C05	TIMD4 external validation	NOT_ESTABLISHED	Conditional priority candidate; independent significant replication absent
+C06	GSE155925 historical statistics	REPRODUCED_MODEL_DEPENDENT	M1_age: 59/159; rho 0.281246; P 0.000329
+C07	GSE155925 fully adjusted correlation	NOT_SUPPORTED	M3_full: 39/159; rho -0.082332; P 0.302198
+C08	Genome-wide functional associations	LIMITED_SUPPORT	6/18 significant tests; weak effect sizes; no cross-platform replication
+C09	Architecture-wide functional enrichment	NOT_SUPPORTED_IN_NEW_ANALYSIS	0/63 FDR-significant measured-background tests
+C10	Degree-matched regulatory enrichment	NOT_SUPPORTED	0/756 FDR-significant tests
+C11	Regulatory driver membership	SUPPORTED	37 and 13 distinct sets; 8 shared; 42 unique regulators
+C12	Regulatory independence	NOT_AUTHORIZED	861 pairwise comparisons reveal overlapping regulons
+C13	Independent IFN-conditional replication	NOT_ESTABLISHED	External comparisons use original infection-associated effects
+C14	GSE157240 confirmatory validation	NOT_AUTHORIZED	Exploratory evidence; expression-scale gate unresolved
+C15	Causal regulatory or functional mechanism	NOT_AUTHORIZED	Observational and cross-model computational evidence
+C16	Novel individual gene discovery	NOT_AUTHORIZED	Absence from recovered reference lists does not establish novelty

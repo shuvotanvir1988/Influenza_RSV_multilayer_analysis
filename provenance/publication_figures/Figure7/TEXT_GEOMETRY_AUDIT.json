@@ -1,0 +1,17 @@
+{
+  "text_objects": 124,
+  "out_of_canvas": 0,
+  "out_of_canvas_text": [],
+  "overlapping_text_pairs": [
+    {
+      "text1": "\u22122",
+      "text2": "\u22121.0",
+      "overlap_pixels2": 175.9314958918184
+    },
+    {
+      "text1": "2.5",
+      "text2": "54/84 directionally concordant",
+      "overlap_pixels2": 328.8980905359522
+    }
+  ]
+}

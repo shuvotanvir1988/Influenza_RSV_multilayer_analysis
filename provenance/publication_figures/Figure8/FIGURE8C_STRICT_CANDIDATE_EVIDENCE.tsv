@@ -1,0 +1,11 @@
+gene	architecture_class	IFN224_member	adjusted_logFC	adjusted_FDR	season_evaluable	season_direction_match	protein_evidence_code	cellular_evaluable	cellular_FDR_concordant	IAV_dependency_support	RSV_dependency_replicated
+EIF2AK2	Influenza-amplified	True	0.712273013126291	4.29518707724847e-06	4	4	0	11	11	False	False
+HERC6	Influenza-amplified	True	0.538280733852565	0.0010022135657037	4	4	0	11	11	False	False
+MX1	Influenza-amplified	True	0.535334761405188	0.0011746887180475	4	4	4	11	11	False	False
+PARP12	Influenza-amplified	True	0.417415297912013	0.0001668917873577	4	4	0	11	11	False	False
+PRIC285	Influenza-amplified	True	0.551403457654368	3.43820427945303e-06	0	0	0	0	0	False	False
+SAMD9L	Influenza-amplified	True	0.585200059391054	4.54654819680172e-06	4	4	0	11	11	False	False
+TRIM25	Influenza-amplified	True	0.411301833056676	0.0003738250370575	4	4	0	11	9	False	False
+USP18	Influenza-amplified	True	0.765512607096222	0.0001219304569318	4	4	0	11	11	False	False
+XAF1	Influenza-amplified	True	0.779454979288131	1.28971339894786e-06	4	4	0	11	11	False	False
+TIMD4	RSV-amplified	False	-1.13474603500236	0.000204046992203	4	0	4	1	1	False	False

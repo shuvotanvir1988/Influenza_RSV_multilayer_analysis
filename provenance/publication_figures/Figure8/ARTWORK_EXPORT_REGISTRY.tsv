@@ -1,0 +1,6 @@
+format	path	export_dpi	bytes	sha256	below_15_MB	pixels	mode	dpi
+pdf	figures/Figure8_SUBMISSION_v3_multilayer_prioritization.pdf	600	81921	2ddbd0f08ff4baaf3a4364ffb53f57092b24b416b8c2ab4dc0aec18bd53e7a07	True			
+svg	figures/Figure8_SUBMISSION_v3_multilayer_prioritization.svg	600	86121	3cae23ad6ed74cf03d8a7203408a688ab6890c3b82da8b38593afcade88c0353	True			
+eps	figures/Figure8_SUBMISSION_v3_multilayer_prioritization.eps	300	3128850	d15af91a488543c8bc66bc7094da410efafe8bcb07e5ce2309ef20232fb807de	True			
+png	figures/Figure8_SUBMISSION_v3_multilayer_prioritization.png	600	940723	d77aedf24a2f8f18674e2f508426eab043da4eb206af47d645eef0c04e19568f	True	[4200, 5100]	RGB	[599.9988, 599.9988]
+tiff	figures/Figure8_SUBMISSION_v3_multilayer_prioritization.tiff	600	2091766	d9dc608a77e26d8eb713164825a53f825962740951c3169048cce75340fc9d12	True	[4200, 5100]	RGB	[600.0, 600.0]

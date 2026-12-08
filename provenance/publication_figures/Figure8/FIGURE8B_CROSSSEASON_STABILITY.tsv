@@ -1,0 +1,5 @@
+group	total	evaluable_all4	matching_all4	matching_three	matching_fewer	not_evaluable_all4
+Shared core	130	119	117	1	1	11
+Influenza-amplified	37	36	36	0	0	1
+RSV-amplified	3	2	1	0	1	1
+All genes	170	157	154	1	2	13

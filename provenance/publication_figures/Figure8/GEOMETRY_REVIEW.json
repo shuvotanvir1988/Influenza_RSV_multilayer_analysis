@@ -1,0 +1,9 @@
+{
+  "status": "VISUAL_GEOMETRY_ACCEPTED",
+  "raw_audit_flags": 0,
+  "confirmed_rendered_overlaps": 0,
+  "out_of_canvas": 0,
+  "raw_audit_preserved": true,
+  "reviewed_pdf_sha256": "2ddbd0f08ff4baaf3a4364ffb53f57092b24b416b8c2ab4dc0aec18bd53e7a07",
+  "reviewed_tiff_sha256": "d9dc608a77e26d8eb713164825a53f825962740951c3169048cce75340fc9d12"
+}

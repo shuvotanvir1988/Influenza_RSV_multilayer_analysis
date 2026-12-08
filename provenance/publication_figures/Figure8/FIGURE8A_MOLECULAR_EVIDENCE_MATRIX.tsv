@@ -1,0 +1,171 @@
+frozen_gene_symbol	architecture_class	IAV 2018	IAV 2019	IAV 2020	IAV 2022	IAV protein	CD14+ Monocyte	CD16+ Monocyte	Naive CD4+ T	Naive CD8+ T	B	NK	Cytotoxic T	Memory CD4+ T	Treg	TrB	Memory B
+ACOT9	Shared core	4	4	4	4	0	3	3	1	3	1	1	3	3	3	3	1
+ACSL1	Shared core	4	4	4	3	0	4	3	1	1	3	0	0	0	0	0	0
+ADM	Shared core	4	4	4	4	1	3	4	0	0	0	0	0	0	0	0	0
+AIM2	Shared core	4	4	4	4	1	4	4	0	0	0	0	0	3	0	0	3
+ALPK1	Shared core	4	4	4	3	0	4	4	3	3	3	0	0	1	0	3	1
+ANG	Shared core	4	4	4	4	4	4	0	0	0	0	0	0	0	0	0	0
+ANKRD22	Shared core	4	4	4	4	0	4	4	4	0	0	0	0	0	0	0	0
+ANXA3	Shared core	4	4	4	4	1	4	0	0	0	0	0	0	0	0	0	0
+ARG1	Shared core	4	3	4	4	1	0	0	0	0	0	0	0	0	3	0	0
+ATG7	Shared core	4	4	4	4	2	1	1	2	1	1	1	3	3	1	3	0
+AXUD1	Shared core	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+B4GALT5	Shared core	4	4	4	4	3	4	1	1	1	1	3	1	0	0	0	0
+BATF	Shared core	4	4	4	4	3	4	4	4	4	4	3	4	4	4	0	3
+BLVRA	Shared core	4	4	4	4	3	4	4	3	3	0	3	4	3	3	0	0
+BST1	Shared core	4	4	4	4	1	4	3	3	0	0	0	0	0	0	0	0
+BTK	Shared core	4	4	4	4	3	3	1	1	0	1	0	0	0	0	1	3
+C16orf57	Shared core	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+C16orf7	Shared core	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+C1orf85	Shared core	0	0	4	4	0	0	0	0	0	0	0	0	0	0	0	0
+C3AR1	Shared core	4	4	4	4	0	4	4	3	3	0	3	0	0	0	0	0
+CASP1	Shared core	4	4	4	4	0	4	3	4	4	4	3	4	4	4	4	4
+CASP5	Shared core	4	4	4	4	2	4	3	0	0	0	0	0	0	0	0	0
+CCR1	Shared core	4	4	4	3	0	4	4	3	0	0	4	4	0	0	0	0
+CCR3	Shared core	4	4	4	4	0	0	0	0	0	0	0	0	0	0	0	0
+CD14	Shared core	4	4	4	4	3	4	4	3	3	4	4	3	0	0	0	0
+CEACAM3	Shared core	4	4	4	3	3	3	3	0	0	0	0	0	0	0	0	0
+CHMP5	Shared core	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+CKAP4	Shared core	4	4	4	4	3	1	3	2	1	1	0	0	1	2	0	1
+CLEC4D	Shared core	4	4	4	4	1	4	0	4	0	0	0	0	0	0	0	0
+CNIH4	Shared core	4	4	4	4	0	4	4	3	3	3	3	3	3	3	3	3
+CTSD	Shared core	4	4	4	4	4	4	3	1	1	3	1	3	1	3	3	1
+DYSF	Shared core	4	4	4	3	0	4	4	3	0	0	0	0	0	0	0	0
+ECGF1	Shared core	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0
+ELMOD2	Shared core	1	1	1	3	0	3	3	3	3	3	3	1	3	3	3	3
+EMILIN2	Shared core	4	4	4	4	0	4	4	3	3	1	3	3	3	0	0	0
+EPSTI1	Shared core	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+FBXL5	Shared core	4	4	4	4	1	4	1	3	3	3	3	3	1	3	3	3
+FBXO6	Shared core	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+FCER1A	Shared core	4	4	4	4	4	3	0	0	0	0	0	0	0	0	0	0
+FCER1G	Shared core	4	4	4	4	0	3	1	3	3	3	1	3	1	3	3	0
+FCGR1A	Shared core	4	4	4	4	4	4	4	0	0	0	0	0	0	0	0	0
+FCGR1B	Shared core	4	4	4	4	0	4	4	0	0	0	0	0	0	0	0	0
+FKBP5	Shared core	4	4	4	3	4	4	3	3	3	4	3	3	3	3	3	3
+FOLR3	Shared core	4	4	4	4	1	3	3	0	0	0	0	0	0	0	0	0
+GADD45B	Shared core	4	4	4	4	0	3	3	3	1	1	1	1	3	1	1	3
+GALK1	Shared core	4	4	4	4	3	3	3	4	4	4	3	4	3	4	3	3
+GBA	Shared core	4	4	4	4	1	4	3	3	3	3	3	4	3	3	0	0
+GNG5	Shared core	4	4	4	4	0	3	3	3	4	4	3	4	4	4	4	4
+GPR84	Shared core	4	4	4	4	0	1	0	0	0	0	0	0	0	0	0	0
+HIST1H2BD	Shared core	4	4	4	4	0	4	4	4	4	3	4	4	3	4	4	4
+HIST2H2AA3	Shared core	4	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+HIST2H2AC	Shared core	4	4	4	3	0	3	1	1	1	3	3	3	1	3	3	3
+HK3	Shared core	4	4	4	4	3	4	1	3	0	0	0	0	0	0	0	0
+HMGB2	Shared core	4	4	4	4	4	4	3	3	3	3	4	4	4	4	3	3
+HPSE	Shared core	4	4	4	4	3	4	4	3	3	0	0	0	0	0	0	0
+IFI27	Shared core	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+IFITM1	Shared core	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+IFITM2	Shared core	4	4	4	3	0	4	4	4	4	4	3	4	4	4	4	4
+IFITM3	Shared core	4	4	4	4	0	4	4	4	4	4	3	4	4	4	4	4
+IL1RN	Shared core	4	4	4	4	4	4	3	3	0	0	0	0	0	0	0	0
+IRAK3	Shared core	4	3	4	3	0	1	2	3	0	3	3	0	0	0	0	0
+JUNB	Shared core	4	4	4	3	0	3	1	1	1	1	2	2	1	1	1	1
+KIF1B	Shared core	4	4	4	3	0	1	1	2	1	1	1	1	1	0	0	0
+KLRB1	Shared core	4	4	4	1	4	0	3	4	4	4	4	4	4	1	0	0
+KPNB1	Shared core	4	4	4	3	3	1	2	1	1	1	3	3	1	3	1	1
+LAP3	Shared core	4	4	4	4	4	4	4	4	4	4	4	4	4	4	4	4
+LDLR	Shared core	4	4	4	3	1	1	3	3	2	0	1	3	3	3	0	0
+LILRB4	Shared core	4	4	4	4	3	3	4	3	0	0	0	0	0	0	0	0
+LMNB1	Shared core	4	4	4	4	4	4	4	4	3	4	3	4	4	3	3	3
+LMO2	Shared core	4	4	4	4	0	4	3	4	0	4	0	0	0	0	3	3
+LOC643031	Shared core	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+LY6E	Shared core	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+LY96	Shared core	4	4	3	4	2	4	4	4	3	3	0	3	4	4	3	1
+M6PRBP1	Shared core	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0
+MATK	Shared core	4	4	4	4	2	0	0	1	3	3	4	3	3	3	0	0
+MKNK1	Shared core	4	4	4	3	3	3	3	1	1	1	2	1	1	1	1	1
+MMP9	Shared core	4	3	4	4	1	2	0	0	0	0	0	0	0	0	0	0
+MOSC1	Shared core	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+MTHFD2	Shared core	4	4	4	4	3	4	4	4	4	3	3	4	3	4	3	3
+MYBPC3	Shared core	4	4	4	4	3	3	3	0	0	0	0	0	0	0	0	0
+MYD88	Shared core	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+NCF2	Shared core	4	4	4	3	3	3	4	3	3	3	0	0	3	0	1	3
+NFIL3	Shared core	4	4	4	3	0	3	3	1	1	1	1	3	0	0	0	0
+OPLAH	Shared core	4	4	4	4	0	3	0	1	0	0	0	0	0	0	0	0
+OSCAR	Shared core	4	4	4	4	1	3	3	3	0	0	0	0	0	0	0	0
+OSM	Shared core	4	4	4	3	1	1	1	4	3	0	1	1	3	0	0	0
+PAFAH2	Shared core	4	4	4	4	3	1	1	3	3	3	3	3	3	3	0	0
+PCNX	Shared core	0	0	4	3	0	0	0	0	0	0	0	0	0	0	0	0
+PFKFB3	Shared core	4	4	4	3	1	3	3	1	1	2	3	1	1	1	3	0
+PFKFB4	Shared core	4	4	4	3	1	4	3	3	0	0	0	0	0	0	0	0
+PGS1	Shared core	4	4	4	3	0	3	3	4	3	3	3	1	1	3	3	3
+PLSCR1	Shared core	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+PPP1R3D	Shared core	4	4	4	3	0	3	1	3	3	3	3	0	0	0	0	0
+PRAM1	Shared core	4	4	4	3	0	1	2	1	1	0	3	0	0	0	0	0
+PRKCD	Shared core	4	4	4	3	3	4	3	3	3	1	3	3	3	0	3	1
+PSTPIP2	Shared core	4	4	4	4	0	3	3	3	3	0	1	3	3	0	0	0
+RENBP	Shared core	4	4	4	3	0	3	1	1	3	1	1	0	0	0	0	0
+RIN2	Shared core	3	4	4	3	0	4	4	0	0	0	0	0	0	0	0	0
+RNASE2	Shared core	4	4	4	4	3	4	4	4	0	0	0	0	0	0	0	0
+S100A11	Shared core	4	4	4	3	3	3	3	3	3	4	3	4	4	4	4	3
+S100A6	Shared core	4	4	4	4	3	3	3	3	3	3	3	4	3	4	4	3
+SERPINB1	Shared core	4	4	4	4	4	3	3	4	4	3	4	4	4	4	3	3
+SERPING1	Shared core	4	4	4	4	4	4	4	0	0	0	0	0	0	0	0	0
+SH3GLB1	Shared core	4	4	4	4	3	4	3	3	3	3	3	3	3	3	3	1
+SIGLEC5	Shared core	4	4	4	3	3	3	3	0	0	0	0	0	0	0	0	0
+SIPA1L2	Shared core	4	4	4	3	0	4	3	1	0	0	0	1	0	0	0	0
+SLC16A3	Shared core	4	4	4	3	1	3	1	3	3	1	1	3	3	0	0	0
+SLC26A8	Shared core	4	4	4	4	0	0	0	0	0	0	0	0	0	0	0	0
+SLC2A14	Shared core	3	4	4	3	0	0	0	1	3	1	0	0	0	0	0	0
+SLC2A3	Shared core	4	4	4	3	0	3	3	1	1	2	1	2	1	1	2	1
+SLC30A1	Shared core	3	3	4	3	0	4	3	3	3	3	3	3	1	0	0	0
+SPI1	Shared core	4	4	4	3	3	4	3	3	3	3	3	0	0	0	3	1
+SQRDL	Shared core	0	0	4	4	0	0	0	0	0	0	0	0	0	0	0	0
+SRPK1	Shared core	4	4	4	4	3	3	3	4	3	3	3	4	3	3	4	3
+STX10	Shared core	4	4	4	4	2	4	1	1	1	1	1	3	3	3	1	1
+TAP1	Shared core	4	4	4	4	0	4	4	4	4	4	4	3	3	4	4	4
+TCN2	Shared core	4	4	4	4	3	4	4	0	0	0	0	0	0	0	0	0
+TLR5	Shared core	4	4	4	4	3	3	3	4	4	0	0	0	3	3	0	0
+TNFAIP6	Shared core	4	4	4	4	3	1	1	0	0	0	0	0	0	0	0	0
+TNFSF10	Shared core	4	4	4	4	4	4	4	4	4	4	4	4	4	4	4	4
+TNFSF13B	Shared core	4	4	4	4	3	4	4	3	3	4	3	3	1	3	4	0
+TOM1	Shared core	4	4	4	3	1	1	3	1	1	1	1	1	1	1	1	1
+TOP2A	Shared core	4	4	4	4	0	0	0	1	0	3	3	4	3	0	0	0
+TRIM21	Shared core	4	4	4	3	1	4	4	4	4	4	4	4	4	4	3	4
+UBE2L6	Shared core	4	4	4	4	3	4	4	4	4	4	4	4	4	4	4	4
+UPP1	Shared core	4	4	4	4	4	3	3	4	4	3	3	3	4	3	0	0
+VNN1	Shared core	4	4	4	4	0	3	1	0	0	0	0	0	0	0	0	0
+YIPF1	Shared core	4	4	4	3	0	4	4	3	3	3	3	3	3	3	1	0
+ZNF438	Shared core	4	4	4	4	0	4	3	3	3	3	0	0	0	0	0	0
+ZNF91	Shared core	4	4	4	4	0	4	3	3	3	3	1	4	3	3	3	3
+EIF2AK2	Influenza-amplified	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+HERC5	Influenza-amplified	4	4	4	4	1	4	4	4	4	4	4	4	4	4	4	4
+HERC6	Influenza-amplified	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+IFI35	Influenza-amplified	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+IFI44	Influenza-amplified	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+IFI44L	Influenza-amplified	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+IFI6	Influenza-amplified	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+IFIH1	Influenza-amplified	4	4	4	4	4	4	4	4	4	4	4	4	4	4	4	4
+IFIT1	Influenza-amplified	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+IFIT2	Influenza-amplified	4	4	4	3	1	4	4	4	4	4	4	4	4	4	4	4
+IFIT3	Influenza-amplified	4	4	4	4	4	4	4	4	4	4	4	4	4	4	4	4
+IRF7	Influenza-amplified	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+ISG15	Influenza-amplified	4	4	4	4	4	4	4	4	4	4	4	4	4	4	4	4
+KCTD14	Influenza-amplified	4	4	4	4	0	0	0	0	0	0	0	0	0	0	0	0
+MTF1	Influenza-amplified	4	4	4	4	0	4	3	3	3	3	3	3	1	1	1	1
+MX1	Influenza-amplified	4	4	4	4	4	4	4	4	4	4	4	4	4	4	4	4
+MX2	Influenza-amplified	4	4	4	3	0	4	4	4	4	4	4	4	4	4	4	4
+OAS3	Influenza-amplified	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+OASL	Influenza-amplified	4	4	4	4	1	4	4	4	4	4	4	4	4	4	4	4
+OTOF	Influenza-amplified	4	4	4	4	0	4	4	4	0	0	0	0	0	0	0	0
+PARP12	Influenza-amplified	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+PARP9	Influenza-amplified	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+PHF11	Influenza-amplified	4	4	4	4	3	4	4	4	4	4	4	4	4	4	4	4
+PRIC285	Influenza-amplified	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+RSAD2	Influenza-amplified	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+SAMD9	Influenza-amplified	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+SAMD9L	Influenza-amplified	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+SCO2	Influenza-amplified	4	4	4	4	1	4	4	4	4	4	4	4	4	4	4	4
+STAT1	Influenza-amplified	4	4	4	3	4	4	4	4	4	4	4	4	4	4	4	4
+TDRD7	Influenza-amplified	4	4	4	4	0	4	4	4	4	4	3	3	4	4	4	3
+TLR2	Influenza-amplified	4	4	4	3	3	3	3	3	0	0	0	0	0	0	0	0
+TRIM22	Influenza-amplified	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+TRIM25	Influenza-amplified	4	4	4	3	0	4	3	4	4	4	4	4	4	4	4	3
+USP18	Influenza-amplified	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+XAF1	Influenza-amplified	4	4	4	4	0	4	4	4	4	4	4	4	4	4	4	4
+ZBP1	Influenza-amplified	4	4	4	4	4	4	4	4	4	4	4	4	4	4	4	4
+ZNFX1	Influenza-amplified	4	4	4	3	0	4	4	3	3	1	3	3	4	3	3	3
+CCR2	RSV-amplified	4	4	4	4	0	4	0	0	0	0	0	4	0	0	0	0
+LOC650518	RSV-amplified	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+TIMD4	RSV-amplified	1	2	1	1	4	0	0	0	0	0	0	4	0	0	0	0

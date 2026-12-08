@@ -1,0 +1,93 @@
+{
+  "status": "LOCAL_CANONICAL_FREEZE_PASS",
+  "figure": 7,
+  "version": "v2",
+  "panels": 4,
+  "width_inches": 7,
+  "height_inches": 8.5,
+  "font": "Arial",
+  "raster_dpi": 600,
+  "frozen_architecture": 170,
+  "protein_measured_genes": 84,
+  "protein_assay_records": 99,
+  "protein_direction_concordant": 54,
+  "protein_concordant_FDR": 22,
+  "protein_discordant_FDR": 6,
+  "protein_frozen_spearman_rho": 0.2206945428773919,
+  "protein_plot_correlation_matches_frozen": false,
+  "cellular_dataset": "GSE283746",
+  "cellular_contrast": "RSV versus healthy",
+  "cell_types": 11,
+  "cellular_gene_context_records": 1870,
+  "scientific_sources_verified": 5,
+  "scientific_sources_modified": 0,
+  "new_inferential_analyses": 0,
+  "text_objects": 124,
+  "overlapping_text_pairs": 2,
+  "out_of_canvas": 0,
+  "artwork_formats": 5,
+  "all_exports_below_15_MB": true,
+  "visual_acceptance": true,
+  "github_synchronized": false,
+  "created_utc": "2026-12-08T01:07:00.008366+00:00",
+  "exports": [
+    {
+      "format": "pdf",
+      "path": "figures/Figure7_SUBMISSION_v2_proteomic_cellular_evidence.pdf",
+      "bytes": 75486,
+      "sha256": "f44da717943c29904f0f6b953be3aedbb8ece21e5ab6e38de9141b12cff02c5f",
+      "below_15_MB": true
+    },
+    {
+      "format": "svg",
+      "path": "figures/Figure7_SUBMISSION_v2_proteomic_cellular_evidence.svg",
+      "bytes": 81988,
+      "sha256": "e9d283820d17e9f9edc042cbf246460c0063be48fbc91944414eca0277fdc2a3",
+      "below_15_MB": true
+    },
+    {
+      "format": "eps",
+      "path": "figures/Figure7_SUBMISSION_v2_proteomic_cellular_evidence.eps",
+      "bytes": 2801870,
+      "sha256": "de7749e8438f89c23ce067f493d274d24726fce9b94857f07774861530ee17e0",
+      "below_15_MB": true
+    },
+    {
+      "format": "png",
+      "path": "figures/Figure7_SUBMISSION_v2_proteomic_cellular_evidence.png",
+      "bytes": 753001,
+      "sha256": "5264f85fc65228e088195ff33a6c8b2cefae70ec940bac6f773c622abf468b2a",
+      "below_15_MB": true,
+      "pixels": [
+        4200,
+        5100
+      ],
+      "mode": "RGB",
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "format": "tiff",
+      "path": "figures/Figure7_SUBMISSION_v2_proteomic_cellular_evidence.tiff",
+      "bytes": 1736486,
+      "sha256": "c9bbd89e77e645e9e385a286058e88ab134b97a7ee89ee7f0f2b74336a3596a1",
+      "below_15_MB": true,
+      "pixels": [
+        4200,
+        5100
+      ],
+      "mode": "RGB",
+      "dpi": [
+        600.0,
+        600.0
+      ]
+    }
+  ],
+  "scientific_tables_identical": 8,
+  "uploaded_pdf_identity_verified": true,
+  "uploaded_tiff_identity_verified": true,
+  "confirmed_rendered_overlaps": 0,
+  "accepted_utc": "2026-12-08T01:33:20.053237+00:00"
+}
