@@ -1,0 +1,38 @@
+[
+  {
+    "source": "results/DS001_GSE38900/differential_expression/tables/GPL10558_RSV_acute_vs_control_full_DE.tsv",
+    "sha256": "370758a91f4b45356c1da85d7682b8ac35edcf2acf6dfbbf15a9cd64ddb06888",
+    "genes_tested": 31426,
+    "FDR05": 378,
+    "up": 304,
+    "down": 74,
+    "verified": "PASS"
+  },
+  {
+    "source": "results/DS001_GSE38900/differential_expression/tables/GPL6884_RSV_acute_vs_control_full_DE.tsv",
+    "sha256": "36e923539dbd7460c23021c33c5f69e2ef66c6c99f3aab4ed1a564d49fe9d29a",
+    "genes_tested": 25440,
+    "FDR05": 7673,
+    "up": 4976,
+    "down": 2697,
+    "verified": "PASS"
+  },
+  {
+    "source": "results/DS001_GSE38900/differential_expression/tables/GPL6884_InfluenzaA_vs_control_full_DE.tsv",
+    "sha256": "f4b701750bdfe6c0683a2598bafe2b9a35280820c5e378cbcfee6eeae7a6e47f",
+    "genes_tested": 25440,
+    "FDR05": 3501,
+    "up": 2305,
+    "down": 1196,
+    "verified": "PASS"
+  },
+  {
+    "source": "results/DS001_GSE38900/differential_expression/tables/GPL6884_InfluenzaA_vs_RSVacute_full_DE.tsv",
+    "sha256": "6791456ec5fc6847cd10cac9bc35a3b854adefed61ea937f58bfaa8eb848156c",
+    "genes_tested": 25440,
+    "FDR05": 4698,
+    "up": 2407,
+    "down": 2291,
+    "verified": "PASS"
+  }
+]

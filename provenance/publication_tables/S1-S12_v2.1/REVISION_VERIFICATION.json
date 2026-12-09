@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scientific_sheets_unchanged": 120,
+  "scientific_cells_exactly_unchanged": 181733,
+  "audit_only_sheets_moved": 2,
+  "long_text_cells_wrap_and_row_height_verified": 787,
+  "source_registry_records_verified": 177,
+  "source_byte_matches": 144,
+  "historical_extract_byte_matches": 33,
+  "single_cell_records": 370,
+  "single_cell_unique_sample_ids": 36,
+  "primary_DE_full_files_collected": 0,
+  "primary_DE_availability_check": "PENDING_LOCAL_VERIFICATION",
+  "github_synchronized": false,
+  "workbook_verification": "PASS",
+  "submission_workbook_verification": "PASS",
+  "version": "2.1",
+  "author_approval": "PENDING"
+}

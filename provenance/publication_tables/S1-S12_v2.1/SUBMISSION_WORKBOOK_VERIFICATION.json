@@ -1,0 +1,26 @@
+[
+  {
+    "file": "Supplementary_Tables_S1-S4_Submission_v2.1.xlsx",
+    "worksheets": 34,
+    "cells_verified": 29734,
+    "bytes": 185013,
+    "sha256": "d9bb4f88d534a2e1f64e5e0b9b3b11bf1bc4444e15beb24c6e732cbbfa7cc717",
+    "status": "PASS"
+  },
+  {
+    "file": "Supplementary_Tables_S5-S8_Submission_v2.1.xlsx",
+    "worksheets": 44,
+    "cells_verified": 43100,
+    "bytes": 306613,
+    "sha256": "ed0c7707be092cfd73e9aa5ebe840db77f81894cbbe92e1f36406cb4c4693056",
+    "status": "PASS"
+  },
+  {
+    "file": "Supplementary_Tables_S9-S12_Submission_v2.1.xlsx",
+    "worksheets": 54,
+    "cells_verified": 109820,
+    "bytes": 861527,
+    "sha256": "8bdd134684e6598c2ecfe1112507aacb67e25857c7b848332f2a67c7db0ea2c2",
+    "status": "PASS"
+  }
+]

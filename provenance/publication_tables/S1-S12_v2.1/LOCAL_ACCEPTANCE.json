@@ -1,0 +1,13 @@
+{
+  "status": "AUTHOR_APPROVED_LOCAL_FREEZE_PASS",
+  "version": "v2.1",
+  "author_approval": true,
+  "approval_basis": "Explicit author approval in project conversation",
+  "approved_archive_sha256": "862162fca249d540d0b09e54006deca378b1fb9e7c05d8240f49a89a53c9e1b6",
+  "original_source_receipts_verified": 161,
+  "primary_DE_files_verified": 4,
+  "scientific_cells_unchanged": 181733,
+  "new_models": 0,
+  "protected_or_original_sources_modified": 0,
+  "accepted_utc": "2026-12-09T01:20:04.697463+00:00"
+}

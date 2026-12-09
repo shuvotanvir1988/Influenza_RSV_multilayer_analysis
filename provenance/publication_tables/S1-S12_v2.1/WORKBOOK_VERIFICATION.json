@@ -1,0 +1,110 @@
+[
+  {
+    "file": "Supplementary_Table_S1_Revised_v2.1.xlsx",
+    "worksheets": 13,
+    "rows_including_index": 1171,
+    "cells_verified": 16391,
+    "values_verified": "PASS",
+    "formula_or_error_cells": 0,
+    "sha256": "e1e139d663b65ba99c75612095b49cdb952657eb6f0ef2dc234cac139f787382"
+  },
+  {
+    "file": "Supplementary_Table_S2_Revised_v2.1.xlsx",
+    "worksheets": 5,
+    "rows_including_index": 40,
+    "cells_verified": 206,
+    "values_verified": "PASS",
+    "formula_or_error_cells": 0,
+    "sha256": "4cf93da55954f206b024bcd008ec4fcd577a2182e8706ec8894dd0a9514a72ae"
+  },
+  {
+    "file": "Supplementary_Table_S3_Revised_v2.1.xlsx",
+    "worksheets": 9,
+    "rows_including_index": 730,
+    "cells_verified": 12508,
+    "values_verified": "PASS",
+    "formula_or_error_cells": 0,
+    "sha256": "63fae16f06b415cb83cd32624b8d47e97dfc1efc9dc905ad0433980c5f1cf445"
+  },
+  {
+    "file": "Supplementary_Table_S4_Revised_v2.1.xlsx",
+    "worksheets": 7,
+    "rows_including_index": 80,
+    "cells_verified": 629,
+    "values_verified": "PASS",
+    "formula_or_error_cells": 0,
+    "sha256": "82bbdb97e48e9ed89571e81f73ab08717a5033996c0254371ae7e63cee2b5383"
+  },
+  {
+    "file": "Supplementary_Table_S5_Revised_v2.1.xlsx",
+    "worksheets": 13,
+    "rows_including_index": 611,
+    "cells_verified": 19128,
+    "values_verified": "PASS",
+    "formula_or_error_cells": 0,
+    "sha256": "9206023973650da12a433cfaa2f842c077e45ff44f1cda2687749a131f783ad0"
+  },
+  {
+    "file": "Supplementary_Table_S6_Revised_v2.1.xlsx",
+    "worksheets": 11,
+    "rows_including_index": 267,
+    "cells_verified": 3446,
+    "values_verified": "PASS",
+    "formula_or_error_cells": 0,
+    "sha256": "a8897deaa07e7fbd6d587c13688057403c1398b123a528a88299316d28cc0692"
+  },
+  {
+    "file": "Supplementary_Table_S7_Revised_v2.1.xlsx",
+    "worksheets": 9,
+    "rows_including_index": 1027,
+    "cells_verified": 11398,
+    "values_verified": "PASS",
+    "formula_or_error_cells": 0,
+    "sha256": "a9f438663bdedcf517ad35de15bb828eaf22fa05ee40e2db86c69660d6f7aa63"
+  },
+  {
+    "file": "Supplementary_Table_S8_Revised_v2.1.xlsx",
+    "worksheets": 11,
+    "rows_including_index": 298,
+    "cells_verified": 9128,
+    "values_verified": "PASS",
+    "formula_or_error_cells": 0,
+    "sha256": "9a0ee21b3b76751efbd9083421e8630e9d5e0739d64585888fb01b4afb578800"
+  },
+  {
+    "file": "Supplementary_Table_S9_Revised_v2.1.xlsx",
+    "worksheets": 13,
+    "rows_including_index": 1706,
+    "cells_verified": 39116,
+    "values_verified": "PASS",
+    "formula_or_error_cells": 0,
+    "sha256": "e9e6d1ea6d8843fbf210c74558ea3e112095ec61a69e7af8e23bf351f95aff46"
+  },
+  {
+    "file": "Supplementary_Table_S10_Revised_v2.1.xlsx",
+    "worksheets": 16,
+    "rows_including_index": 2835,
+    "cells_verified": 59474,
+    "values_verified": "PASS",
+    "formula_or_error_cells": 0,
+    "sha256": "314d888f5a7cef31f8edb2ced41467feb92015ef8e9b47eb685656dd436d9099"
+  },
+  {
+    "file": "Supplementary_Table_S11_Revised_v2.1.xlsx",
+    "worksheets": 12,
+    "rows_including_index": 467,
+    "cells_verified": 9782,
+    "values_verified": "PASS",
+    "formula_or_error_cells": 0,
+    "sha256": "63082037d1101cea4d19e161a5c4c1448da33fd545b20ef7b9efd62e062ccd66"
+  },
+  {
+    "file": "Supplementary_Table_S12_Revised_v2.1.xlsx",
+    "worksheets": 13,
+    "rows_including_index": 245,
+    "cells_verified": 1448,
+    "values_verified": "PASS",
+    "formula_or_error_cells": 0,
+    "sha256": "59943075a710639095c3d46ae2f98c0dbc642676bd82c9d774569bdcd9e74c1d"
+  }
+]

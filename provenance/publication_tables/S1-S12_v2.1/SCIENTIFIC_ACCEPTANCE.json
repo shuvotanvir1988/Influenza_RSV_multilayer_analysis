@@ -1,0 +1,27 @@
+{
+  "source_receipts_verified": 161,
+  "canonical_manifest_matches": 135,
+  "inventory_size_schema_only": 26,
+  "frozen_architecture": {
+    "Shared core": 130,
+    "Influenza-amplified": 37,
+    "RSV-amplified": 3
+  },
+  "outside_IFN224": 123,
+  "strict_outside_IFN224": 118,
+  "conditional_candidates": 12,
+  "strict_candidates": 10,
+  "M3_tested": 63,
+  "M3_FDR05": 0,
+  "M6_tested": 756,
+  "M6_FDR05": 0,
+  "functional_associations": 18,
+  "functional_FDR05": 6,
+  "regulators": 42,
+  "regulon_pairs": 861,
+  "RSV_age_model_concordant": 59,
+  "RSV_full_model_concordant": 39,
+  "scientific_models_recomputed": 0,
+  "source_files_modified": 0,
+  "github_synchronized": false
+}

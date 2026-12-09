@@ -1,0 +1,68 @@
+previous_table	prior_worksheet	revised_table	revised_worksheet_or_data	disposition
+1	README	S1	Revised README / source registry	Replaced documentation
+1	Discovery_Cohort	S1	Discovery_cohort	Retained cohort metadata
+1	GSE155925_Eligibility	S1	RSV_RNAseq_cohort	Retained cohort metadata
+1	SIG_Cohort	S1	Seasonal_cohort	Retained cohort metadata
+1	GSE283746_Cohort	S1	Single_cell_cohort	Retained cohort metadata
+2	README	S3	Revised README / source registry	Replaced documentation
+2	Frozen170_Architecture	S3	See current source register for revised table	Superseded or consolidated in current evidence; prior workbook remains unchanged
+2	DE_Robustness	S2	See current source register for revised table	Superseded or consolidated in current evidence; prior workbook remains unchanged
+3	README	S4	Revised README / source registry	Replaced documentation
+3	Domain_Summary	S4	Hist_domain_summary	Retained historical; descriptive
+3	Antiviral_Programs	S4	Hist_antiviral_programs	Retained historical; descriptive
+3	Leading_Edge	S4	See current source register for revised table	Superseded or consolidated in current evidence; prior workbook remains unchanged
+3	Hallmark	S4	See current source register for revised table	Superseded or consolidated in current evidence; prior workbook remains unchanged
+3	Reactome	S4	See current source register for revised table	Superseded or consolidated in current evidence; prior workbook remains unchanged
+4	README	S6	Revised README / source registry	Replaced documentation
+4	Pathway_Adjustment	S6	Hist_pathway_adjustment	Retained historical; descriptive
+4	Gene_Adjustment	S6	Hist_gene_adjustment	Retained historical; descriptive
+4	Signature_Adjustment	S6	Hist_signature_adjustment	Retained historical; descriptive
+5	README	S7	Revised README / source registry	Replaced documentation
+5	Regulatory37	S7	See current source register for revised table	Superseded or consolidated in current evidence; prior workbook remains unchanged
+5	PathogenBiased13	S7	See current source register for revised table	Superseded or consolidated in current evidence; prior workbook remains unchanged
+5	Bulk_Validation	S7	See current source register for revised table	Superseded or consolidated in current evidence; prior workbook remains unchanged
+5	SingleCell_Validation	S10	See current source register for revised table	Superseded or consolidated in current evidence; prior workbook remains unchanged
+6	README	S8	Revised README / source registry	Replaced documentation
+6	Gene_Level_170	S8	See current source register for revised table	Superseded or consolidated in current evidence; prior workbook remains unchanged
+6	Season_Summary	S8	See current source register for revised table	Superseded or consolidated in current evidence; prior workbook remains unchanged
+6	CrossSeason_Summary	S8	See current source register for revised table	Superseded or consolidated in current evidence; prior workbook remains unchanged
+7	README	S10	Revised README / source registry	Replaced documentation
+7	GSE155925_Genes	S8	See current source register for revised table	Superseded or consolidated in current evidence; prior workbook remains unchanged
+7	GSE155925_Summary	S8	See current source register for revised table	Superseded or consolidated in current evidence; prior workbook remains unchanged
+7	scRNA_CellTypes	S10	See current source register for revised table	Superseded or consolidated in current evidence; prior workbook remains unchanged
+7	scRNA_ISG_State	S10	Hist_ISG_state	Retained historical; descriptive
+8	README	S9	Revised README / source registry	Replaced documentation
+8	Gene_Evidence	S9	Supplementary_Data/S9/Historical/OldS8_Gene_Evidence.tsv	Retained historical; descriptive
+8	Functional_Class	S9	Supplementary_Data/S9/Historical/OldS8_Functional_Class.tsv	Retained historical; descriptive
+8	Direction_Aware	S9	See current source register for revised table	Superseded or consolidated in current evidence; prior workbook remains unchanged
+8	Pathways	S9	Hist_pathways	Retained historical; descriptive
+8	Domains	S9	Hist_domains	Retained historical; descriptive
+9	README	S10	Revised README / source registry	Replaced documentation
+9	Assay_Mapping	S10	Hist_assay_mapping	Retained historical; descriptive
+9	Gene_Validation	S10	See current source register for revised table	Superseded or consolidated in current evidence; prior workbook remains unchanged
+9	Domain_Validation	S10	Hist_domain_validation	Retained historical; descriptive
+9	Regulatory_Validation	S10	See current source register for revised table	Superseded or consolidated in current evidence; prior workbook remains unchanged
+10	README	S11	Revised README / source registry	Replaced documentation
+10	Integrated170	S11	Supplementary_Data/S11/Historical/OldS10_Integrated170.tsv	Retained historical; descriptive
+10	Selected_Genes	S11	Supplementary_Data/S11/Historical/OldS10_Selected_Genes.tsv	Retained historical; descriptive
+10	Architecture_Summary	S11	Supplementary_Data/S11/Historical/OldS10_Architecture_Summary.tsv	Retained historical; descriptive
+11	README	S11	Revised README / source registry	Replaced documentation
+11	Master_170	S11	Supplementary_Data/S11/Historical/OldS11_Master_170.tsv	Retained historical; descriptive
+11	Sensitivity_Ranks	S11	Supplementary_Data/S11/Historical/OldS11_Sensitivity_Ranks.tsv	Retained historical; descriptive
+11	Sensitivity_Corr	S11	Hist_priority_sensitivity	Retained historical; descriptive
+11	Top30	S11	Supplementary_Data/S11/Historical/OldS11_Top30.tsv	Retained historical; descriptive
+11	Bridge7	S11	Supplementary_Data/S11/Historical/OldS11_Bridge7.tsv	Retained historical; descriptive
+11	Summary	S11	Hist_priority_summary	Retained historical; descriptive
+11	Column_Index	S11	Revised README / source registry	Replaced documentation
+12	README	S11	Revised README / source registry	Replaced documentation
+12	Master_170	S11	Supplementary_Data/S11/Historical/OldS12_Master_170.tsv	Retained historical; descriptive
+12	Statistical_Tests	S11	Hist_convergence_tests	Retained historical; descriptive
+12	Class_Summary	S11	Hist_convergence_classes	Retained historical; descriptive
+12	Bridge7_Context	S11	Supplementary_Data/S11/Historical/OldS12_Bridge7_Context.tsv	Retained historical; descriptive
+12	Column_Index	S11	Revised README / source registry	Replaced documentation
+13	README	S10	Revised README / source registry	Replaced documentation
+13	Architecture_Localization	S10	Hist_localization	Retained historical; descriptive
+13	Detection_Robustness	S10	Hist_detection_robustness	Retained historical; descriptive
+13	Priority5_Effects	S10	Hist_priority5_effects	Retained historical; descriptive
+13	Bridge5_Effects	S10	Hist_bridge5_effects	Retained historical; descriptive
+13	Column_Index	S10	Revised README / source registry	Replaced documentation
