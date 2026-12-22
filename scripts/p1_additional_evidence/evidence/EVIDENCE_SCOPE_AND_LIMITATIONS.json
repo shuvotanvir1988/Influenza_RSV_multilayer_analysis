@@ -1,0 +1,8 @@
+{
+  "P1A": "G4 previously frozen; unchanged",
+  "P1B": "G4 technical QA PASS; complementary mixed-influenza severity association only",
+  "P1C": "HOLD / not included in new adjusted evidence; required age and coinfection covariates not recovered",
+  "R1": "Not activated; distinct reserve question",
+  "supplement_metadata": "Acquisition attempts failed; zero author supplement members inspected. Exact subtype and respiratory support mapping unresolved. No claim of exact IAV-only or mechanical ventilation replication.",
+  "interpretation": "Conditional association, not prognosis, causal dependence, mechanistic proof, or meta-analysis. Different severity endpoints/covariates; do not pool. P1-B score measured 167 of 170 genes."
+}
