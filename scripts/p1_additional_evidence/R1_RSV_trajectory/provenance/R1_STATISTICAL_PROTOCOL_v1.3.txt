@@ -1,0 +1,36 @@
+R1 QUALIFIED TRAJECTORY v1.3, frozen before numeric matrix inspection.
+Activation: user explicitly approves targeted, limited longitudinal analysis. GSE188427 / GPL25336,
+processed log2 RMA alternative Entrez CDF v20. Source overview 147 RSV, 86 and 69 follow-ups,
+51 healthy controls. Deposited title stem IN/OUT-number, accepting a single space or hyphen as separator.
+The optional -D1/-D30/-D180 suffix must agree with the explicit title day when present;
+the explicit title day and trailing arm must match deposited metadata for every sample.
+Retain exact ID prefix and digit string, normalizing only the separator. Require unique
+subject-visit, all 147 deposited baseline samples and 63 complete triples.
+Metadata-only amendment before any expression inspection: exclude GSM5682342 (IN-08,
+Day 30) and GSM5682463 (OUT-306, Day 180), because neither identifier has a deposited
+baseline match even across prefixes after checking numeric IDs. Do not infer or impute
+pairing. Retain 300 linked RSV samples (147, 85, 68) and 51 descriptive healthy samples.
+Freeze the two exclusions with exact identifiers and reasons. No unmatched follow-up
+contributes to any reported statistics or figures. Baseline IN/OUT counts in deposited
+metadata differ from overview; no arm-stratified inference.
+Cross-study patient overlap with GSE38900 is unresolved; no shared GSMs were found, but distinct accession IDs do not establish independence. User explicitly approved qualified within-patient RSV trajectory only. No claims of independent validation, pathogen specificity, prognosis, causal recovery, age-adjusted normalization, or clinical outcomes.
+Target: measured 124/130 frozen Shared core (118/123 up, 6/7 down); signs agree across original
+IAV and both RSV platform effects. No redefinition or replacement. Require all measured
+features finite across all 353 submitted samples and nonzero SD over all 147 acute RSV
+baseline samples. Gene z=(expression - acute RSV mean)/sample SD, fixed for ALL visits
+and healthy references. Composite = mean signed gene z, then standardized by acute RSV
+composite mean and sample SD, fixed for ALL samples. No renormalization across visits.
+Primary: paired mean score difference day30 minus day1, n=85, two-sided paired t test,
+95% t CI, alpha .05, expected negative; one primary test. Secondary: day180 minus day1
+(n=68) and day180 minus day30 (n=63), two-sided paired t tests with Holm family of two.
+Sensitivity: paired Wilcoxon on nonzero differences for each contrast, and same paired
+t estimates on all 63 complete triples; report all nominal sensitivity P values as
+descriptive, no additional claims. Report pair counts, means, CIs, medians, attrition
+baseline summaries and all negative findings. At least 30 pairs per contrast. Healthy
+baseline controls are descriptive only, not age-matched across follow-up. No age or
+cell-composition adjustment is supported by deposited fields. Changes include possible
+maturation, cell-composition, other exposures and selective follow-up; no inference
+about clinical recovery, immune-cell mechanisms or health normalization.
+Published context: Jia et al. Virology Journal, 2026, doi:10.1186/s12985-026-03400-1 already
+studied generic longitudinal recovery in GSE188427. This fixed-signature test is not
+a claim to discovery of RSV recovery programs.

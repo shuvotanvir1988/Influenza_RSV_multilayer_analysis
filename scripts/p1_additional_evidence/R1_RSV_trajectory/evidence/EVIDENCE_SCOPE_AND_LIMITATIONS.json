@@ -1,0 +1,22 @@
+{
+  "status": "G4_PASS_QUALIFIED_LONGITUDINAL",
+  "dataset": "GSE188427",
+  "frozen_shared_core_n": 130,
+  "measured_n": 124,
+  "baseline_n": 147,
+  "paired_n": [
+    85,
+    68,
+    63
+  ],
+  "healthy_descriptive_n": 51,
+  "excluded_unmatched_gsms": [
+    "GSM5682342",
+    "GSM5682463"
+  ],
+  "cross_study_patient_independence_verified": false,
+  "scope": "Within-cohort paired attenuation of the fixed shared-core score; no clinical recovery, causal, prognostic, age-adjusted, pathogen-specific or independent replication claim",
+  "source_run_manifest_sha256": "5fa186f77211d63ab84e6c0f73367dc8e456e0b5ff78848f0f245fe104a1e190",
+  "protocol_sha256": "ab4794b8fbfbe2fd7d7766b78dcc1fd32ccc6a208cb5760b4ac2f94e901df3c4",
+  "matrix_sha256": "dae485b3bcbd80fab7a8f590e905115105235b7b8b9b87c01d39894a6d0c8ac8"
+}
