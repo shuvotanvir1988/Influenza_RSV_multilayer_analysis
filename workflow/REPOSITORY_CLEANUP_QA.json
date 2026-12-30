@@ -1,0 +1,18 @@
+{
+  "baseline_commit": "a42e37ed57960cafac6bb643548e24b232bb2133",
+  "code_files_before": 257,
+  "code_files_after": 214,
+  "retired_code_files": 43,
+  "retired_instruction_files": 1,
+  "active_scripts_tree_files": 308,
+  "figure_map_entries": 25,
+  "table_groups": 12,
+  "current_figure_entrypoints_unchanged": "PASS",
+  "current_figure_source_data_unchanged": "PASS",
+  "current_table_pipeline_and_provenance_unchanged": "PASS",
+  "graphical_abstract_unchanged": "PASS",
+  "scientific_modules_unchanged": "PASS",
+  "retired_exact_bytes_available_at_baseline_commit": true,
+  "full_raw_data_reanalysis_performed": false,
+  "cleanup_scope": "strict publication-code consolidation; preserve necessary upstream producers"
+}

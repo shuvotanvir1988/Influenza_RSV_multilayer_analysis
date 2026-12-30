@@ -1,5 +1,7 @@
 # Figure 1 publication reproducibility
 
+> **Current artwork:** use [Figure 1 final entry point](../scripts/17_publication_figures/Final_Artwork_v1_0/scripts/generate_Figure01.py) and the [final artwork README](../scripts/17_publication_figures/Final_Artwork_v1_0/README.md). The material below documents the earlier source freeze, not the current final export. Scientific source lineage is retained; current artwork does not rerun analysis.
+
 Canonical version: Figure 1 v17.
 
 ## Scientific scope
@@ -40,7 +42,7 @@ Run from the original analysis project or supply its
 location explicitly:
 
 ```bash
-python scripts/17_publication_figures/Figure1/generate_Figure1_v17.py \
+python scripts/17_publication_figures/Final_Artwork_v1_0/provenance/artwork_source_producers/generate_Figure1_v17.py \
     --root /path/to/Influenza_RSV_Project \
     --output /path/to/figure1_output
 ```

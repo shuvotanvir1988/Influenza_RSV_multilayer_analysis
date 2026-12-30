@@ -1,4 +1,8 @@
+> Historical release instructions: the earlier artwork scripts in this document are recoverable at Git tag `paper1-pre-cleanup-a42e37e`. Use the [current artwork route](../scripts/17_publication_figures/Final_Artwork_v1_0/README.md) for the final figures.
+
 # Paper 1 — supplementary figures S1–S4 review package
+
+> **Current artwork:** the final consolidated release supersedes the review-stage layouts and pending-status text described below. Use the individual S1-S4 scripts in [Final Artwork v1.0](../scripts/17_publication_figures/Final_Artwork_v1_0/README.md), preserving the original scientific source lineage. The historical input archives are not redistributed.
 
 **State:** scientific-source and technical checks passed; visual acceptance and GitHub synchronization pending. No analytical models refitted and no frozen inputs changed.
 

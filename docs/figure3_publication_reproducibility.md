@@ -1,5 +1,7 @@
 # Figure 3 publication reproducibility
 
+> **Current artwork:** use [Figure 3 final entry point](../scripts/17_publication_figures/Final_Artwork_v1_0/scripts/generate_Figure03.py) and the [final artwork README](../scripts/17_publication_figures/Final_Artwork_v1_0/README.md). The material below documents the earlier source freeze, not the current final export. Scientific source lineage is retained; current artwork does not rerun analysis.
+
 Canonical version: Figure 3 v9.
 
 ## Scientific content

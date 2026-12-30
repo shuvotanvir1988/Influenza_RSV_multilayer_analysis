@@ -1,8 +1,8 @@
 # Paper 1 — final artwork reproduction v1.0
 
-This additive release supersedes the previous figure artwork formatting scripts
-for the final 24-figure set, without replacing existing scientific-generation
-scripts, frozen tables, or earlier checksum manifests in the repository.
+This release contains the approved final 24-figure artwork. Repository cleanup v2.1
+retired obsolete candidate artwork producers to Git history, without modifying
+any final figure entry point, source artwork, frozen plotting input or QA result.
 
 - Main Figures 1–11, supplementary Figures S1–S12, and Full170 heatmap.
 - A separately named Python entry point for every figure, plus two common helpers.
@@ -23,10 +23,12 @@ and a Python environment with the packages in requirements.txt:
 There are 24 entry points. Output defaults to the ignored figures/ directory.
 For an individual figure, consult its --help options.
 The scripts depend on the included source SVG/PDF or frozen summary inputs.
-Historical source producers are archived under provenance/artwork_source_producers;
-they are not new full analytical pipelines and may require the original repository
-and historical input layout. Existing canonical scientific producers are retained
-in their previous repository locations. The release does not refit statistical
+The original Figure 1 data producer is retained in provenance/artwork_source_producers.
+Seven obsolete candidate/revision scripts are recoverable from the tag
+`paper1-pre-cleanup-a42e37e`. The original release manifest is preserved verbatim as
+provenance/ORIGINAL_FINAL_ARTWORK_SHA256SUMS.txt; verify that historical manifest
+at the tag. SHA256SUMS.txt now covers retained active payloads. Existing necessary
+scientific producers remain in their previous repository locations. The release does not refit statistical
 models, recompute differential expression, or validate analyses from raw data.
 
 Figure 2D uses 17 named representative genes and the complete heatmap contains

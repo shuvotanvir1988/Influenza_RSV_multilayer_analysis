@@ -1,5 +1,7 @@
 # Figure 6: External and functional evidence
 
+> **Current artwork:** use [Figure 6 final entry point](../scripts/17_publication_figures/Final_Artwork_v1_0/scripts/generate_Figure06.py) and the [final artwork README](../scripts/17_publication_figures/Final_Artwork_v1_0/README.md). The material below documents the earlier source freeze, not the current final export. Scientific source lineage is retained; current artwork does not rerun analysis.
+
 Canonical artwork version: v11.
 
 The producer uses finalized scientific evidence tables. External comparisons concern original infection-associated effects, not independently replicated IFN-conditional effects.

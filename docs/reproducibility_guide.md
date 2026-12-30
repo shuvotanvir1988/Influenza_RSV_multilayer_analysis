@@ -8,7 +8,7 @@ The project was developed iteratively and contains multiple analytical layers. R
 
 The authoritative execution order is documented in `workflow/ANALYSIS_EXECUTION_ORDER.md`.
 
-The repository preserves final canonical or frozen scripts wherever recoverable. Historical development copies and superseded versions are intentionally excluded from the public reproducibility layer.
+The repository preserves final canonical or frozen scripts wherever recoverable. The active branch is organized around the current entry points. Exact superseded versions removed during cleanup remain available at the pre-cleanup tag `paper1-pre-cleanup-a42e37e`; retained historical source producers and frozen audit scripts are identified in the current registry.
 
 ## 2. Repository integrity
 
@@ -16,7 +16,7 @@ Before executing analyses, verify the frozen repository materials.
 
 ### Script layer
 
-Use the SHA256 manifest under `provenance/manifests/` to verify the repository `scripts/` reproducibility layer.
+Run from the repository root: `sha256sum -c provenance/manifests/SCRIPT_SHA256SUMS_v2.1.txt`. The v1.0 and prerelease manifests are immutable historical evidence; verify earlier snapshots at their historical commit, not the current tree.
 
 ### Environment layer
 
@@ -188,20 +188,22 @@ Upstream scientific results should not be silently regenerated or altered when r
 
 ## 18. Figure generation
 
-Canonical figure generators are stored under `scripts/12_figures/`.
-
-The repository contains generators for:
-
-- 8 main manuscript figures;
-- 11 supplementary figures.
-
-Use `workflow/FIGURE_TO_SCRIPT_MAP.tsv` to identify the canonical generator corresponding to each manuscript figure.
+The current release is [Final Artwork v1.0](../scripts/17_publication_figures/Final_Artwork_v1_0/README.md).
+It includes 11 main figures, 12 supplementary figures, and the complete 170-gene
+heatmap (24 artwork entry points). The separate approved graphical abstract v1.1
+is in `scripts/p1_additional_evidence/graphical_abstract/v1.1/`.
+Use `workflow/FIGURE_TO_SCRIPT_MAP.tsv` for all 25 current entries, their source
+producer references, and checksums. Older producers are retained where they
+generate necessary frozen plotting inputs or document source artwork. The final
+artwork wrappers are not replacements for upstream analytical workflows.
 
 ## 19. Table generation
 
-Supplementary-table scripts and provenance are stored under `scripts/13_tables/`.
-
-Use `workflow/TABLE_TO_SCRIPT_MAP.tsv` to trace table outputs to their corresponding workflows.
+The current approved supplementary table package is v2.1, S1–S12 in
+`scripts/17_publication_tables/S1-S12_v2.1/`. The historical source-workbook producers formerly under `scripts/13_tables/`
+are recoverable at `paper1-pre-cleanup-a42e37e`. Current packaging consumes frozen historical workbooks. Use `workflow/TABLE_TO_SCRIPT_MAP.tsv` and
+`provenance/publication_tables/S1-S12_v2.1/SOURCE_TO_TABLE_REGISTRY.tsv`. The original workbook inputs and
+approved workbook archives are not all part of the public repository.
 
 ## 20. Frozen results and sensitivity analyses
 

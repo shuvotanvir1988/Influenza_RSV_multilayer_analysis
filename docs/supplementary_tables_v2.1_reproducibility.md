@@ -32,3 +32,6 @@ Author approval, local canonical freezing and full primary DE verification are c
 - `data/publication_tables/primary_DE_v2.1/GPL6884_InfluenzaA_vs_RSVacute_full_DE.tsv` (SHA256: `6791456ec5fc6847cd10cac9bc35a3b854adefed61ea937f58bfaa8eb848156c`)
 
 The repository contains producers, provenance and the verified full primary gene-level DE data. Participant-level workbooks and metadata are retained in the approved local submission package and are not included in this repository release.
+
+## Historical source-workbook producers
+The earlier 13-workbook generation and staging scripts are recoverable at Git tag `paper1-pre-cleanup-a42e37e`. The current S1–S12 package uses the previously approved frozen source workbooks, not fresh generation of the historical tables. To reproduce the earlier workbooks use that tag and their original input archives.

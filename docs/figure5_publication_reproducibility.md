@@ -1,5 +1,7 @@
 # Figure 5 publication reproducibility
 
+> **Current artwork:** use [Figure 5 final entry point](../scripts/17_publication_figures/Final_Artwork_v1_0/scripts/generate_Figure05.py) and the [final artwork README](../scripts/17_publication_figures/Final_Artwork_v1_0/README.md). The material below documents the earlier source freeze, not the current final export. Scientific source lineage is retained; current artwork does not rerun analysis.
+
 Canonical version: Figure5_SUBMISSION_v18.
 
 Panels:

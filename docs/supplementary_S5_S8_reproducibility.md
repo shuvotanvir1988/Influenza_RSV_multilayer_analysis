@@ -1,4 +1,8 @@
+> Historical release instructions: the earlier artwork scripts in this document are recoverable at Git tag `paper1-pre-cleanup-a42e37e`. Use the [current artwork route](../scripts/17_publication_figures/Final_Artwork_v1_0/README.md) for the final figures.
+
 # Paper 1 — supplementary figures S5–S8 review package
+
+> **Current artwork:** the final consolidated release supersedes the review-stage layouts and pending-status text described below. Use the individual S5-S8 scripts in [Final Artwork v1.0](../scripts/17_publication_figures/Final_Artwork_v1_0/README.md), preserving the original scientific source lineage. The historical input archives are not redistributed.
 
 Visual acceptance pending. No existing frozen source has been modified, and no models have been refitted. Nineteen source registry records (16 tables, 3 historical PDFs) have been checked against their provided SHA256 values.
 

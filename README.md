@@ -1,3 +1,6 @@
+<!-- PAPER1_CURRENT_REPRODUCIBILITY_INDEX_v2.1 -->
+> **Current publication reproducibility:** See [Repository index](docs/REPOSITORY_INDEX.md), [figure and graphical abstract map](workflow/FIGURE_TO_SCRIPT_MAP.tsv), and [supplementary table map](workflow/TABLE_TO_SCRIPT_MAP.tsv). The current release has 11 main figures, 12 numbered supplementary figures, a complete 170-gene heatmap and the separate approved graphical abstract. The current table package has 12 numbered groups. Obsolete figure and table scripts are recoverable at the pre-cleanup tag; earlier counts and entry points below are historical context. The scientific results remain unchanged.
+
 # Influenza-centered multilayer host-response analysis with comparative RSV analyses
 
 This repository contains the computational code, workflow provenance, software-environment records, and reproducibility materials associated with an influenza-centered multilayer analysis with comparative respiratory syncytial virus (RSV) host-response analyses.

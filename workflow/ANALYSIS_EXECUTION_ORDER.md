@@ -331,71 +331,43 @@ These analyses depend on frozen outputs from the relevant upstream evidence laye
 
 ---
 
-## 12. Manuscript figures
+## Updated analytical extensions (after relevant upstream inputs)
 
-Directory:
+- `scripts/14_signature_benchmarking_ifn/`: Block2A published signature and IFN reference benchmarking. See `docs/block2a_reproducibility.md`.
+- `scripts/15_IFN_conditional_analysis/`: Block2B conditional models and sensitivity. See `docs/block2b_reproducibility.md`. Preserve module-local sourced R helpers.
+- `scripts/16_external_validation/`: Block2C external validation. See `docs/block2c_reproducibility.md`.
+- `scripts/17_multilayer_evidence/`: Block2D frozen functional and integrated evidence. See `docs/block2d_reproducibility.md`.
+- `scripts/p1_additional_evidence/`: P1-A/B clinical and R1 RSV trajectory releases. Use their module READMEs and original eligibility criteria; historical parsers are not current entry points.
+- Neural-network figures use frozen model/performance inputs; the artwork release does not rerun model training.
 
-`scripts/12_figures/`
+## 12. Current manuscript figures and graphical abstract
 
-Canonical main-figure generators are located in:
+Current main Figures 1–11, supplementary S1–S12, and Full170 artwork:
+`scripts/17_publication_figures/Final_Artwork_v1_0/scripts/`. Run individual Python scripts or the release's
+`regenerate_all.sh` from its own directory. The graphical abstract v1.1 is in
+`scripts/p1_additional_evidence/graphical_abstract/v1.1/` and is generated separately. See `workflow/FIGURE_TO_SCRIPT_MAP.tsv`.
+Earlier figure numbering is historical. In particular the old Figure 2 and
+Figure 5 source producers retained in `scripts/12_figures/main/` generate
+upstream plotting evidence used in later scripts; do not remove them.
+Necessary upstream scientific source producers and frozen artwork inputs remain
+available in the repository or baseline Git snapshot.
 
-`scripts/12_figures/main/`
+## 13. Current supplementary tables
 
-and generate Figures 1-8.
-
-Canonical supplementary-figure generators are located in:
-
-`scripts/12_figures/supplementary/`
-
-and generate Supplementary Figures S1-S11.
-
-The authoritative mapping is:
-
-`workflow/FIGURE_TO_SCRIPT_MAP.tsv`
-
-Historical Session39 Supplementary Figures S11-S13 were subsequently renumbered as final manuscript Supplementary Figures S9-S11.
-
-The final manuscript supplementary-figure series therefore ends at S11.
-
----
-
-## 13. Supplementary tables
-
-Directory:
-
-`scripts/13_tables/`
-
-Purpose: generate, quality-control, register, and stage supplementary-table material.
-
-The authoritative table provenance mapping is:
-
-`workflow/TABLE_TO_SCRIPT_MAP.tsv`
-
----
+The approved v2.1 package has 12 numbered groups S1–S12, with three consolidated
+submission workbooks. The current packaging code is in `scripts/17_publication_tables/S1-S12_v2.1/`.
+The pre-cleanup tag `paper1-pre-cleanup-a42e37e` preserves the earlier source-workbook production and staging
+lineage. See `workflow/TABLE_TO_SCRIPT_MAP.tsv` and source registry under
+`provenance/publication_tables/S1-S12_v2.1/`.
 
 ## Reproducibility metadata
 
-The repository script-layer integrity manifest is:
-
-`provenance/manifests/SCRIPT_SHA256SUMS_v1.0.txt`
-
-The current `scripts/` reproducibility layer contains 142 files.
-
-This total includes executable Python, R, and shell scripts together with the frozen CRISPR provenance/specification and result-snapshot artifacts described above.
-
-The one-to-one repository artifact registry is:
-
-`workflow/SCRIPT_TO_OUTPUT_MAP.tsv`
-
-The canonical manuscript figure-generator registry is:
-
-`workflow/FIGURE_TO_SCRIPT_MAP.tsv`
-
-The supplementary-table provenance registry is:
-
-`workflow/TABLE_TO_SCRIPT_MAP.tsv`
-
----
+- `provenance/manifests/SCRIPT_SHA256SUMS_v2.1.txt`: active integrity manifest covering all 308 files within scripts/ (214 code files, including explicitly labeled historical/support producers).
+- `workflow/SCRIPT_TO_OUTPUT_MAP.tsv`: full artifact registry, including roles and hashes.
+- `workflow/FIGURE_TO_SCRIPT_MAP.tsv`: 25 current artwork/graphical abstract entries.
+- `workflow/TABLE_TO_SCRIPT_MAP.tsv`: 12 current supplementary table groups.
+- `workflow/RETIRED_CODE_REGISTER.tsv` and `workflow/RETAINED_DEPENDENCIES.tsv`: cleanup provenance.
+- Previous v1.0 and prerelease manifests refer to earlier snapshots, not this active tree. All removed bytes remain in Git history at `a42e37ed57960cafac6bb643548e24b232bb2133` / `paper1-pre-cleanup-a42e37e`. Use historical manifests only in their original snapshots.
 
 ## General execution principle
 
