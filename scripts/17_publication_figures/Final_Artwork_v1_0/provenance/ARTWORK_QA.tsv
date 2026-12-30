@@ -1,0 +1,97 @@
+figure	format	width_pt	height_pt	pixel_width	pixel_height	dpi	pdf_fonts	bytes	sha256	technical_QA
+Figure_01	pdf	504.0	612.0				LiberationSans;LiberationSans-Bold	30345	4d16c6abadc5439ff575129cd849d6ece9b74fc7e97c9e894f8c87a5c2347fc6	PASS
+Figure_01	svg	504.0	612.0				LiberationSans;LiberationSans-Bold	24244	9b0fe31d5cc51adcd5fba1321556c0250f13977185cc48e86b4d5d749e938929	PASS
+Figure_01	png	504.0	612.0	4200	5100	600	LiberationSans;LiberationSans-Bold	733810	501caf43ad631e742bd92fdee472dd36de5d95d2d5d62e739f97215f52081b85	PASS
+Figure_01	tiff	504.0	612.0	4200	5100	600	LiberationSans;LiberationSans-Bold	1705606	1bbe6a4384372270bab9dd2b0b0af06baaf5847388e67182542f9b8f418d7694	PASS
+Figure_02	pdf	504.0	612.0				LiberationSans;LiberationSans-Bold	328407	c9194d6bd482899172381af003a5ce9b7d822ae59573327498d249e43c9c39b1	PASS
+Figure_02	svg	504.0	612.0				LiberationSans;LiberationSans-Bold	2403583	a84e4bb4f940f678bf4736669f34fafcb02110998dc52e7c1aa16d4d534f4736	PASS
+Figure_02	png	504.0	612.0	4200	5100	600	LiberationSans;LiberationSans-Bold	783729	0899917f4d51f81a6104abc66a12f4b6a2a32647c7cba016c222f9c95a0e3d43	PASS
+Figure_02	tiff	504.0	612.0	4200	5100	600	LiberationSans;LiberationSans-Bold	1612788	7ebf4f4a1c0fe444962d906156eaf617e1d00627e4a2d8534c8b1093a4769687	PASS
+Figure_03	pdf	504.0	684.0				LiberationSans;LiberationSans-Bold	89773	3df8d6203226f539abe58eab4a683592ae7efb90baec18d5bfcc416e49ad0346	PASS
+Figure_03	svg	504.0	684.0				LiberationSans;LiberationSans-Bold	77446	387f302e8e4dc31e74c4bb6a33a8efa554afef00d40ba1835bfff06e8b63ed7f	PASS
+Figure_03	png	504.0	684.0	4200	5700	600	LiberationSans;LiberationSans-Bold	738524	951116cf8cff61f0dae095b5716b37cb840afabfeb5c79c798f2debb34f5ad7d	PASS
+Figure_03	tiff	504.0	684.0	4200	5700	600	LiberationSans;LiberationSans-Bold	1905324	2bee2120dea8d20a0f9adb10dd779fab6c74080815e23920edad9f45e320fd03	PASS
+Figure_04	pdf	504.0	720.0				LiberationSans;LiberationSans-Bold	268835	768c89768b4d4a2fb9aa6276698dfde0a3cf3cc257a40a677ff1e1595b643017	PASS
+Figure_04	svg	504.0	720.0				LiberationSans;LiberationSans-Bold	150149	6ace14b33cccb140d9d03b81219277881ff1f6ccb321b7902652c63a7fd1a864	PASS
+Figure_04	png	504.0	720.0	4200	6000	600	LiberationSans;LiberationSans-Bold	946392	752391071538cc1174c0bb4d4999c9634e4e562be03a0292dea655ba38c05ee3	PASS
+Figure_04	tiff	504.0	720.0	4200	6000	600	LiberationSans;LiberationSans-Bold	2144700	33c0e4175da91aba79c8a5603bb96e0303bd9ada0677bbc646c5ea582e6f06eb	PASS
+Figure_05	pdf	504.0	756.0				LiberationSans;LiberationSans-Bold	128606	98547e2ed2eccc2619ae1a0ff7c929c07b5664b0111db2a592614418aec769a0	PASS
+Figure_05	svg	504.0	756.0				LiberationSans;LiberationSans-Bold	113720	9d949a8c931c001c459add4f441df0a8c47a05c8eadb5c598e3b5e678703c3c0	PASS
+Figure_05	png	504.0	756.0	4200	6300	600	LiberationSans;LiberationSans-Bold	884970	8d942693066b45172d5f502a399795715c6eca418d1d2dba4cd32be3a6dc92cd	PASS
+Figure_05	tiff	504.0	756.0	4200	6300	600	LiberationSans;LiberationSans-Bold	2122334	2170ff1dc7fe2f0a48831118988e7afde0653c08ade02ca377629bd92ace140b	PASS
+Figure_06	pdf	504.0	756.0				LiberationSans;LiberationSans-Bold	50430	a2cb386960b954edb4bc5866cc4277e5647d0b43710d05fe952e5376793e152f	PASS
+Figure_06	svg	504.0	756.0				LiberationSans;LiberationSans-Bold	38832	80a51380baaafa7c0108025c5f90d324b2df640adca24927d5a9eb596349586e	PASS
+Figure_06	png	504.0	756.0	4200	6300	600	LiberationSans;LiberationSans-Bold	997195	5e7afa53177aadd54e66a5395cf4a31d7287614066961d91119a7e560cd3a468	PASS
+Figure_06	tiff	504.0	756.0	4200	6300	600	LiberationSans;LiberationSans-Bold	1536292	44039cb3191afc418eb0ba33a39586a549b61aaf9673ed672db37450a7bb5f7b	PASS
+Figure_07	pdf	504.0	612.0				LiberationSans;LiberationSans-Bold	121973	b14f7605afbcb29fc92d78fbf7553638cafb50af71abd253d3be27531e4c323c	PASS
+Figure_07	svg	504.0	612.0				LiberationSans;LiberationSans-Bold	177785	ab9a6e8ac5cf53b20bfee953592ca8e22d14a6c1044fba82f8153d00e3716bc1	PASS
+Figure_07	png	504.0	612.0	4200	5100	600	LiberationSans;LiberationSans-Bold	819953	ddef34f56d448a7a0e755a86ecde1f67ac8601c0ee171a71e4c94518ffebe7fc	PASS
+Figure_07	tiff	504.0	612.0	4200	5100	600	LiberationSans;LiberationSans-Bold	1835158	c80e362ff330c7a18187895bc4a2fbb13854ef83cd541420e2a55f2f981f7ea4	PASS
+Figure_08	pdf	504.0	792.0				LiberationSans;LiberationSans-Bold	185591	100dc937fbac7e0e99f597f2270725c7ede3c1a3c1645368f3bd5872bd00fb10	PASS
+Figure_08	svg	504.0	792.0				LiberationSans;LiberationSans-Bold	88987	a2ea61f9a04699f97a044cfb14f6b84486a2a4f7858393ff6f2d071e82ee44cb	PASS
+Figure_08	png	504.0	792.0	4200	6600	600	LiberationSans;LiberationSans-Bold	1023395	058d8b8e75cdc500b6ac336f732310a3ff18dab4f1f22368e6ed5199ea1e5e68	PASS
+Figure_08	tiff	504.0	792.0	4200	6600	600	LiberationSans;LiberationSans-Bold	2640694	172f90568c882af5f226c548efb93ec35811054aa66dcb764d271953a14524d6	PASS
+Figure_09	pdf	504.0	437.528				LiberationSans;LiberationSans-Bold	97216	c7fb3070ad9bd4ff2033598fae23060b3011e2233de21c13708a3abd46377317	PASS
+Figure_09	svg	504.0	437.528				LiberationSans;LiberationSans-Bold	70533	762df5c85cfc5bd4bb2d66c0caedbe3c874a47c1159e4a13491fec82100ef43d	PASS
+Figure_09	png	504.0	437.528	4200	3646	600	LiberationSans;LiberationSans-Bold	776760	74b937dc8d6e4011331cdf28fcce2adb321eb9c9b7ddba762f25a610b8594bba	PASS
+Figure_09	tiff	504.0	437.528	4200	3646	600	LiberationSans;LiberationSans-Bold	1155916	10d5ce980a4832e760cb6224ebad7d92cb2183f33670465298768c741e5c47d5	PASS
+Figure_10	pdf	504.0	415.2				LiberationSans;LiberationSans-Bold	535423	7e35d785527a931c9998d16766c845e8236aaec37d9e8f22a7a29309bf79d28b	PASS
+Figure_10	svg	504.0	415.2				LiberationSans;LiberationSans-Bold	757512	fa2aaf01e1f4a30e75849e938b2ea76cffc89f625d3859a2af93972da811fafa	PASS
+Figure_10	png	504.0	415.2	4200	3460	600	LiberationSans;LiberationSans-Bold	664569	7872b1cada17245d20730b58b175082d989e221bb32359ec885af76d5b3b1306	PASS
+Figure_10	tiff	504.0	415.2	4200	3460	600	LiberationSans;LiberationSans-Bold	1118502	63a9e374be1f5dcf81ece8ccb68a3193c090f04a34edaca8faaaa09a3ebc53b3	PASS
+Figure_11	pdf	504.0	344.842				LiberationSans;LiberationSans-Bold	532163	9de995f9bef67750b7e7244b9aec95917984b4e8bc0cd59833fefa322533d2be	PASS
+Figure_11	svg	504.0	344.842				LiberationSans;LiberationSans-Bold	761343	e951c6edb9c2e0bcb657523ce3ee7fb5bc346b3f9d48a507f9739c7f58506ed7	PASS
+Figure_11	png	504.0	344.842	4200	2874	600	LiberationSans;LiberationSans-Bold	919938	e66a4037a1a52c02301db3b9ecc5a38b660cf7ce61d0f7db5a798e518ba13690	PASS
+Figure_11	tiff	504.0	344.842	4200	2874	600	LiberationSans;LiberationSans-Bold	1246646	57799241be09e7ece0591d3cafa6b99d04311075d9c9e02778d9b5729abd981c	PASS
+FigureS01	pdf	504.0	354.703				DejaVuSans-Bold	29599	321083a9ee11bc2cf574a9fb3c1e3b0ae4234450ee9407e601b2aef1238b2102	PASS
+FigureS01	svg	504.0	354.703				DejaVuSans-Bold	450686	dec5158c64e9e0f9faca90bc914934646cd901bb17a80edacaf64414a5563b6f	PASS
+FigureS01	png	504.0	354.703	4200	2956	600	DejaVuSans-Bold	444524	0797d3881491b09adc322a99f91de5c2effd1483f7cf5887b90949b71547aa78	PASS
+FigureS01	tiff	504.0	354.703	4200	2956	600	DejaVuSans-Bold	742378	af4df30be2b0240f598495abfef37e99c6c76da4e151556ce20447caf6397f1d	PASS
+FigureS02	pdf	504.0	367.063				DejaVuSans-Bold	48428	a1f5120189b09dd46747af98ecb5590fb6f76962af2b9177003459db4b0bcf1b	PASS
+FigureS02	svg	504.0	367.063				DejaVuSans-Bold	183889	ee2f1cba26e057f940b006eee59ae37c3ef55d001402a22cf8c0b8ef0b4617e4	PASS
+FigureS02	png	504.0	367.063	4200	3059	600	DejaVuSans-Bold	491727	9b710fc956a6844ed5aa1eb098b0664ca749e807beb0e4a7e7fca0438ff82ac2	PASS
+FigureS02	tiff	504.0	367.063	4200	3059	600	DejaVuSans-Bold	850022	e34bba079a56204b98107123212b38cf57713c7e28eaf9853aa26dfe529a2ebf	PASS
+FigureS03	pdf	504.0	385.2				LiberationSans;LiberationSans-Bold	26311	5135aad88fa83b803cd16d741188927480fd77d09e0b463fe14b72523dbe3adc	PASS
+FigureS03	svg	504.0	385.2				LiberationSans;LiberationSans-Bold	158570	fb4e432c3e0cf200c2c466d4df8d1b5bb5157026940efb7109064ab9f015e530	PASS
+FigureS03	png	504.0	385.2	4200	3210	600	LiberationSans;LiberationSans-Bold	308330	ddfb34a8bca1c3532ad8f3d559a59ae37c1eca6c73cb897f5cd80a06b5c67a1b	PASS
+FigureS03	tiff	504.0	385.2	4200	3210	600	LiberationSans;LiberationSans-Bold	776570	bcb869dbcc554a7f9e0394e8be9e06861ad0d49bc719928e9813b702dc147213	PASS
+FigureS04	pdf	504.0	612.0				LiberationSans;LiberationSans-Bold	33344	30b990fdf90f43dad75eb0fbe8545efefa438624ff814f043693891f16bb5687	PASS
+FigureS04	svg	504.0	612.0				LiberationSans;LiberationSans-Bold	286573	85bcda4bfa42be4d101af8b6c415312c3308e1dca5edcd76be1a3eef8efe9b21	PASS
+FigureS04	png	504.0	612.0	4200	5100	600	LiberationSans;LiberationSans-Bold	805663	8f34fa29ed198ef7db0bdfb0a409622b65109e3c5dfcf75bb236815666e949c4	PASS
+FigureS04	tiff	504.0	612.0	4200	5100	600	LiberationSans;LiberationSans-Bold	1371200	5a01db41885593dae33110b53e9867c24d53100b129369eb119e8a48143fd11b	PASS
+FigureS05	pdf	504.0	612.0				LiberationSans;LiberationSans-Bold	33374	e30d45d721c43cbe700ac7059c51a23dca150e56e70f29091c9ec21cee2e668b	PASS
+FigureS05	svg	504.0	612.0				LiberationSans;LiberationSans-Bold	239122	dae5d59adc2aaeff94cf52cbcdd14dc045dbeb33471492f908346765a9bb9ef6	PASS
+FigureS05	png	504.0	612.0	4200	5100	600	LiberationSans;LiberationSans-Bold	547434	866dd7c3c6383508904e05aabfec03b8211a8bf78d070da48966d9a9f043a002	PASS
+FigureS05	tiff	504.0	612.0	4200	5100	600	LiberationSans;LiberationSans-Bold	1204546	3cf22f633375cf9e895742237f1d90be6cb5fdf5d13c0d3395d75ef898aa0e54	PASS
+FigureS06	pdf	504.0	396.086				DejaVuSans;DejaVuSans-Bold	34351	462059e2ee63bc8bb51855c819df7f5ca698a96271bdcc1662e21e8e3a698917	PASS
+FigureS06	svg	504.0	396.086				DejaVuSans;DejaVuSans-Bold	202174	50cc9e4648005daa2ded95d894972d1513d4169bfc383bec9f6f9028d8bf7eeb	PASS
+FigureS06	png	504.0	396.086	4200	3301	600	DejaVuSans;DejaVuSans-Bold	487390	066559c1775b46f326f2291f612fb040c3f2947570ef2bada75d84620d07f422	PASS
+FigureS06	tiff	504.0	396.086	4200	3301	600	DejaVuSans;DejaVuSans-Bold	748062	83687bca1bd69658c0fd7c86851716dfca5b7f631c2189e89fd9b8dadb8df7e8	PASS
+FigureS07	pdf	504.0	820.8				LiberationSans;LiberationSans-Bold	36802	e68504d80748a97fa20f2c6bace15e9777966770828f3adbb84c43aa93513c78	PASS
+FigureS07	svg	504.0	820.8				LiberationSans;LiberationSans-Bold	55599	de4ba476a28f8f40d5fe7eaf5bcfd973aae46bbef3710623537a7efe2ea9ef31	PASS
+FigureS07	png	504.0	820.8	4200	6840	600	LiberationSans;LiberationSans-Bold	739673	732b2201147e0105747ea0974853902af97607ea58da94f635c0b80c232d003b	PASS
+FigureS07	tiff	504.0	820.8	4200	6840	600	LiberationSans;LiberationSans-Bold	2062730	2fe5723b9ba3729772eed3bb332636bc6ce3db8d3b5e8d0beff647af173426a6	PASS
+FigureS08	pdf	720.0	874.286				DejaVuSans;DejaVuSans-Bold;LiberationSans;LiberationSans-Bold	66003	974f18f77b2258e6951d7435631b568d96aee93e686a1471bb4eedadcb6533da	PASS
+FigureS08	svg	720.0	874.286				DejaVuSans;DejaVuSans-Bold;LiberationSans;LiberationSans-Bold	749204	71d4d2d8b0a9365804be2ba7ea459b6da1f67d08baf5690b394c170c3ef790d0	PASS
+FigureS08	png	720.0	874.286	6000	7286	600	DejaVuSans;DejaVuSans-Bold;LiberationSans;LiberationSans-Bold	1153154	8e55702708559a2b84da32b19447f07e4911878702dc41b637fad85e39a52c7b	PASS
+FigureS08	tiff	720.0	874.286	6000	7286	600	DejaVuSans;DejaVuSans-Bold;LiberationSans;LiberationSans-Bold	2361274	6b7d76b0c1bc86c09918fd9da7d95b67c3e366f4418f0597bfb54e357fc0cd64	PASS
+FigureS09	pdf	720.0	874.286				DejaVuSans;DejaVuSans-Bold;LiberationSans;LiberationSans-Bold	97047	a9dc2b563eddd9620f7481d4cecd28edafc6979e97d02b345d605070f6dc111e	PASS
+FigureS09	svg	720.0	874.286				DejaVuSans;DejaVuSans-Bold;LiberationSans;LiberationSans-Bold	1340780	e8e954d6920c01d2c0c0a834b3b31e89ea9c18619b8d922f118a4b61d290e4f0	PASS
+FigureS09	png	720.0	874.286	6000	7286	600	DejaVuSans;DejaVuSans-Bold;LiberationSans;LiberationSans-Bold	969578	6c8b8f68e7bd7201f935fca228cf9a6335fb28eaa474d4e33d518d028649ddb6	PASS
+FigureS09	tiff	720.0	874.286	6000	7286	600	DejaVuSans;DejaVuSans-Bold;LiberationSans;LiberationSans-Bold	2318628	d5e1dbdc88abb1a511bc55a40f54d13946fe59817a09723069f9a12a6084ba2b	PASS
+FigureS10	pdf	504.0	710.0				DejaVuSans-Bold;Liberation Sans Bold;Liberation Sans Regular	492311	41de6d110dc56cd8c91837d7000129b1b121cd24af44dceec15d9dece44b0fac	PASS
+FigureS10	svg	504.0	710.0				DejaVuSans-Bold;Liberation Sans Bold;Liberation Sans Regular	450521	328846ea6ccdac733da0b1c9a7a6603fce591c0f10d87a6cdd09db7bacf1cd9a	PASS
+FigureS10	png	504.0	710.0	4200	5917	600	DejaVuSans-Bold;Liberation Sans Bold;Liberation Sans Regular	427365	1ee42ec1edf917b2af4d3c35783ce0e49c7537b94b80019959c2de4f4c24b9f0	PASS
+FigureS10	tiff	504.0	710.0	4200	5917	600	DejaVuSans-Bold;Liberation Sans Bold;Liberation Sans Regular	1156636	5ad6b3982e8ccfc78f04e9ffa22f525e778d3b106d9732fa65a5fb5c1a5c134a	PASS
+FigureS11	pdf	504.0	373.185				DejaVuSans;DejaVuSans-Bold	31577	8673ad38b2172c1c1d75cc9b5dd60b80004a5090f149cb381a5a1ed75c6f8515	PASS
+FigureS11	svg	504.0	373.185				DejaVuSans;DejaVuSans-Bold	174241	f5d87a9e054e8e6d2b4e96c830041017515f68d6624a50af1be42e850d96653b	PASS
+FigureS11	png	504.0	373.185	4200	3110	600	DejaVuSans;DejaVuSans-Bold	326269	b6a1892a870b8aaf95d4c24c00e23a29104766e1c307e90a653c4694a9742f24	PASS
+FigureS11	tiff	504.0	373.185	4200	3110	600	DejaVuSans;DejaVuSans-Bold	1027626	1bf6691dac6ca97b212fadc09f87c617349646fd605c43059307a01f6a0907ec	PASS
+FigureS12	pdf	504.0	308.972				DejaVuSans;DejaVuSans-Bold	26530	73e66af0616bbcaa73cc3d795fae8bcdccbc0800e2ac010c066ffef9a3a625de	PASS
+FigureS12	svg	504.0	308.972				DejaVuSans;DejaVuSans-Bold	87016	1f51c2c51cd2b5d50bf70f850d4734fb197a3b1a04c3759cc52dcbe5b6ed5967	PASS
+FigureS12	png	504.0	308.972	4200	2575	600	DejaVuSans;DejaVuSans-Bold	178422	bc4075caa367a57a3b4a771f4ad3cf8c113d47b0ef7fe8b2ca97412b6e1d6862	PASS
+FigureS12	tiff	504.0	308.972	4200	2575	600	DejaVuSans;DejaVuSans-Bold	526166	cef68b9daf81d0926512b8670d92aaee3630e6faae543087af76373b0ab884dc	PASS
+Supplementary_Full170	pdf	720.0	756.0				LiberationSans;LiberationSans-Bold	260041	110855a9f911c6721153d58f575837b30635bdb269e8643b14988fdd62546eb8	PASS
+Supplementary_Full170	svg	720.0	756.0				LiberationSans;LiberationSans-Bold	216697	469ee477ace529096a75c547a30be2ce70439b92296901228291fd78ecf1719f	PASS
+Supplementary_Full170	png	720.0	756.0	6000	6300	600	LiberationSans;LiberationSans-Bold	993194	64853b26d9d0729b5591c2cb2f2394d271e6a3a6db9e1d956704ef63f7c42362	PASS
+Supplementary_Full170	tiff	720.0	756.0	6000	6300	600	LiberationSans;LiberationSans-Bold	5157194	77354c4c60fd344ea145d58df389065db1bdb0bad54d49d1587d09273389822c	PASS

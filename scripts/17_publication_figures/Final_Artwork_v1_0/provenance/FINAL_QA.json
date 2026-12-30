@@ -1,0 +1,16 @@
+{
+  "figure_count": 24,
+  "main_count": 11,
+  "supplementary_count": 12,
+  "full170_count": 1,
+  "artwork_files": 96,
+  "supplementary_source_tiff_identity": "12/12 byte-identical",
+  "frozen170_table_checksum": "PASS",
+  "main_panel_2D_gene_labels": 17,
+  "full170_gene_labels": 170,
+  "figure2_independent_png_rerender_pixel_identical": true,
+  "rgb_png_tiff_dpi_and_pixel_identity": "24/24 PASS",
+  "figure2_geometry_audit": "0 text overlaps; 0 out of bounds",
+  "new_statistical_models": 0,
+  "notes": "Source artwork visual review plus targeted final re-render inspection; not a raw-data analysis validation. Historical supplemental fonts retained in vector crops."
+}

@@ -1,0 +1,12 @@
+cell_type	frozen_drivers	evaluable	direction_concordant	nominal_support	FDR_support
+Naive CD4+ T	37	37	20	9	7
+Naive CD8+ T	37	37	17	9	7
+TrB	37	37	13	18	13
+B	37	37	11	22	17
+NK	37	37	16	11	8
+Memory CD4+ T	37	37	23	14	13
+CD14+ Monocyte	37	37	27	14	12
+Cytotoxic T	37	37	20	11	10
+Treg	37	37	20	15	12
+Memory B	37	37	12	13	9
+CD16+ Monocyte	37	37	36	20	20

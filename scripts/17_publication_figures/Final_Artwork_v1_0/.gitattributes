@@ -1,0 +1,5 @@
+# Checksum-pinned inputs and scripts must keep their original bytes.
+* -text
+*.svg -diff
+*.pdf binary
+*.gz binary

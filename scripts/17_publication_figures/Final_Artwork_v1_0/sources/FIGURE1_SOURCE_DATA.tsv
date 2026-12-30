@@ -1,0 +1,15 @@
+panel	item	value	source
+A	GPL10558 Healthy_control	8	logs/session44/B1-FREEZE/BLOCK1_ELIGIBILITY_FREEZE_v1.0/FROZEN_IFN220_SAMPLE_SCORES.tsv
+A	GPL10558 RSV_acute	28	logs/session44/B1-FREEZE/BLOCK1_ELIGIBILITY_FREEZE_v1.0/FROZEN_IFN220_SAMPLE_SCORES.tsv
+A	GPL6884 HRV_acute	30	logs/session44/B1-FREEZE/BLOCK1_ELIGIBILITY_FREEZE_v1.0/FROZEN_IFN220_SAMPLE_SCORES.tsv
+A	GPL6884 Healthy_control	31	logs/session44/B1-FREEZE/BLOCK1_ELIGIBILITY_FREEZE_v1.0/FROZEN_IFN220_SAMPLE_SCORES.tsv
+A	GPL6884 Influenza_A_acute	16	logs/session44/B1-FREEZE/BLOCK1_ELIGIBILITY_FREEZE_v1.0/FROZEN_IFN220_SAMPLE_SCORES.tsv
+A	GPL6884 RSV_acute	107	logs/session44/B1-FREEZE/BLOCK1_ELIGIBILITY_FREEZE_v1.0/FROZEN_IFN220_SAMPLE_SCORES.tsv
+A	GPL6884 RSV_recovery	21	logs/session44/B1-FREEZE/BLOCK1_ELIGIBILITY_FREEZE_v1.0/FROZEN_IFN220_SAMPLE_SCORES.tsv
+A	Tested features	25440	results/DS001_GSE38900/differential_expression/tables/GPL6884_InfluenzaA_vs_control_full_DE.tsv
+A	Influenza FDR05	3501	results/DS001_GSE38900/differential_expression/tables/GPL6884_InfluenzaA_vs_control_full_DE.tsv
+B	Frozen architecture	170	results/figure2_influenza_centered/frozen_submission_v5/tables/Figure2C_v8_replicated_170_gene_architecture.tsv
+B	Shared core	130	results/figure2_influenza_centered/frozen_submission_v5/tables/Figure2C_v8_replicated_170_gene_architecture.tsv
+B	Influenza amplified	37	results/figure2_influenza_centered/frozen_submission_v5/tables/Figure2C_v8_replicated_170_gene_architecture.tsv
+B	RSV amplified	3	results/figure2_influenza_centered/frozen_submission_v5/tables/Figure2C_v8_replicated_170_gene_architecture.tsv
+C	Common IFN reference	220	logs/session44/B1-FREEZE/BLOCK1_ELIGIBILITY_FREEZE_v1.0/FROZEN_COMMON_IFN220_MEMBERSHIP.tsv

@@ -1,0 +1,5 @@
+figure	format	width_pt	height_pt	pixel_width	pixel_height	dpi	pdf_fonts	bytes	sha256	technical_QA
+Figure_02	pdf	504.0	612.0				LiberationSans;LiberationSans-Bold	328407	c9194d6bd482899172381af003a5ce9b7d822ae59573327498d249e43c9c39b1	PASS
+Figure_02	svg	504.0	612.0				LiberationSans;LiberationSans-Bold	2403583	a84e4bb4f940f678bf4736669f34fafcb02110998dc52e7c1aa16d4d534f4736	PASS
+Figure_02	png	504.0	612.0	4200	5100	600	LiberationSans;LiberationSans-Bold	783729	0899917f4d51f81a6104abc66a12f4b6a2a32647c7cba016c222f9c95a0e3d43	PASS
+Figure_02	tiff	504.0	612.0	4200	5100	600	LiberationSans;LiberationSans-Bold	1612788	7ebf4f4a1c0fe444962d906156eaf617e1d00627e4a2d8534c8b1093a4769687	PASS
