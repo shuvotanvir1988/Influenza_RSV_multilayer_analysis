@@ -1,0 +1,8 @@
+preregistered_domain	n_pathway_assignments	n_unique_pathways	n_direction_concordant	direction_concordance_fraction	n_proteomic_FDR05	n_concordant_FDR05	n_discordant_FDR05	median_transcript_NES	median_protein_NES
+Innate_Cytokine	10	10	10	1	4	4	0	1.33135938837611	1.4003827842101
+Interferon	8	8	7	0.875	4	4	0	2.15258759419849	1.61731488055535
+Neutrophil_Monocyte	2	2	2	1	2	2	0	1.527312385957	1.82843223502527
+Adaptive_Immunity	8	8	8	1	1	1	0	1.15406810710812	1.24979555236003
+Antigen_Presentation	8	8	8	1	1	1	0	1.68176101043347	1.0970194218623
+Metabolism	8	8	4	0.5	2	1	1	0.659816259037205	1.15747510310741
+Translation	10	10	1	0.1	2	0	2	-3.17822912926084	1.19091922132581

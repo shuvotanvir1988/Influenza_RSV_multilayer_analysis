@@ -68,3 +68,11 @@ workbooks, check out the baseline tag in a separate worktree and obtain the orig
 inputs. Not all approved local workbook inputs are part of GitHub.
 No raw-data reanalysis was conducted. Historical analytical audit copies and
 scientific sensitivity scripts are not redundant artwork code.
+
+## Public supplementary scientific data v1.0
+
+The separate [supplementary data release](../data/publication_supplementary/v1.0/README.md)
+indexes verified scientific source tables, historical extracts, the additional
+Figure 10/11 aggregate evidence, and full primary DE already in the repository.
+See its data dictionary and exclusion register; participant-level data and
+unresolved third-party resource memberships are held outside the public release.

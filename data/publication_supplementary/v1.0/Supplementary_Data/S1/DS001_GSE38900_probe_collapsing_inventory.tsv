@@ -1,0 +1,3 @@
+platform	expression_probe_count	annotation_gene_symbol_nonmissing	probes_with_valid_gene_symbol	probes_with_valid_entrez_id	unique_gene_symbols	single_probe_genes	multi_probe_genes	probes_removed_if_one_per_symbol	unannotated_probes_excluded
+GPL10558	47323	44053	44053	43960	31426	22958	8468	12627	3270
+GPL6884	48803	35966	35966	35962	25440	18741	6699	10526	12837

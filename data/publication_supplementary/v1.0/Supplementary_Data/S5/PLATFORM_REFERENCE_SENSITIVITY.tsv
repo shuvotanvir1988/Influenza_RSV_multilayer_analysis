@@ -1,0 +1,3 @@
+platform	common_reference_genes	platform_specific_reference_genes	additional_reference_genes	common_platform_score_correlation	frozen_expected_correlation	absolute_correlation_difference	maximum_absolute_score_difference	platform_specific_VIF	platform_specific_augmented_rank	platform_specific_coefficients	status
+GPL6884	220	223	3	0.99992672120491743	0.99992672120491743	0	0.044800384024657955	1.6533324756102976	8	8	PASS
+GPL10558	220	221	1	0.99996741935934264	0.99996741935934264	0	0.015183937676121315	1.407256660775323	3	3	PASS

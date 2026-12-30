@@ -1,0 +1,6 @@
+contrast	theme	pathways	significant_FDR05	positive_NES	negative_NES	leading_edge_genes	maximum_pathway_recurrence	significant_fraction
+Influenza_GPL6884	Interferon	7	6	7	0	7	6	0.8571428571428571
+Influenza_GPL6884	Antigen_Presentation	8	5	8	0	8	5	0.625
+Influenza_GPL6884	Neutrophil_Myeloid	2	1	2	0	2	1	0.5
+Influenza_GPL6884	Translation	27	11	14	13	27	11	0.4074074074074074
+Influenza_GPL6884	Metabolism	76	8	63	13	76	8	0.10526315789473684

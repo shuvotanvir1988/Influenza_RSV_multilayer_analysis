@@ -1,0 +1,4 @@
+# Preserve exact frozen scientific file bytes; trailing tabs are meaningful TSV empty fields.
+*.tsv -text
+*.gz -text
+Supplementary_Data/** -whitespace

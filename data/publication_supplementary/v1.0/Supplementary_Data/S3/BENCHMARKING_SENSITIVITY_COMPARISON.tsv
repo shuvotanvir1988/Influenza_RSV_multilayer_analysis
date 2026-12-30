@@ -1,0 +1,53 @@
+signature_id	architecture	MAPPED	STRICT	STRICT_COMMON	STRICT_PROBE_SENSITIVITY	mapped_to_strict_loss	strict_to_common_loss	strict_to_probe_sensitivity_loss
+CLASSIFIER_ALL	ALL_170	0	0	0	0	0	0	0
+CLASSIFIER_ALL	Influenza-amplified	0	0	0	0	0	0	0
+CLASSIFIER_ALL	RSV-amplified	0	0	0	0	0	0	0
+CLASSIFIER_ALL	Shared core	0	0	0	0	0	0	0
+CLASSIFIER_IAV_MARKED	ALL_170	0	0	0	0	0	0	0
+CLASSIFIER_IAV_MARKED	Influenza-amplified	0	0	0	0	0	0	0
+CLASSIFIER_IAV_MARKED	RSV-amplified	0	0	0	0	0	0	0
+CLASSIFIER_IAV_MARKED	Shared core	0	0	0	0	0	0	0
+IFN_ALL	ALL_170	50	46	46	46	4	0	0
+IFN_ALL	Influenza-amplified	31	30	30	30	1	0	0
+IFN_ALL	RSV-amplified	0	0	0	0	0	0	0
+IFN_ALL	Shared core	19	16	16	16	3	0	0
+IFN_HRV	ALL_170	30	26	26	26	4	0	0
+IFN_HRV	Influenza-amplified	15	14	14	14	1	0	0
+IFN_HRV	RSV-amplified	0	0	0	0	0	0	0
+IFN_HRV	Shared core	15	12	12	12	3	0	0
+IFN_IAV	ALL_170	50	46	46	46	4	0	0
+IFN_IAV	Influenza-amplified	31	30	30	30	1	0	0
+IFN_IAV	RSV-amplified	0	0	0	0	0	0	0
+IFN_IAV	Shared core	19	16	16	16	3	0	0
+IFN_IAV_ONLY	ALL_170	3	3	3	3	0	0	0
+IFN_IAV_ONLY	Influenza-amplified	2	2	2	2	0	0	0
+IFN_IAV_ONLY	RSV-amplified	0	0	0	0	0	0	0
+IFN_IAV_ONLY	Shared core	1	1	1	1	0	0	0
+IFN_IAV_RSV_SHARED	ALL_170	48	44	44	44	4	0	0
+IFN_IAV_RSV_SHARED	Influenza-amplified	29	28	28	28	1	0	0
+IFN_IAV_RSV_SHARED	RSV-amplified	0	0	0	0	0	0	0
+IFN_IAV_RSV_SHARED	Shared core	19	16	16	16	3	0	0
+IFN_ORIGINAL_224	ALL_170	47	47	47	47	0	0	0
+IFN_ORIGINAL_224	Influenza-amplified	28	28	28	28	0	0	0
+IFN_ORIGINAL_224	RSV-amplified	0	0	0	0	0	0	0
+IFN_ORIGINAL_224	Shared core	19	19	19	19	0	0	0
+IFN_RSV	ALL_170	48	44	44	44	4	0	0
+IFN_RSV	Influenza-amplified	29	28	28	28	1	0	0
+IFN_RSV	RSV-amplified	0	0	0	0	0	0	0
+IFN_RSV	Shared core	19	16	16	16	3	0	0
+IFN_RSV_ONLY	ALL_170	0	0	0	0	0	0	0
+IFN_RSV_ONLY	Influenza-amplified	0	0	0	0	0	0	0
+IFN_RSV_ONLY	RSV-amplified	0	0	0	0	0	0	0
+IFN_RSV_ONLY	Shared core	0	0	0	0	0	0	0
+RSV_META2020_17	ALL_170	2	2	2	2	0	0	0
+RSV_META2020_17	Influenza-amplified	1	1	1	1	0	0	0
+RSV_META2020_17	RSV-amplified	0	0	0	0	0	0	0
+RSV_META2020_17	Shared core	1	1	1	1	0	0	0
+RSV_TOP_DOWN	ALL_170	0	0	0	0	0	0	0
+RSV_TOP_DOWN	Influenza-amplified	0	0	0	0	0	0	0
+RSV_TOP_DOWN	RSV-amplified	0	0	0	0	0	0	0
+RSV_TOP_DOWN	Shared core	0	0	0	0	0	0	0
+RSV_TOP_UP	ALL_170	3	3	3	3	0	0	0
+RSV_TOP_UP	Influenza-amplified	2	2	2	2	0	0	0
+RSV_TOP_UP	RSV-amplified	0	0	0	0	0	0	0
+RSV_TOP_UP	Shared core	1	1	1	1	0	0	0

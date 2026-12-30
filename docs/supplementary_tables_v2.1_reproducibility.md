@@ -35,3 +35,11 @@ The repository contains producers, provenance and the verified full primary gene
 
 ## Historical source-workbook producers
 The earlier 13-workbook generation and staging scripts are recoverable at Git tag `paper1-pre-cleanup-a42e37e`. The current S1–S12 package uses the previously approved frozen source workbooks, not fresh generation of the historical tables. To reproduce the earlier workbooks use that tag and their original input archives.
+
+## Public supplementary scientific data v1.0
+
+The separate [supplementary data release](../data/publication_supplementary/v1.0/README.md)
+indexes verified scientific source tables, historical extracts, the additional
+Figure 10/11 aggregate evidence, and full primary DE already in the repository.
+See its data dictionary and exclusion register; participant-level data and
+unresolved third-party resource memberships are held outside the public release.

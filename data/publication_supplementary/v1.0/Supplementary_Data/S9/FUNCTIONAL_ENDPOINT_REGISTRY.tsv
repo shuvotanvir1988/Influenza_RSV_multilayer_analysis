@@ -1,0 +1,12 @@
+source	sheet	score	records	unique_genes	finite_scores	minimum	maximum
+IAV_LI2020	Secondary screen	combined fdr	870	870	870	3.06966192140526e-12	1.0
+IAV_LI2020	Secondary screen	combined p	870	870	870	8.36760591884185e-14	1.0
+IAV_LI2020	Secondary screen	screen p	18217	18217	18217	5.60000000038e-07	1.0
+RSV_SUNSHINE2025	early_infection_screen_MAGeCK	neg|fdr	20429	20429	20429	0.054455	0.999999
+RSV_SUNSHINE2025	early_infection_screen_MAGeCK	neg|p-value	20429	20429	20429	2.6e-06	1.0
+RSV_SUNSHINE2025	early_infection_screen_MAGeCK	pos|fdr	20429	20429	20429	0.00055	0.999997
+RSV_SUNSHINE2025	early_infection_screen_MAGeCK	pos|p-value	20429	20429	20429	2.37e-07	1.0
+RSV_SUNSHINE2025	viability_screen_MAGeCK	neg|fdr	20429	20429	20429	0.136139	0.99999
+RSV_SUNSHINE2025	viability_screen_MAGeCK	neg|p-value	20429	20429	20429	9.23e-06	0.99999
+RSV_SUNSHINE2025	viability_screen_MAGeCK	pos|fdr	20429	20429	20429	0.000495	0.999999
+RSV_SUNSHINE2025	viability_screen_MAGeCK	pos|p-value	20429	20429	20429	2.37e-07	1.0

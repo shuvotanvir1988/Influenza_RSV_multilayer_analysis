@@ -1,0 +1,19 @@
+source	sheet	score	contrast	scope	measured_background	network_background	IFN224_members
+IAV_LI2020	Secondary screen	screen p	flu	ALL	16799	5606	216
+IAV_LI2020	Secondary screen	screen p	flu	EXCLUDE_IFN224	16583	5456	0
+RSV_SUNSHINE2025	early_infection_screen_MAGeCK	neg|p-value	rsv10558	ALL	18031	6075	219
+RSV_SUNSHINE2025	early_infection_screen_MAGeCK	neg|p-value	rsv10558	EXCLUDE_IFN224	17812	5918	0
+RSV_SUNSHINE2025	early_infection_screen_MAGeCK	neg|p-value	rsv6884	ALL	17127	5712	219
+RSV_SUNSHINE2025	early_infection_screen_MAGeCK	neg|p-value	rsv6884	EXCLUDE_IFN224	16908	5558	0
+RSV_SUNSHINE2025	early_infection_screen_MAGeCK	pos|p-value	rsv10558	ALL	18031	6075	219
+RSV_SUNSHINE2025	early_infection_screen_MAGeCK	pos|p-value	rsv10558	EXCLUDE_IFN224	17812	5918	0
+RSV_SUNSHINE2025	early_infection_screen_MAGeCK	pos|p-value	rsv6884	ALL	17127	5712	219
+RSV_SUNSHINE2025	early_infection_screen_MAGeCK	pos|p-value	rsv6884	EXCLUDE_IFN224	16908	5558	0
+RSV_SUNSHINE2025	viability_screen_MAGeCK	neg|p-value	rsv10558	ALL	18031	6075	219
+RSV_SUNSHINE2025	viability_screen_MAGeCK	neg|p-value	rsv10558	EXCLUDE_IFN224	17812	5918	0
+RSV_SUNSHINE2025	viability_screen_MAGeCK	neg|p-value	rsv6884	ALL	17127	5712	219
+RSV_SUNSHINE2025	viability_screen_MAGeCK	neg|p-value	rsv6884	EXCLUDE_IFN224	16908	5558	0
+RSV_SUNSHINE2025	viability_screen_MAGeCK	pos|p-value	rsv10558	ALL	18031	6075	219
+RSV_SUNSHINE2025	viability_screen_MAGeCK	pos|p-value	rsv10558	EXCLUDE_IFN224	17812	5918	0
+RSV_SUNSHINE2025	viability_screen_MAGeCK	pos|p-value	rsv6884	ALL	17127	5712	219
+RSV_SUNSHINE2025	viability_screen_MAGeCK	pos|p-value	rsv6884	EXCLUDE_IFN224	16908	5558	0

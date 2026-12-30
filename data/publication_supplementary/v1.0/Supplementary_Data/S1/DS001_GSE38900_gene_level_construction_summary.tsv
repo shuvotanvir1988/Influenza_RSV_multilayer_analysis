@@ -1,0 +1,3 @@
+platform	initial_probe_count	sample_count	annotated_probe_count	final_gene_count	duplicate_probes_removed	unannotated_probes_removed	collapsing_strategy
+GPL10558	47323	36	44053	31426	12627	3270	highest_IQR
+GPL6884	48803	205	35966	25440	10526	12837	highest_IQR

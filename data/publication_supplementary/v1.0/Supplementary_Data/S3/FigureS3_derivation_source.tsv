@@ -1,0 +1,10 @@
+metric	value
+shared_GPL6884_total	1735
+shared_GPL6884_crossplatform_evaluable	1544
+shared_GPL6884_not_crossplatform_evaluable	191
+shared_GPL6884_RSV_replicated	170
+shared_GPL6884_RSV_not_replicated	1374
+shared_replicated_direct_not_significant	130
+shared_replicated_direct_significant	40
+shared_replicated_influenza_biased	37
+shared_replicated_RSV_biased	3

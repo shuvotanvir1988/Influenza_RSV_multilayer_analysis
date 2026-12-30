@@ -1,0 +1,10 @@
+analysis	test	n	effect	p_value	FDR	FDR_significant
+Discovery_RNA_vs_protein	Pearson	84	0.3397631904444441	0.0015671737988862504		
+Discovery_RNA_vs_protein	Spearman	84	0.21672572643515237	0.04768512490938897		
+Independent_RNA_vs_protein	Pearson	80	0.34279436483676395	0.0018539649424363905		
+Independent_RNA_vs_protein	Spearman	80	0.2742616033755274	0.013821608118982505		
+Discovery_RNA_vs_protein_sign	Exact_binomial_vs_0.5	84	0.6428571428571429	0.011634454119925825		
+Independent_RNA_vs_protein_sign	Exact_binomial_vs_0.5	80	0.65	0.009682849923057572		
+Abs_discovery_RNA_vs_CRISPR_dependency	Spearman	152	-0.07950778777875736	0.330211245428989	0.8918771015022354	False
+Abs_independent_RNA_vs_CRISPR_dependency	Spearman	152	-0.027347781217750257	0.7380435124445711	0.8918771015022354	False
+Abs_protein_vs_CRISPR_dependency	Spearman	78	-0.01564258526283843	0.8918771015022353	0.8918771015022354	False

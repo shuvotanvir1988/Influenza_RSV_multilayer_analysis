@@ -1,0 +1,15 @@
+group	title	release_files	new_repository_files	existing_references	held_or_redacted	related_figures
+S1	Discovery cohort and feature construction	6	5	1	8	Figure 1; Figure S1
+S2	Differential-expression contrasts and robustness	7	7	0	0	Figure 2; Figure S2
+S3	Frozen gene architecture and published-signature benchmarking	9	8	1	0	Figures 2–3; Figure S3; Full170
+S4	Pathway GSEA and leading-edge evidence	14	12	2	0	Figure 3; Figure S4
+S5	IFN reference and conditional analyses	19	16	3	3	Figures 3–4; related supplementary IFN evidence
+S6	Cellular composition and sensitivity	11	9	2	0	Figure 5; related supplementary cellular evidence
+S7	Regulatory architecture and cross-layer support	9	5	4	0	Figure 5; related supplementary regulatory evidence
+S8	External and longitudinal validation	17	16	1	0	Figure 6; external validation evidence
+S9	Functional-screen association and matched enrichment	17	14	3	0	Figures 6 and 8; functional-screen evidence
+S10	Proteomic and single-cell evidence	14	8	6	1	Figures 7–8; protein and cellular evidence
+S11	Integrated multilayer evidence and priority candidates	20	15	5	2	Figure 8; integrated evidence
+S12	Neural-network discrimination and attribution	19	9	10	5	Figure 9; Figures S11–S12
+F10	Additional clinical severity evidence	3	0	3	0	Figure 10
+F11	Additional RSV trajectory evidence	6	0	6	0	Figure 11

@@ -1,0 +1,33 @@
+contrast	stratum	genes	primary_retained	all_refits_direction_preserved	all_refits_significance_preserved
+flu	ALL_170	170	19	19	15
+flu	Shared core	130	7	7	4
+flu	Influenza-amplified	37	12	12	11
+flu	RSV-amplified	3	0	0	0
+flu	IFN224_members	47	13	13	11
+flu	Outside_IFN224	123	6	6	4
+flu	Strict_common_165	165	18	18	14
+flu	Outside_IFN224_strict_118	118	5	5	3
+flu_vs_rsv	ALL_170	170	23	23	17
+flu_vs_rsv	Shared core	130	0	0	0
+flu_vs_rsv	Influenza-amplified	37	20	20	14
+flu_vs_rsv	RSV-amplified	3	3	3	3
+flu_vs_rsv	IFN224_members	47	17	17	13
+flu_vs_rsv	Outside_IFN224	123	6	6	4
+flu_vs_rsv	Strict_common_165	165	21	21	15
+flu_vs_rsv	Outside_IFN224_strict_118	118	4	4	2
+rsv10558	ALL_170	170	3	3	0
+rsv10558	Shared core	130	1	1	0
+rsv10558	Influenza-amplified	37	2	2	0
+rsv10558	RSV-amplified	3	0	0	0
+rsv10558	IFN224_members	47	3	3	0
+rsv10558	Outside_IFN224	123	0	0	0
+rsv10558	Strict_common_165	165	3	3	0
+rsv10558	Outside_IFN224_strict_118	118	0	0	0
+rsv6884	ALL_170	170	71	71	64
+rsv6884	Shared core	130	63	63	57
+rsv6884	Influenza-amplified	37	5	5	4
+rsv6884	RSV-amplified	3	3	3	3
+rsv6884	IFN224_members	47	10	10	10
+rsv6884	Outside_IFN224	123	61	61	54
+rsv6884	Strict_common_165	165	68	68	61
+rsv6884	Outside_IFN224_strict_118	118	58	58	51

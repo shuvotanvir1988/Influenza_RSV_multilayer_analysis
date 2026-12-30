@@ -1,0 +1,11 @@
+metric	value
+genes_total	170
+proteomics_evaluable	84
+crispr_evaluable	152
+leading_edge_recurrent	10
+influenza_amplified	37
+response_priority	104
+dependency_priority	7
+response_dependency_bridge	7
+raw_score_ge_8	17
+raw_score_ge_10	4

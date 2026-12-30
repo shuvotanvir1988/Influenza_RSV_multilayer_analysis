@@ -1,0 +1,3 @@
+platform	multi_probe_genes	iqr_variance_same_probe_percent	iqr_mean_same_probe_percent	variance_mean_same_probe_percent	all_three_same_probe_percent
+GPL10558	8468	70.11100614076523	41.284837033538025	42.21776098252244	29.581955597543697
+GPL6884	6699	85.1171816689058	36.990595611285265	36.28899835796388	30.706075533661743

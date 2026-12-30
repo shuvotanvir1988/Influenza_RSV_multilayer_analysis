@@ -1,0 +1,27 @@
+{
+  "status": "RELEASE_CANDIDATE_VERIFIED",
+  "approved_archive_sha256": "862162fca249d540d0b09e54006deca378b1fb9e7c05d8240f49a89a53c9e1b6",
+  "source_archive_manifest_entries": 257,
+  "all_archive_entries_verified": true,
+  "original_direct_scientific_files": 142,
+  "original_historical_extracts": 33,
+  "original_internal_registries": 2,
+  "counts": {
+    "direct_exact": 130,
+    "participant": 10,
+    "redacted": 4,
+    "internal": 2,
+    "third_party": 3,
+    "historical_exact": 28,
+    "additional_evidence": 9
+  },
+  "release_data_files": 171,
+  "new_repository_data_files": 124,
+  "existing_identical_references": 47,
+  "already_indexed_primary_de_files": 4,
+  "original_frozen_input_bytes_modified": 0,
+  "scientific_models_rerun": 0,
+  "raw_and_participant_level_redistribution": "HELD",
+  "rights_review": "Conservative source-level screening; not blanket legal permission; publisher/author to confirm source-specific licenses where applicable.",
+  "github_status": "Awaiting installation and live primary-DE verification"
+}

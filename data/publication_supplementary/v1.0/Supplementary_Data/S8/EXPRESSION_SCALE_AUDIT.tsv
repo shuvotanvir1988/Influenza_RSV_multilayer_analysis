@@ -1,0 +1,2 @@
+features	samples	expression_values	nonfinite_values	negative_fraction	zero_fraction	integer_fraction	quantile_0	quantile_0.01	quantile_0.25	quantile_0.5	quantile_0.75	quantile_0.95	quantile_0.99	quantile_1
+19203	187	3590961	0	0.0	0.0	0.00017906070269212057	1e-05	0.015852428	3.498352	9.75216606489415	12.46022	15.28574	17.25398630738232	23.0

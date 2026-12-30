@@ -1,0 +1,6 @@
+analysis	pearson_logFC	spearman_logFC
+GPL10558 primary vs sex-adjusted	0.986365628391125	0.976413057375844
+GPL6884 RSV adjusted vs unadjusted	0.993516297653982	0.992564981324417
+GPL6884 Influenza adjusted vs unadjusted	0.999881457800791	0.999877602299928
+GPL6884 Influenza-vs-RSV adjusted vs unadjusted	0.9925084646109	0.991001752796302
+GPL6884 Influenza-vs-RSV primary vs age-restricted	0.994088405271665	0.990855998037115

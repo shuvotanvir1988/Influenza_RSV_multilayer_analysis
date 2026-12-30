@@ -1,0 +1,9 @@
+architecture	evidence	supported	evaluable	fraction
+Influenza-amplified	RNA-seq	36	36	1
+Influenza-amplified	Proteomics	6	12	0.5
+Influenza-amplified	Regulatory	18	37	0.4864864864864865
+Influenza-amplified	CRISPR	2	35	0.0571428571428571
+Shared core	RNA-seq	118	123	0.959349593495935
+Shared core	Proteomics	15	71	0.2112676056338028
+Shared core	Regulatory	65	130	0.5
+Shared core	CRISPR	5	115	0.0434782608695652

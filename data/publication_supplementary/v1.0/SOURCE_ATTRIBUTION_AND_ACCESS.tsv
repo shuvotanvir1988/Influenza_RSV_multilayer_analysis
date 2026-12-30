@@ -1,0 +1,7 @@
+resource	url	disposition
+GEO / NCBI	https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html	Public access does not guarantee unrestricted third-party rights. Release derived aggregate/gene-level results only; no participant tables or raw matrices.
+MSigDB / GSEA	https://gsea-msigdb.org/gsea/msigdb_license_terms.jsp	MSigDB license is version- and collection-dependent; current terms generally CC BY 4.0 with additional conditions for selected collections. Retain source attribution for author-computed GSEA results; direct reference membership held.
+Reactome	https://reactome.org/download-data	Reactome data are provided under CC BY 4.0; cite Reactome and underlying version used. Release calculated pathway enrichment results.
+CollecTRI	https://github.com/saezlab/CollecTRI	Upstream resource is a compilation of multiple databases with its own licensing; release author-computed TF activity/enrichment and overlap summaries, not direct signed network export.
+SomaScan / Influenza-P01	https://www.ncbi.nlm.nih.gov/geo/	Do not redistribute raw assay matrices or full assay mapping reference; retain derived statistical summaries/integrated gene-level evidence and study attribution. Exact underlying assay mapping held pending source terms.
+Other published signatures, MCP-counter and CRISPR screens	See manuscript Methods and source registry for study-specific accessions/citations	Release only author-computed comparison/summary evidence. No raw screen or reference membership exports; explicit proxy and pathway membership files held.

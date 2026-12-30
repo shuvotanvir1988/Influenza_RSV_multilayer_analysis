@@ -1,0 +1,5 @@
+platform	contrast	genes_tested	FDR_0_05	FDR_0_05_logFC_ge_0_5	FDR_0_05_logFC_ge_1	up_FDR_0_05	down_FDR_0_05
+GPL10558	RSV acute vs healthy control	31426	378	376	169	304	74
+GPL6884	RSV acute vs healthy control	25440	7673	2095	287	4976	2697
+GPL6884	Influenza A acute vs healthy control	25440	3501	1934	323	2305	1196
+GPL6884	Influenza A acute vs RSV acute	25440	4698	1921	387	2407	2291
